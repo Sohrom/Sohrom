@@ -37,14 +37,14 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
-| KokoKod | 2.1.2 (212) | Udana, #32 | 24/24 OK — zatwierdzona |
+| KokoKod | 2.2 (220) | #33 — w toku | Oczekuje na test; ostatnia zatwierdzona: 2.1.2 (#32), 24/24 OK |
 | Trasa | 2.4.4 (20404) | Udana, #8 | 27/27 OK — zatwierdzona |
 
-**QA-051 · 28.11.2026:** 51/51 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Testy przeprowadzone przez autora na Samsung Galaxy S25 Ultra. Obie kompilacje zatwierdzone w zakresie raportu. Kompilacja to nie test fizyczny. Aktualizacje dokumentacji i profilu są częścią [standardu utrzymania KSE](AGENTS.md).
+**QA-051 · 28.11.2026:** 51/51 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Testy przeprowadzone przez autora na Samsung Galaxy S25 Ultra. Raport dotyczy KokoKod 2.1.2 (#32) i Trasa 2.4.4 (#8), zatwierdzonych w jego zakresie. Kompilacja to nie test fizyczny. Aktualizacje dokumentacji i profilu są częścią [standardu utrzymania KSE](AGENTS.md).
 
 ### KokoKod — dziobnij, zeskanuj, wróć do roboty
 
-Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów z aparatu i galerii, zoom, latarkę, opcjonalny dźwięk i wibrację, schowek oraz automatyczne przekazywanie wyników do obsługiwanych pól. Współpracuje z MacroDroidem.
+Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów z aparatu i galerii, zoom, latarkę, opcjonalny dźwięk i wibrację, schowek oraz automatyczne przekazywanie wyników do obsługiwanych pól. Współpracuje z MacroDroidem. W wersji 2.2 dodano ręczne kopiowanie bieżącego kodu i diagnostyki oraz dwie rozwijane historie po 10 poprzednich pozycji.
 
 **Założenie:** skanowanie ma przyspieszać pracę, a nie być kolejnym zadaniem do wykonania.
 

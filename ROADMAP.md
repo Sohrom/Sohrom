@@ -22,7 +22,11 @@
 
 ## Do wykonania / W trakcie / Testowanie
 
-Brak rozpoczętych prac w powyższym zakresie.
+| Praca | Status |
+| --- | --- |
+| KokoKod 2.2 — kopiowanie i historie | W trakcie — kod scalony, kompilacja #33 trwa; następnie testy fizyczne |
+
+Trzy pomysły na nowe aplikacje pozostają w backlogu.
 
 ## Zakończone
 
