@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/125984849?v=4&amp;s=320" width="150" alt="Kura Software Enterprise — neonowa kura origami">
-
-# Kura Software Enterprise
-
-**..by Sohrom**
+<img src="assets/brand/banner.webp" width="100%" alt="Kura Software Enterprise ..by Sohrom — oficjalny baner">
 
 **Jednoosobowa korporacja do rozwiązywania problemów, których nikt nie zamierzał rozwiązać.** 🐔
 
@@ -116,6 +112,8 @@ Nie wszystko musi trafić do produkcji. Niektóre projekty powstają po prostu d
 ---
 
 <div align="center">
+
+<img src="assets/brand/logo-mark.webp" width="112" alt="Oficjalny znak KSE">
 
 ### Kura Software Enterprise
 

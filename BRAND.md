@@ -6,13 +6,13 @@ Oficjalna pisownia: **Kura Software Enterprise ..by Sohrom**. Skrót: KSE.
 
 Wzorcami są trzy zaakceptowane ilustracje Sohroma z 28.11.2026: pełne logo, sam znak oraz poziomy baner. Nie tworzyć zamienników ani nowych interpretacji istniejącego znaku. Używać oryginalnych plików, a przy animowaniu zachować tożsamość grafiki.
 
-| Plik docelowy (po wgraniu) | Wymiary | Zastosowanie |
+| Plik w assets/brand/ | Wymiary | Zastosowanie |
 | --- | --- | --- |
 | logo-full.webp | 1536 × 1536 | Pełna sygnatura pionowa |
 | logo-mark.webp | 1536 × 1536 | Sam znak, awatar, ikona |
 | banner.webp | 1536 × 512 | Nagłówek profilu i dokumentacja |
 
-Źródła zostały przekazane w formacie WebP mimo rozszerzenia .png. Zachowujemy oryginalne bajty, bez ponownej kompresji. Pliki oczekują na przesłanie do katalogu assets/brand/ w repozytorium.
+Źródła zostały przekazane w formacie WebP mimo rozszerzenia .png. Zachowujemy oryginalne bajty, bez ponownej kompresji. Pliki są dostępne w katalogu `assets/brand/` w repozytorium.
 
 ## Znak i styl
 
@@ -32,4 +32,13 @@ SHA-256 oryginalnych plików:
 - logo-full.webp: 573bd7c75ddd57ee197a331000f67995835035a262957e98a03e6257a46f5581
 - logo-mark.webp: 5be04c8dcbdeaba4e7c121b55cfc4271e317f1798e6c7862b5cced50563ae4ef
 
-Po wgraniu baneru zastąpić tymczasowy nagłówek README obrazem assets/brand/banner.webp. Nie publikować prywatnych materiałów projektów ani danych z pracy.
+Nagłówek profilowego README wykorzystuje oryginalny `assets/brand/banner.webp`, a stopka — `assets/brand/logo-mark.webp`. Nie publikować prywatnych materiałów projektów ani danych z pracy.
+
+## Oficjalne grafiki
+
+![Baner KSE](assets/brand/banner.webp)
+
+<p align="center">
+  <img src="assets/brand/logo-full.webp" width="45%" alt="Pełne logo KSE">
+  <img src="assets/brand/logo-mark.webp" width="45%" alt="Znak KSE bez napisów">
+</p>
