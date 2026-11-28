@@ -37,10 +37,10 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
-| KokoKod | 2.1.2 (212) | Udana, #32 | Oczekuje na raport |
-| Trasa | 2.4.4 (20404) | Udana, #8 | Oczekuje na raport |
+| KokoKod | 2.1.2 (212) | Udana, #32 | 24/24 OK — zatwierdzona |
+| Trasa | 2.4.4 (20404) | Udana, #8 | 27/27 OK — zatwierdzona |
 
-Stan zweryfikowany 28.11.2026. Kompilacja to nie test fizyczny. Aktualizacje dokumentacji i profilu są częścią [standardu utrzymania KSE](AGENTS.md).
+**QA-051 · 28.11.2026:** 51/51 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Testy przeprowadzone przez autora na Samsung Galaxy S25 Ultra. Obie kompilacje zatwierdzone w zakresie raportu. Kompilacja to nie test fizyczny. Aktualizacje dokumentacji i profilu są częścią [standardu utrzymania KSE](AGENTS.md).
 
 ### KokoKod — dziobnij, zeskanuj, wróć do roboty
 
