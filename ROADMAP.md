@@ -22,9 +22,7 @@
 
 ## Do wykonania / W trakcie / Testowanie
 
-| Praca | Status |
-| --- | --- |
-| KokoKod 2.2 — kopiowanie i historie | Testowanie — kompilacja #33 udana; oczekuje na raport fizyczny |
+Brak prac w realizacji lub oczekujących na testy.
 
 Trzy pomysły na nowe aplikacje pozostają w backlogu.
 
@@ -32,6 +30,7 @@ Trzy pomysły na nowe aplikacje pozostają w backlogu.
 
 | Praca | Wynik |
 | --- | --- |
+| KokoKod 2.2 (#33) — kopiowanie i historie | QA-052: 36/36 testów OK; zatwierdzona, 0 zgłoszonych błędów |
 | KokoKod 2.1.2 (#32) | 24/24 testów OK; zatwierdzona |
 | Trasa 2.4.4 (#8) | 27/27 testów OK; zatwierdzona |
 | [Identyfikacja wizualna i profil KSE #4](https://github.com/Sohrom/Sohrom/issues/4) | Zakończone |

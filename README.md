@@ -37,8 +37,10 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
-| KokoKod | 2.2 (220) | Udana, #33 | Oczekuje na test; ostatnia zatwierdzona: 2.1.2 (#32), 24/24 OK |
+| KokoKod | 2.2 (220) | Udana, #33 | 36/36 OK — zatwierdzona |
 | Trasa | 2.4.4 (20404) | Udana, #8 | 27/27 OK — zatwierdzona |
+
+**QA-052 · 28.11.2026:** KokoKod 2.2 (#33): 36/36 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Testy autora na Samsung Galaxy S25 Ultra. Wersja zatwierdzona w zakresie raportu.
 
 **QA-051 · 28.11.2026:** 51/51 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Testy przeprowadzone przez autora na Samsung Galaxy S25 Ultra. Raport dotyczy KokoKod 2.1.2 (#32) i Trasa 2.4.4 (#8), zatwierdzonych w jego zakresie. Kompilacja to nie test fizyczny. Aktualizacje dokumentacji i profilu są częścią [standardu utrzymania KSE](AGENTS.md).
 
