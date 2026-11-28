@@ -20,3 +20,10 @@ Przy tworzeniu nowego repozytorium przygotuj spójne README.md (cel, funkcje, st
 Stosuj [BRAND.md](BRAND.md) oraz oryginalne [zasoby marki](assets/brand/). Nie przerysowuj znaku ani typografii na oko. Zachowuj charakterystyczny styl KSE: techniczny, rzetelny, praktyczny, z humorem i kurzym pazurem. Na profilu przedstawiaj rolę Sohroma oraz wsparcie AI uczciwie. Opisy mają być czytelne, aktualne i użyteczne, nie tylko dekoracyjne.
 
 Standard obowiązuje przy pracach nad projektami KSE wykonywanych w przyszłych sesjach; nie oznacza samoczynnego monitorowania GitHuba w tle.
+
+## Zarządzanie zadaniami i zmianami
+
+- Nowe pomysły zapisuj jako Issues w Sohrom/Sohrom; błędy i zmiany istniejących aplikacji w ich właściwych repozytoriach. Przed utworzeniem sprawdzaj duplikaty. Zgłoszenie backlogu nie jest zgodą na implementację.
+- Istotne zmiany kodu: powiązane zgłoszenie, osobna gałąź, Pull Request z zakresem i planem testów. Ustal z autorem etap akceptacji przed scaleniem do main. Nie deklaruj niezależnej recenzji, jeżeli jej nie było. Zwykłe aktualizacje dokumentacji mogą być commitowane bezpośrednio z [skip ci].
+- Statusy: Backlog → Do wykonania → W trakcie → Testowanie → Zakończone. Nie oznaczaj prac jako zakończonych przed potwierdzeniem wymaganych testów; w razie błędu wróć do realizacji. Zapisuj rzeczywiste wyniki i identyfikatory kompilacji.
+- Zamykaj Issue po zakończeniu zakresu i aktualizacji dokumentacji. Uzupełniaj ROADMAP.md, profil i statusy zgłoszeń przy istotnych zmianach. Szczegóły prywatnych projektów pozostają w prywatnych repozytoriach. Jeśli właściciel utworzy natywną tablicę GitHub Projects, można powiązać z nią istniejące Issues; ROADMAP.md nie udaje takiej tablicy.

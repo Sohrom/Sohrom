@@ -106,6 +106,18 @@ Interesują mnie automatyzacje, integracje Androida, narzędzia ułatwiające pr
 
 Nie wszystko musi trafić do produkcji. Niektóre projekty powstają po prostu dlatego, że chcę wiedzieć, czy da się je zrobić.
 
+### Roadmapa KSE
+
+| Pomysł | Status |
+| :--- | :--- |
+| [Rejestrator czasu pracy kierowcy](https://github.com/Sohrom/Sohrom/issues/1) | Backlog — realizacja odłożona |
+| [Szablony wiadomości](https://github.com/Sohrom/Sohrom/issues/2) | Backlog |
+| [Intent Tester](https://github.com/Sohrom/Sohrom/issues/3) | Backlog |
+
+[Roadmapa i organizacja prac](ROADMAP.md) · [Zgłoszenia KSE](https://github.com/Sohrom/Sohrom/issues)
+
+Pomysł nie jest obietnicą wydania. Kura najpierw sprawdza, czy ziarno warte dziobania.
+
 ## 06 · Zarząd KSE
 
 | Stanowisko | Obsada |

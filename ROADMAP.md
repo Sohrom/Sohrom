@@ -1,0 +1,48 @@
+# KSE — Development Board
+
+![Kura Software Enterprise](assets/brand/banner.webp)
+
+**Od ziarna do wdrożenia.** Centralna roadmapa KSE, powiązana z rzeczywistymi zgłoszeniami GitHub Issues. To widok dokumentacyjny, nie natywna tablica GitHub Projects. Aktualizacja: 28.11.2026.
+
+| Status | Znaczenie |
+| --- | --- |
+| Backlog | Pomysł do rozważenia, bez zgody na implementację |
+| Do wykonania | Zakres uzgodniony z autorem |
+| W trakcie | Trwa realizacja |
+| Testowanie | Oczekiwanie na weryfikację i raport |
+| Zakończone | Zakres wykonany, udokumentowany i zaakceptowany zgodnie z wymaganiami |
+
+## Backlog
+
+| Projekt | Zgłoszenie | Stan |
+| --- | --- | --- |
+| Rejestrator czasu pracy kierowcy | [#1](https://github.com/Sohrom/Sohrom/issues/1) | Pomysł, odłożony |
+| Szablony wiadomości | [#2](https://github.com/Sohrom/Sohrom/issues/2) | Pomysł |
+| Intent Tester | [#3](https://github.com/Sohrom/Sohrom/issues/3) | Pomysł |
+
+## Do wykonania / W trakcie / Testowanie
+
+Brak rozpoczętych prac w powyższym zakresie.
+
+## Zakończone
+
+| Praca | Wynik |
+| --- | --- |
+| KokoKod 2.1.2 (#32) | 24/24 testów OK; zatwierdzona |
+| Trasa 2.4.4 (#8) | 27/27 testów OK; zatwierdzona |
+| [Identyfikacja wizualna i profil KSE #4](https://github.com/Sohrom/Sohrom/issues/4) | Zakończone |
+| [QA-051 #5](https://github.com/Sohrom/Sohrom/issues/5) | 51/51 testów OK |
+
+Szczegółowe zgłoszenia dotyczące wydań i testów aplikacji są w ich prywatnych repozytoriach.
+
+## Organizacja pracy
+
+1. Zgłoszenie i uzgodnienie zakresu.
+2. Gałąź robocza i implementacja.
+3. Pull Request, kontrola zakresu i kompilacja zgodnie z konfiguracją projektu.
+4. Testy na urządzeniu, raport i poprawki.
+5. Akceptacja wydania, dokumentacja i aktualizacja profilu.
+
+Patrz [AGENTS.md](AGENTS.md) i [BRAND.md](BRAND.md). Żaden nowy projekt nie jest jeszcze w implementacji.
+
+*Nie każdy pomysł musi zostać wydziobany. Każde wdrożenie powinno zostać sprawdzone pazurem.*
