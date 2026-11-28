@@ -1,16 +1,128 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Sohrom/Sohrom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://avatars.githubusercontent.com/u/125984849?v=4&amp;s=320" width="150" alt="Kura Software Enterprise — neonowa kura origami">
 
-Here are some ideas to get you started:
+# Kura Software Enterprise
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**..by Sohrom**
+
+**Jednoosobowa korporacja do rozwiązywania problemów, których nikt nie zamierzał rozwiązać.** 🐔
+
+![Android](https://img.shields.io/badge/Android-0D2138?style=flat-square&logo=android&logoColor=3EDBEA)
+![Automation](https://img.shields.io/badge/Automation-0D2138?style=flat-square&logoColor=3EDBEA)
+![AI assisted](https://img.shields.io/badge/AI--assisted-development-0D2138?style=flat-square&logoColor=3EDBEA)
+![KSE](https://img.shields.io/badge/KSE-Enterprise%20Grade%20Gdakanie-0D2138?style=flat-square&color=087DAA)
+
+*If it works, make it better. If it doesn't — dziobnij głębiej.*
+
+</div>
+
+---
+
+## 01 · Kim jestem?
+
+Zawodowo kierowca C+E. Po godzinach technologiczny eksperymentator, twórca aplikacji Android i entuzjasta automatyzacji. Zamiast przyzwyczajać się do niewygodnych rozwiązań, wolę rozgrzebać temat pazurem i sprawdzić, czy można zrobić to lepiej.
+
+Tworzę narzędzia wynikające z realnych potrzeb: mniej klikania, mniej powtarzalnej roboty, więcej kontroli nad tym, co robi mój telefon. Projektuję funkcje i interfejsy, współtworzę implementację z AI, testuję na fizycznym urządzeniu i dopracowuję szczegóły.
+
+Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi przejść przez moje sito.
+
+> Kura ma pazur. Kod nie musi wyglądać jak pisany kurą pazurem.
+
+## 02 · Kurnik produkcyjny
+
+| Projekt | Do czego służy | Technologie |
+| :--- | :--- | :--- |
+| **KokoKod** | Szybkie skanowanie kodów kreskowych na Androidzie, odczyt ze zdjęć, przekazywanie wyników do innych aplikacji. | Kotlin · CameraX · Google ML Kit |
+| **Trasa** | Lekki edytor notatek i checklist do organizacji codziennej pracy w trasie. | HTML · CSS · JavaScript · Android WebView |
+| **Automatyzacje** | Kontekstowe skróty, nakładki, obsługa intencji i łączenie narzędzi w jeden system pracy. | MacroDroid · Android Intents · Shizuku |
+
+### KokoKod — dziobnij, zeskanuj, wróć do roboty
+
+Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów z aparatu i galerii, zoom, latarkę, opcjonalny dźwięk i wibrację, schowek oraz automatyczne przekazywanie wyników do obsługiwanych pól. Współpracuje z MacroDroidem.
+
+**Założenie:** skanowanie ma przyspieszać pracę, a nie być kolejnym zadaniem do wykonania.
+
+### Trasa — ogarnij chaos, zanim chaos ogarnie Ciebie
+
+Jedna stale zapisywana notatka, checklisty, formatowanie, motyw jasny i ciemny, blokada edycji oraz kopie zapasowe. Bez zbędnego kombajnu funkcji. Narzędzie stworzone do codziennego użytku w trasie.
+
+**Założenie:** prostota jest funkcją, nie brakiem funkcji.
+
+*Kod źródłowy obu aplikacji pozostaje prywatny. To wizytówka projektów, nie publiczne repozytorium ich implementacji.*
+
+## 03 · Skrzynka narzędziowa
+
+<div align="center">
+
+![Android](https://img.shields.io/badge/Android-0D2138?style=for-the-badge&logo=android&logoColor=3EDBEA)
+![Kotlin](https://img.shields.io/badge/Kotlin-0D2138?style=for-the-badge&logo=kotlin&logoColor=3EDBEA)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D2138?style=for-the-badge&logo=javascript&logoColor=3EDBEA)
+![HTML5](https://img.shields.io/badge/HTML5-0D2138?style=for-the-badge&logo=html5&logoColor=3EDBEA)
+![CSS](https://img.shields.io/badge/CSS-0D2138?style=for-the-badge&logo=css&logoColor=3EDBEA)
+![Python](https://img.shields.io/badge/Python-0D2138?style=for-the-badge&logo=python&logoColor=3EDBEA)
+![Git](https://img.shields.io/badge/Git-0D2138?style=for-the-badge&logo=git&logoColor=3EDBEA)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D2138?style=for-the-badge&logo=githubactions&logoColor=3EDBEA)
+![MacroDroid](https://img.shields.io/badge/MacroDroid-0D2138?style=for-the-badge)
+![Shizuku](https://img.shields.io/badge/Shizuku-0D2138?style=for-the-badge)
+![ML Kit](https://img.shields.io/badge/Google_ML_Kit-0D2138?style=for-the-badge&logo=google&logoColor=3EDBEA)
+
+</div>
+
+To technologie wykorzystywane w moich projektach, a nie lista deklarowanych certyfikatów czy poziomów znajomości.
+
+## 04 · Od ziarna do wdrożenia
+
+```mermaid
+flowchart LR
+    A[Problem] --> B[Pomysł]
+    B --> C[Implementacja z AI]
+    C --> D[GitHub Actions]
+    D --> E[Test na telefonie]
+    E --> F{Działa?}
+    F -->|Tak| G[Wydanie]
+    F -->|Nie| H[Rozgrzeb temat]
+    H --> C
+    G --> I[Raport i dokumentacja]
+```
+
+Pracuję iteracyjnie: pomysł, kod, kompilacja, test, raport, poprawka. Zależy mi na zachowaniu działających funkcji, kompatybilności aktualizacji i czytelnej historii zmian.
+
+- **CI/CD:** automatyczne kompilacje APK w GitHub Actions.
+- **QA:** testy na rzeczywistym Galaxy S25 Ultra i raporty regresji.
+- **Diagnostyka:** Logcat, intencje Androida, Shizuku i analiza zachowania aplikacji.
+- **UX:** minimalna liczba czynności, konsekwentny wygląd i szczegóły dopracowane w praktyce.
+
+Czasem coś trafi się jak ślepej kurze ziarno. Wtedy trzeba jeszcze sprawdzić, czy to rzeczywiście ziarno, czy przypadkiem bug.
+
+## 05 · Dział badawczo-rozwojowy
+
+Interesują mnie automatyzacje, integracje Androida, narzędzia ułatwiające pracę, technologia i nietypowe eksperymenty. Kolejne pomysły krążą wokół rejestracji czasu pracy, szablonów wiadomości i testowania intencji Androida.
+
+Nie wszystko musi trafić do produkcji. Niektóre projekty powstają po prostu dlatego, że chcę wiedzieć, czy da się je zrobić.
+
+## 06 · Zarząd KSE
+
+| Stanowisko | Obsada |
+| :--- | :--- |
+| Founder & CEO | Sohrom |
+| Product Owner / UX | Sohrom |
+| QA & testy terenowe | Sohrom |
+| Wsparcie implementacji | AI |
+| Nadzór nad jakością gdakania | Kura |
+
+**Enterprise** nie oznacza setki pracowników. Oznacza, że nawet najmniejszy projekt można potraktować porządnie. KSE to osobista marka projektowa, nie deklaracja zarejestrowanej spółki.
+
+---
+
+<div align="center">
+
+### Kura Software Enterprise
+
+**Less clicking. More doing. Maximum gdakanie.**
+
+[Identyfikacja wizualna KSE](BRAND.md) · [Aktywność na GitHubie](https://github.com/Sohrom?tab=overview)
+
+*..by Sohrom*
+
+</div>

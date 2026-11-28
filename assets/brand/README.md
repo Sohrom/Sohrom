@@ -1,0 +1,1 @@
+Pliki referencyjne marki KSE: logo-full.webp, logo-mark.webp, banner.webp. Szczegóły: [BRAND.md](../../BRAND.md).
