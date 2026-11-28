@@ -33,6 +33,15 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | **Trasa** | Lekki edytor notatek i checklist do organizacji codziennej pracy w trasie. | HTML · CSS · JavaScript · Android WebView |
 | **Automatyzacje** | Kontekstowe skróty, nakładki, obsługa intencji i łączenie narzędzi w jeden system pracy. | MacroDroid · Android Intents · Shizuku |
 
+### Aktualny stan kurnika
+
+| Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
+| :--- | :--- | :--- | :--- |
+| KokoKod | 2.1.2 (212) | Udana, #32 | Oczekuje na raport |
+| Trasa | 2.4.4 (20404) | Udana, #8 | Oczekuje na raport |
+
+Stan zweryfikowany 28.11.2026. Kompilacja to nie test fizyczny. Aktualizacje dokumentacji i profilu są częścią [standardu utrzymania KSE](AGENTS.md).
+
 ### KokoKod — dziobnij, zeskanuj, wróć do roboty
 
 Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów z aparatu i galerii, zoom, latarkę, opcjonalny dźwięk i wibrację, schowek oraz automatyczne przekazywanie wyników do obsługiwanych pól. Współpracuje z MacroDroidem.
