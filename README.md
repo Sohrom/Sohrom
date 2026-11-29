@@ -37,7 +37,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
-| KokoKod | 2.4 (240) | Udana, #35 | 20/20 OK — zatwierdzona |
+| KokoKod | 2.5 (250) | Kompilacja #36 w toku | Oczekuje na QA-064; ostatnia zatwierdzona 2.4 (#35), 20/20 OK |
 | Trasa | 3.0 (30000) | Udana, #20 | QA-063: 49/49 OK — stabilne wydanie główne |
 
 **QA-063 · 29.11.2026:** Trasa 3.0 (#20): 49/49 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Autor uzupełnił T05 w ponownym pełnym raporcie. Stabilne wydanie główne zatwierdzone.
