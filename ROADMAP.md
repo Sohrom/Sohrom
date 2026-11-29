@@ -26,22 +26,22 @@
 | --- | --- | --- | --- |
 | KokoKod | K12 — Subtelne obramowanie pola skanowania | [KokoKod #8](https://github.com/Sohrom/KokoKod/issues/8) | Backlog — wybrany, bez implementacji |
 | KokoKod | K13 — Regulacja intensywności latarki | [KokoKod #9](https://github.com/Sohrom/KokoKod/issues/9) | Backlog — wybrany, bez implementacji |
-| Trasa | T17 — Grupowe checkboxy | [Trasa #12](https://github.com/Sohrom/Trasa/issues/12) | Backlog — wybrany, bez implementacji |
 
-Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierdzono w QA-057; pasek postępu Trasy zatwierdzono w QA-055; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Pierwsza runda została zakończona. W drugiej rundzie (29.11.2026) autor wybrał 6 z 20 propozycji: 2 dla KokoKod i 4 dla Trasy, z poprawkami zapisanymi w zgłoszeniach. Pozostałe 14 odrzucono; nie stanowią backlogu. Szczegóły w prywatnych repozytoriach. T11 i T16 autor zlecił łącznie w Trasie 2.7; T20 autor zlecił w wersji 2.8; pozostałe trzy propozycje pozostają bez ustalonych wersji i kolejności.
+Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierdzono w QA-057; pasek postępu Trasy zatwierdzono w QA-055; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Pierwsza runda została zakończona. W drugiej rundzie (29.11.2026) autor wybrał 6 z 20 propozycji: 2 dla KokoKod i 4 dla Trasy, z poprawkami zapisanymi w zgłoszeniach. Pozostałe 14 odrzucono; nie stanowią backlogu. Szczegóły w prywatnych repozytoriach. T11 i T16 autor zlecił łącznie w Trasie 2.7; T20 autor zlecił w wersji 2.8; T17 autor zlecił w 2.9 wraz z naprawą edytora; pozostałe dwie propozycje KokoKod bez ustalonych wersji i kolejności.
 
 ## Do wykonania / W trakcie / Testowanie
 
 | Praca | Status |
 | --- | --- |
-| Trasa 2.8.2 — czytelniejszy podgląd uwag | Testowanie — [Trasa #19](https://github.com/Sohrom/Trasa/issues/19), kompilacja #17 udana; oczekuje na QA |
+| Trasa 2.9 — T17 i naprawa edytora | Testowanie — [Trasa #12](https://github.com/Sohrom/Trasa/issues/12), [Trasa #21](https://github.com/Sohrom/Trasa/issues/21), kompilacja #18 w toku; oczekuje na QA |
 
-Trzy pomysły na nowe aplikacje i trzy usprawnienia istniejących aplikacji pozostają w backlogu (K12, K13, T17). T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059, T20 w QA-060 na 2.8.1. Poprawka uwag 2.8.2 w testowaniu.
+Trzy pomysły na nowe aplikacje i dwa usprawnienia istniejących aplikacji pozostają w backlogu (K12, K13). T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059, T20 w QA-060 na 2.8.1. Poprawka uwag 2.8.2 zaakceptowana w QA-061; T17 i naprawa błędu edytora w testowaniu.
 
 ## Zakończone
 
 | Praca | Wynik |
 | --- | --- |
+| Trasa 2.8.2 (#17) — czytelniejszy podgląd uwag | QA-061: zakres zaakceptowany zbiorczo; osobny błąd edytora w #21; [Trasa #19](https://github.com/Sohrom/Trasa/issues/19) |
 | Trasa 2.8.1 (#16) — T20, wybór daty i kalendarz zgodny z motywem | QA-060: 18/18 OK (zbiorcze potwierdzenie autora); zatwierdzona; [Trasa #13](https://github.com/Sohrom/Trasa/issues/13) |
 | Trasa 2.7.1 (#14) — uchwyty i uwagi tylko dla checkboxów | QA-059: 10/10 OK; zatwierdzona, brak uwag; [Trasa #15](https://github.com/Sohrom/Trasa/issues/15) |
 | Trasa 2.7 (#13) — T11 i T16 | QA-058: 31/31 OK; zatwierdzona; [Trasa #10](https://github.com/Sohrom/Trasa/issues/10), [Trasa #11](https://github.com/Sohrom/Trasa/issues/11) |
