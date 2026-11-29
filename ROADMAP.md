@@ -35,7 +35,7 @@ Z pięciu pomysłów wybranych 29.11.2026 cztery pozostają w backlogu; szybkie 
 
 | Praca | Status |
 | --- | --- |
-| KokoKod 2.3 — szybkie poziomy zoomu | W trakcie — kod scalony, kompilacja #34 trwa |
+| KokoKod 2.3 — szybkie poziomy zoomu | Testowanie — kompilacja #34 udana, oczekuje na QA-053 |
 
 Trzy pomysły na nowe aplikacje i cztery usprawnienia istniejących aplikacji pozostają w backlogu.
 
