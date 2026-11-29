@@ -33,14 +33,15 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 | Praca | Status |
 | --- | --- |
-| Trasa 2.9 — T17 i naprawa edytora | Testowanie — [Trasa #12](https://github.com/Sohrom/Trasa/issues/12), [Trasa #21](https://github.com/Sohrom/Trasa/issues/21), kompilacja #18 udana; oczekuje na QA |
+| — | Brak aktywnych prac w tej sekcji |
 
-Trzy pomysły na nowe aplikacje i dwa usprawnienia istniejących aplikacji pozostają w backlogu (K12, K13). T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059, T20 w QA-060 na 2.8.1. Poprawka uwag 2.8.2 zaakceptowana w QA-061; T17 i naprawa błędu edytora w testowaniu.
+Trzy pomysły na nowe aplikacje i dwa usprawnienia istniejących aplikacji pozostają w backlogu (K12, K13). T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059, T20 w QA-060 na 2.8.1. Poprawka uwag 2.8.2 zaakceptowana w QA-061; T17 i naprawa błędu edytora zatwierdzone w QA-062. Trasa 2.9 (#18) jest finalną, stabilną wersją na obecnym etapie; wszystkie cztery wybrane usprawnienia Trasy z drugiej rundy zakończone.
 
 ## Zakończone
 
 | Praca | Wynik |
 | --- | --- |
+| Trasa 2.9 (#18) — T17 i naprawa edytora | QA-062: 27/27 OK; finalna, stabilna; [Trasa #12](https://github.com/Sohrom/Trasa/issues/12), [Trasa #21](https://github.com/Sohrom/Trasa/issues/21) |
 | Trasa 2.8.2 (#17) — czytelniejszy podgląd uwag | QA-061: zakres zaakceptowany zbiorczo; osobny błąd edytora w #21; [Trasa #19](https://github.com/Sohrom/Trasa/issues/19) |
 | Trasa 2.8.1 (#16) — T20, wybór daty i kalendarz zgodny z motywem | QA-060: 18/18 OK (zbiorcze potwierdzenie autora); zatwierdzona; [Trasa #13](https://github.com/Sohrom/Trasa/issues/13) |
 | Trasa 2.7.1 (#14) — uchwyty i uwagi tylko dla checkboxów | QA-059: 10/10 OK; zatwierdzona, brak uwag; [Trasa #15](https://github.com/Sohrom/Trasa/issues/15) |
