@@ -24,17 +24,18 @@
 
 | Projekt | Pomysł | Zgłoszenie | Stan |
 | --- | --- | --- | --- |
-| Trasa | Licznik wykonanych zadań | [Trasa #2](https://github.com/Sohrom/Trasa/issues/2) | Backlog |
 | Trasa | Archiwum poprzednich tras | [Trasa #3](https://github.com/Sohrom/Trasa/issues/3) | Backlog |
 | Trasa | Automatyczny zapis czasu wykonania zadania | [Trasa #4](https://github.com/Sohrom/Trasa/issues/4) | Backlog |
 
-Z pięciu pomysłów wybranych 29.11.2026 trzy pozostają w backlogu; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Zakres pozostałych zmian do uzgodnienia. Szczegóły w prywatnych repozytoriach.
+Z pięciu pomysłów wybranych 29.11.2026 dwa pozostają w backlogu; pasek postępu Trasy przeniesiono do realizacji; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Zakres pozostałych zmian do uzgodnienia. Szczegóły w prywatnych repozytoriach.
 
 ## Do wykonania / W trakcie / Testowanie
 
-Brak prac w realizacji lub oczekujących na testy.
+| Praca | Status |
+| --- | --- |
+| Trasa 2.5 — pasek postępu | W trakcie — kod scalony, kompilacja #9 trwa |
 
-Trzy pomysły na nowe aplikacje i trzy usprawnienia istniejących aplikacji pozostają w backlogu.
+Trzy pomysły na nowe aplikacje i dwa usprawnienia istniejących aplikacji pozostają w backlogu.
 
 ## Zakończone
 

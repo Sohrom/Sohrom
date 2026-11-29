@@ -38,7 +38,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
 | KokoKod | 2.4 (240) | Udana, #35 | 20/20 OK — zatwierdzona |
-| Trasa | 2.4.4 (20404) | Udana, #8 | 27/27 OK — zatwierdzona |
+| Trasa | 2.5 (20500) | #9 — w toku | Oczekuje na test; ostatnia zatwierdzona: 2.4.4 (#8), 27/27 OK |
 
 **QA-054 · 29.11.2026:** KokoKod 2.4 (#35): 20/20 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Testy autora na Samsung Galaxy S25 Ultra; inteligentne wspomaganie skanowania zatwierdzone w zakresie raportu, bez zgłoszonych uwag wymagających poprawek.
 
@@ -56,7 +56,7 @@ Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów 
 
 ### Trasa — ogarnij chaos, zanim chaos ogarnie Ciebie
 
-Jedna stale zapisywana notatka, checklisty, formatowanie, motyw jasny i ciemny, blokada edycji oraz kopie zapasowe. Bez zbędnego kombajnu funkcji. Narzędzie stworzone do codziennego użytku w trasie.
+Jedna stale zapisywana notatka, checklisty, formatowanie, motyw jasny i ciemny, blokada edycji oraz kopie zapasowe. W 2.5 dodano cienki turkusowy pasek postępu oparty wyłącznie na checkboxach, bez wyświetlania liczb i procentów. Bez zbędnego kombajnu funkcji. Narzędzie stworzone do codziennego użytku w trasie.
 
 **Założenie:** prostota jest funkcją, nie brakiem funkcji.
 
