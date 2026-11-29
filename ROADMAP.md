@@ -34,14 +34,15 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 | Praca | Status |
 | --- | --- |
-| Trasa 2.8.1 — T20: wybór daty i kalendarz zgodny z motywem | Testowanie — [Trasa #13](https://github.com/Sohrom/Trasa/issues/13), kompilacja #16 udana; po uwagach autora do 2.8, QA-060 odroczony |
+| Trasa 2.8.2 — czytelniejszy podgląd uwag | Testowanie — [Trasa #19](https://github.com/Sohrom/Trasa/issues/19), kompilacja #17 w toku; oczekuje na QA |
 
-Trzy pomysły na nowe aplikacje i trzy usprawnienia istniejących aplikacji pozostają w backlogu (K12, K13, T17). T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059.
+Trzy pomysły na nowe aplikacje i trzy usprawnienia istniejących aplikacji pozostają w backlogu (K12, K13, T17). T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059, T20 w QA-060 na 2.8.1. Poprawka uwag 2.8.2 w testowaniu.
 
 ## Zakończone
 
 | Praca | Wynik |
 | --- | --- |
+| Trasa 2.8.1 (#16) — T20, wybór daty i kalendarz zgodny z motywem | QA-060: 18/18 OK (zbiorcze potwierdzenie autora); zatwierdzona; [Trasa #13](https://github.com/Sohrom/Trasa/issues/13) |
 | Trasa 2.7.1 (#14) — uchwyty i uwagi tylko dla checkboxów | QA-059: 10/10 OK; zatwierdzona, brak uwag; [Trasa #15](https://github.com/Sohrom/Trasa/issues/15) |
 | Trasa 2.7 (#13) — T11 i T16 | QA-058: 31/31 OK; zatwierdzona; [Trasa #10](https://github.com/Sohrom/Trasa/issues/10), [Trasa #11](https://github.com/Sohrom/Trasa/issues/11) |
 | Trasa 2.6.1 (#12) — godziny odhaczenia i większe Opcje | QA-057: 23/23 testów OK; zatwierdzona, brak uwag; [Trasa #4](https://github.com/Sohrom/Trasa/issues/4) |
