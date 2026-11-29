@@ -23,7 +23,7 @@ Tworzę narzędzia wynikające z realnych potrzeb: mniej klikania, mniej powtarz
 
 Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi przejść przez moje sito.
 
-> Kura ma pazur. Kod nie musi wyglądać jak pisany kurą pazurem.
+> Kura ma pazur. Kod nie musi wyglądać jak pisany przez kurę pazurem.
 
 ## 02 · Kurnik produkcyjny
 
