@@ -38,9 +38,11 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
 | KokoKod | 2.4 (240) | Udana, #35 | 20/20 OK — zatwierdzona |
-| Trasa | 2.8.2 (20802) | Udana, #17 | Oczekuje na QA; ostatnia zatwierdzona: 2.8.1 (#16), 18/18 OK |
+| Trasa | 2.9 (20900) | Kompilacja #18 w toku | Oczekuje na QA; 2.8.2: podgląd uwag zaakceptowany, zgłoszono odrębny błąd edytora |
 
-**QA-060 · 29.11.2026:** Trasa 2.8.1 (#16): 18/18 OK na podstawie zbiorczego potwierdzenia wszystkich pozycji przez autora. T20 zatwierdzono po poprawce kalendarza. Wersja 2.8 (#15) niezatwierdzona. Osobna poprawka prezentacji uwag w 2.8.2 oczekuje na test.
+**QA-061 · 29.11.2026:** Trasa 2.8.2 (#17): autor zaakceptował poprawkę wyglądu uwag, bez odrębnego formularza; jednocześnie zgłosił błąd usuwania ostatniego zadania. Nie jest to pełna regresja bez błędów. Naprawa i T17 w wersji 2.9.
+
+**QA-060 · 29.11.2026:** Trasa 2.8.1 (#16): 18/18 OK na podstawie zbiorczego potwierdzenia wszystkich pozycji przez autora. T20 zatwierdzono po poprawce kalendarza. Wersja 2.8 (#15) niezatwierdzona. Osobna poprawka prezentacji uwag zaakceptowana w QA-061.
 
 **QA-059 · 29.11.2026:** Trasa 2.7.1 (#14): 10/10 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Autor potwierdził na Samsung Galaxy S25 Ultra ograniczenie uchwytów i uwag do zadań z checkboxami oraz regresję funkcji 2.7. Wydanie zatwierdzone w zakresie raportu.
 
@@ -68,7 +70,7 @@ Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów 
 
 ### Trasa — ogarnij chaos, zanim chaos ogarnie Ciebie
 
-Jedna stale zapisywana notatka, checklisty, formatowanie, motyw jasny i ciemny, blokada edycji oraz kopie zapasowe. W 2.5 dodano cienki turkusowy pasek postępu oparty wyłącznie na checkboxach, bez wyświetlania liczb i procentów. W 2.5.1 pasek zmienia kolor na zielony po ukończeniu wszystkich zadań. W 2.6 dodano lokalne archiwum tras, wyszukiwanie, podgląd, szablony i kopie zapasowe. W 2.6.1 dodano większe menu Opcje i godziny odhaczania w archiwum; funkcje zatwierdzone w QA-057. W 2.7 dodano przeciąganie wierszy i dodatkowe uwagi do zadań, również w archiwum (QA-058). W 2.7.1 ograniczono uchwyty i uwagi do zadań z checkboxami; funkcje zatwierdzone w QA-059. W 2.8 dodano niezależny wybór daty archiwizowanej trasy, sortowanie i grupowanie według tej daty. W 2.8.1 poprawiono bezpośrednie otwieranie kalendarza i dopasowanie do motywu; QA-060 zatwierdzono dla 2.8.1. W 2.8.2 poprawiono czytelność podglądu uwag w blokadzie i archiwum; test fizyczny oczekuje. Bez zbędnego kombajnu funkcji. Narzędzie stworzone do codziennego użytku w trasie.
+Jedna stale zapisywana notatka, checklisty, formatowanie, motyw jasny i ciemny, blokada edycji oraz kopie zapasowe. W 2.5 dodano cienki turkusowy pasek postępu oparty wyłącznie na checkboxach, bez wyświetlania liczb i procentów. W 2.5.1 pasek zmienia kolor na zielony po ukończeniu wszystkich zadań. W 2.6 dodano lokalne archiwum tras, wyszukiwanie, podgląd, szablony i kopie zapasowe. W 2.6.1 dodano większe menu Opcje i godziny odhaczania w archiwum; funkcje zatwierdzone w QA-057. W 2.7 dodano przeciąganie wierszy i dodatkowe uwagi do zadań, również w archiwum (QA-058). W 2.7.1 ograniczono uchwyty i uwagi do zadań z checkboxami; funkcje zatwierdzone w QA-059. W 2.8 dodano niezależny wybór daty archiwizowanej trasy, sortowanie i grupowanie według tej daty. W 2.8.1 poprawiono bezpośrednie otwieranie kalendarza i dopasowanie do motywu; QA-060 zatwierdzono dla 2.8.1. W 2.8.2 poprawiono czytelność podglądu uwag w blokadzie i archiwum (QA-061). W 2.9 dodano grupowe checkboxy i zabezpieczono edytor przy usuwaniu ostatniego zadania; test fizyczny oczekuje. Bez zbędnego kombajnu funkcji. Narzędzie stworzone do codziennego użytku w trasie.
 
 **Założenie:** prostota jest funkcją, nie brakiem funkcji.
 
