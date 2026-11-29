@@ -31,7 +31,7 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 | Praca | Status |
 | --- | --- |
-| KokoKod 2.6.2 — K13: diagnostyka alternatywnego ID | W trakcie — [KokoKod #9](https://github.com/Sohrom/KokoKod/issues/9); #38 udana, regulacja bez skanera potwierdzona przez API; [#39](https://github.com/Sohrom/KokoKod/actions/runs/46296230499) w toku; QA-065 wstrzymany |
+| KokoKod 2.6.2 — K13: diagnostyka alternatywnego ID | W trakcie — [KokoKod #9](https://github.com/Sohrom/KokoKod/issues/9); #38 udana, regulacja bez skanera potwierdzona przez API i obserwację fizyczną; [#39](https://github.com/Sohrom/KokoKod/actions/runs/46296230499) udana; QA-065 wstrzymany |
 
 Trzy pomysły na nowe aplikacje pozostają w backlogu; K13 jest w diagnostyce; K12 zatwierdzono w QA-064 (13/13 OK). Pięć z sześciu wybranych usprawnień drugiej rundy zakończono. T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059, T20 w QA-060 na 2.8.1. Poprawka uwag 2.8.2 zaakceptowana w QA-061; T17 i naprawa błędu edytora zatwierdzone w QA-062. Trasa 2.9 (#18) była poprzednim stabilnym wydaniem; wszystkie cztery wybrane usprawnienia Trasy z drugiej rundy zakończone. Autor zlecił uproszczenie menu i edycję daty archiwalnej trasy, następnie wybrał numer głównego wydania 3.0 zamiast roboczej 2.9.1. QA-063: 49/49 OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Trasa 3.0 (#20) zatwierdzona jako stabilne wydanie główne.
 
