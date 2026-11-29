@@ -27,13 +27,13 @@
 | Trasa | Archiwum poprzednich tras | [Trasa #3](https://github.com/Sohrom/Trasa/issues/3) | Backlog |
 | Trasa | Automatyczny zapis czasu wykonania zadania | [Trasa #4](https://github.com/Sohrom/Trasa/issues/4) | Backlog |
 
-Z pięciu pomysłów wybranych 29.11.2026 dwa pozostają w backlogu; pasek postępu Trasy przeniesiono do realizacji; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Zakres pozostałych zmian do uzgodnienia. Szczegóły w prywatnych repozytoriach.
+Z pięciu pomysłów wybranych 29.11.2026 dwa pozostają w backlogu; pasek postępu Trasy zatwierdzono w QA-055; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Zakres pozostałych zmian do uzgodnienia. Szczegóły w prywatnych repozytoriach.
 
 ## Do wykonania / W trakcie / Testowanie
 
 | Praca | Status |
 | --- | --- |
-| Trasa 2.5 — pasek postępu | Testowanie — kompilacja #9 udana, oczekuje na QA-055 |
+| Trasa — sygnalizacja ukończenia trasy (planowana 2.5.1) | Do wykonania — [Trasa #6](https://github.com/Sohrom/Trasa/issues/6), bez implementacji |
 
 Trzy pomysły na nowe aplikacje i dwa usprawnienia istniejących aplikacji pozostają w backlogu.
 
@@ -41,6 +41,7 @@ Trzy pomysły na nowe aplikacje i dwa usprawnienia istniejących aplikacji pozos
 
 | Praca | Wynik |
 | --- | --- |
+| Trasa 2.5 (#9) — pasek postępu | QA-055: 12/12 testów OK; zatwierdzona, 0 zgłoszonych błędów |
 | KokoKod 2.4 (#35) — inteligentne wspomaganie skanowania | QA-054: 20/20 testów OK; zatwierdzona, 0 zgłoszonych błędów |
 | KokoKod 2.3 (#34) — szybkie poziomy zoomu | QA-053: 14/14 testów OK; zatwierdzona, wszystkie poziomy aktywne na urządzeniu testowym |
 | KokoKod 2.2 (#33) — kopiowanie i historie | QA-052: 36/36 testów OK; zatwierdzona, 0 zgłoszonych błędów |
