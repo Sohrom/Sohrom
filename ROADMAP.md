@@ -26,20 +26,18 @@
 | --- | --- | --- | --- |
 | KokoKod | K12 — Subtelne obramowanie pola skanowania | [KokoKod #8](https://github.com/Sohrom/KokoKod/issues/8) | Backlog — wybrany, bez implementacji |
 | KokoKod | K13 — Regulacja intensywności latarki | [KokoKod #9](https://github.com/Sohrom/KokoKod/issues/9) | Backlog — wybrany, bez implementacji |
-| Trasa | T11 — Przenoszenie wierszy uchwytem | [Trasa #10](https://github.com/Sohrom/Trasa/issues/10) | Backlog — wybrany, bez implementacji |
-| Trasa | T16 — Dodatkowe uwagi do zadań | [Trasa #11](https://github.com/Sohrom/Trasa/issues/11) | Backlog — wybrany, bez implementacji |
 | Trasa | T17 — Grupowe checkboxy | [Trasa #12](https://github.com/Sohrom/Trasa/issues/12) | Backlog — wybrany, bez implementacji |
 | Trasa | T20 — Wybór daty archiwizowanej trasy | [Trasa #13](https://github.com/Sohrom/Trasa/issues/13) | Backlog — wybrany, bez implementacji |
 
-Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierdzono w QA-057; pasek postępu Trasy zatwierdzono w QA-055; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Pierwsza runda została zakończona. W drugiej rundzie (29.11.2026) autor wybrał 6 z 20 propozycji: 2 dla KokoKod i 4 dla Trasy, z poprawkami zapisanymi w zgłoszeniach. Pozostałe 14 odrzucono; nie stanowią backlogu. Szczegóły w prywatnych repozytoriach. Numery wersji i kolejność realizacji nieustalone.
+Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierdzono w QA-057; pasek postępu Trasy zatwierdzono w QA-055; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Pierwsza runda została zakończona. W drugiej rundzie (29.11.2026) autor wybrał 6 z 20 propozycji: 2 dla KokoKod i 4 dla Trasy, z poprawkami zapisanymi w zgłoszeniach. Pozostałe 14 odrzucono; nie stanowią backlogu. Szczegóły w prywatnych repozytoriach. T11 i T16 autor zlecił łącznie w Trasie 2.7; pozostałe cztery propozycje pozostają bez ustalonych wersji i kolejności.
 
 ## Do wykonania / W trakcie / Testowanie
 
 | Praca | Status |
 | --- | --- |
-| — | Brak aktywnych prac w tej sekcji |
+| Trasa 2.7 — T11 i T16: przeciąganie wierszy i uwagi | Testowanie — [Trasa #10](https://github.com/Sohrom/Trasa/issues/10), [Trasa #11](https://github.com/Sohrom/Trasa/issues/11), kompilacja #13 udana; oczekuje na QA |
 
-Trzy pomysły na nowe aplikacje oraz sześć wybranych usprawnień istniejących aplikacji pozostają w backlogu. Autor nie zlecił jeszcze implementacji.
+Trzy pomysły na nowe aplikacje i cztery usprawnienia istniejących aplikacji pozostają w backlogu (K12, K13, T17, T20). T11 i T16 są w testowaniu.
 
 ## Zakończone
 
