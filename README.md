@@ -38,7 +38,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
 | KokoKod | 2.4 (240) | Udana, #35 | 20/20 OK — zatwierdzona |
-| Trasa | 3.0 (30000) | Kompilacja wydania głównego oczekuje | Oczekuje na QA-063; ostatnia zatwierdzona: 2.9 (#18), 27/27 OK |
+| Trasa | 3.0 (30000) | Udana, #20 | Oczekuje na QA-063; ostatnia zatwierdzona: 2.9 (#18), 27/27 OK |
 
 **QA-062 · 29.11.2026:** Trasa 2.9 (#18): 27/27 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Autor potwierdził naprawę edytora, trwałość danych po restarcie, grupowe checkboxy oraz regresję dotychczasowych funkcji na Samsung Galaxy S25 Ultra. Wersja finalna, stabilna na obecnym etapie; brak dalszych poprawek.
 
