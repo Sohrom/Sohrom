@@ -31,7 +31,7 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 | Praca | Status |
 | --- | --- |
-| Trasa 3.0.1 — korekta odstępów checkboxów przy blokowaniu | Testowanie — [Trasa #28](https://github.com/Sohrom/Trasa/issues/28); #22 udana, QA-067 oczekuje |
+| — | Brak aktywnych prac w tej sekcji |
 
 Trzy pomysły na nowe aplikacje pozostają w backlogu; K13 świadomie anulowano z powodu ograniczeń publicznych API Androida i aparatu podczas skanowania; stabilność skanera ma pierwszeństwo przed dodatkową funkcją. K13 nie należy do backlogu; K12 zatwierdzono w QA-064 (13/13 OK). Pięć z sześciu wybranych usprawnień drugiej rundy zatwierdzono, jedno świadomie anulowano bez realizacji docelowej; druga runda zamknięta zakresowo. T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059, T20 w QA-060 na 2.8.1. Poprawka uwag 2.8.2 zaakceptowana w QA-061; T17 i naprawa błędu edytora zatwierdzone w QA-062. Trasa 2.9 (#18) była poprzednim stabilnym wydaniem; wszystkie cztery wybrane usprawnienia Trasy z drugiej rundy zakończone. Autor zlecił uproszczenie menu i edycję daty archiwalnej trasy, następnie wybrał numer głównego wydania 3.0 zamiast roboczej 2.9.1. QA-063: 49/49 OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Trasa 3.0 (#20) zatwierdzona jako stabilne wydanie główne.
 
@@ -39,6 +39,7 @@ Trzy pomysły na nowe aplikacje pozostają w backlogu; K13 świadomie anulowano 
 
 | Praca | Wynik |
 | --- | --- |
+| Trasa 3.0.1 (#22) — wyrównanie odstępów checkboxów | QA-067: 6/6 OK, brak uwag; zatwierdzono; [Trasa #28](https://github.com/Sohrom/Trasa/issues/28) |
 | Konserwacja CI KokoKod #41 i Trasa #21 — Node.js 24 | QA-066: 12/12 OK (6/6 każda aplikacja), brak uwag; zatwierdzono; [KokoKod #15](https://github.com/Sohrom/KokoKod/issues/15), [Trasa #26](https://github.com/Sohrom/Trasa/issues/26) |
 | KokoKod 2.6–2.6.2 — K13 | Wycofane eksperymenty; [KokoKod #9](https://github.com/Sohrom/KokoKod/issues/9) — anulowane z powodu ograniczeń Androida i aparatu, priorytet stabilności; QA-065 anulowany, powrót do 2.5 (263), #40 udana |
 | KokoKod 2.5 (#36) — K12 i turkusowe oznaczenie aktualnej wersji | QA-064: 13/13 OK; zatwierdzona, brak uwag; [KokoKod #8](https://github.com/Sohrom/KokoKod/issues/8) |
