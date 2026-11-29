@@ -38,7 +38,9 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
 | KokoKod | 2.4 (240) | Udana, #35 | 20/20 OK — zatwierdzona |
-| Trasa | 2.7 (20700) | Udana, #13 | Oczekuje na QA; ostatnia zatwierdzona: 2.6.1 (#12), 23/23 OK |
+| Trasa | 2.7.1 (20701) | Kompilacja #14 w toku | Oczekuje na QA; ostatnia zatwierdzona: 2.7 (#13), 31/31 OK |
+
+**QA-058 · 29.11.2026:** Trasa 2.7 (#13): 31/31 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Autor zaakceptował wszystkie testy na Samsung Galaxy S25 Ultra i zlecił osobną zmianę zakresu 2.7.1 — uchwyty i uwagi tylko przy zadaniach z checkboxami.
 
 **QA-057 · 29.11.2026:** Trasa 2.6.1 (#12): 23/23 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Testy autora na Samsung Galaxy S25 Ultra obejmują większe menu, godziny odhaczania oraz regresję archiwum 2.6. Wydanie zatwierdzone w zakresie raportu.
 
@@ -62,7 +64,7 @@ Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów 
 
 ### Trasa — ogarnij chaos, zanim chaos ogarnie Ciebie
 
-Jedna stale zapisywana notatka, checklisty, formatowanie, motyw jasny i ciemny, blokada edycji oraz kopie zapasowe. W 2.5 dodano cienki turkusowy pasek postępu oparty wyłącznie na checkboxach, bez wyświetlania liczb i procentów. W 2.5.1 pasek zmienia kolor na zielony po ukończeniu wszystkich zadań. W 2.6 dodano lokalne archiwum tras, wyszukiwanie, podgląd, szablony i kopie zapasowe. W 2.6.1 dodano większe menu Opcje i godziny odhaczania w archiwum; funkcje zatwierdzone w QA-057. W 2.7 dodano przeciąganie wierszy i dodatkowe uwagi do zadań, również w archiwum; test fizyczny oczekuje. Bez zbędnego kombajnu funkcji. Narzędzie stworzone do codziennego użytku w trasie.
+Jedna stale zapisywana notatka, checklisty, formatowanie, motyw jasny i ciemny, blokada edycji oraz kopie zapasowe. W 2.5 dodano cienki turkusowy pasek postępu oparty wyłącznie na checkboxach, bez wyświetlania liczb i procentów. W 2.5.1 pasek zmienia kolor na zielony po ukończeniu wszystkich zadań. W 2.6 dodano lokalne archiwum tras, wyszukiwanie, podgląd, szablony i kopie zapasowe. W 2.6.1 dodano większe menu Opcje i godziny odhaczania w archiwum; funkcje zatwierdzone w QA-057. W 2.7 dodano przeciąganie wierszy i dodatkowe uwagi do zadań, również w archiwum (QA-058). W 2.7.1 ograniczono uchwyty i uwagi do zadań z checkboxami; test fizyczny oczekuje. Bez zbędnego kombajnu funkcji. Narzędzie stworzone do codziennego użytku w trasie.
 
 **Założenie:** prostota jest funkcją, nie brakiem funkcji.
 
