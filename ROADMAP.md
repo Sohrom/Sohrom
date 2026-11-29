@@ -33,7 +33,7 @@ Z pięciu pomysłów wybranych 29.11.2026 dwa pozostają w backlogu; pasek post�
 
 | Praca | Status |
 | --- | --- |
-| Trasa 2.5 — pasek postępu | W trakcie — kod scalony, kompilacja #9 trwa |
+| Trasa 2.5 — pasek postępu | Testowanie — kompilacja #9 udana, oczekuje na QA-055 |
 
 Trzy pomysły na nowe aplikacje i dwa usprawnienia istniejących aplikacji pozostają w backlogu.
 
