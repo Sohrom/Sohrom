@@ -29,13 +29,11 @@
 | Trasa | Archiwum poprzednich tras | [Trasa #3](https://github.com/Sohrom/Trasa/issues/3) | Backlog |
 | Trasa | Automatyczny zapis czasu wykonania zadania | [Trasa #4](https://github.com/Sohrom/Trasa/issues/4) | Backlog |
 
-Z pięciu pomysłów wybranych 29.11.2026 cztery pozostają w backlogu; szybkie poziomy przybliżenia przeniesiono do realizacji. Zakres pozostałych zmian do uzgodnienia. Szczegóły w prywatnych repozytoriach.
+Z pięciu pomysłów wybranych 29.11.2026 cztery pozostają w backlogu; szybkie poziomy przybliżenia zrealizowano i zatwierdzono w QA-053. Zakres pozostałych zmian do uzgodnienia. Szczegóły w prywatnych repozytoriach.
 
 ## Do wykonania / W trakcie / Testowanie
 
-| Praca | Status |
-| --- | --- |
-| KokoKod 2.3 — szybkie poziomy zoomu | Testowanie — kompilacja #34 udana, oczekuje na QA-053 |
+Brak prac w realizacji lub oczekujących na testy.
 
 Trzy pomysły na nowe aplikacje i cztery usprawnienia istniejących aplikacji pozostają w backlogu.
 
@@ -43,6 +41,7 @@ Trzy pomysły na nowe aplikacje i cztery usprawnienia istniejących aplikacji po
 
 | Praca | Wynik |
 | --- | --- |
+| KokoKod 2.3 (#34) — szybkie poziomy zoomu | QA-053: 14/14 testów OK; zatwierdzona, wszystkie poziomy aktywne na urządzeniu testowym |
 | KokoKod 2.2 (#33) — kopiowanie i historie | QA-052: 36/36 testów OK; zatwierdzona, 0 zgłoszonych błędów |
 | KokoKod 2.1.2 (#32) | 24/24 testów OK; zatwierdzona |
 | Trasa 2.4.4 (#8) | 27/27 testów OK; zatwierdzona |
