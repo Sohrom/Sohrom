@@ -38,7 +38,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
 | KokoKod | 2.4 (240) | Udana, #35 | 20/20 OK — zatwierdzona |
-| Trasa | 2.8.2 (20802) | Kompilacja #17 w toku | Oczekuje na QA; ostatnia zatwierdzona: 2.8.1 (#16), 18/18 OK |
+| Trasa | 2.8.2 (20802) | Udana, #17 | Oczekuje na QA; ostatnia zatwierdzona: 2.8.1 (#16), 18/18 OK |
 
 **QA-060 · 29.11.2026:** Trasa 2.8.1 (#16): 18/18 OK na podstawie zbiorczego potwierdzenia wszystkich pozycji przez autora. T20 zatwierdzono po poprawce kalendarza. Wersja 2.8 (#15) niezatwierdzona. Osobna poprawka prezentacji uwag w 2.8.2 oczekuje na test.
 
