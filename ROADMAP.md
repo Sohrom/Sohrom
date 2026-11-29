@@ -27,17 +27,16 @@
 | KokoKod | K12 — Subtelne obramowanie pola skanowania | [KokoKod #8](https://github.com/Sohrom/KokoKod/issues/8) | Backlog — wybrany, bez implementacji |
 | KokoKod | K13 — Regulacja intensywności latarki | [KokoKod #9](https://github.com/Sohrom/KokoKod/issues/9) | Backlog — wybrany, bez implementacji |
 | Trasa | T17 — Grupowe checkboxy | [Trasa #12](https://github.com/Sohrom/Trasa/issues/12) | Backlog — wybrany, bez implementacji |
-| Trasa | T20 — Wybór daty archiwizowanej trasy | [Trasa #13](https://github.com/Sohrom/Trasa/issues/13) | Backlog — wybrany, bez implementacji |
 
-Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierdzono w QA-057; pasek postępu Trasy zatwierdzono w QA-055; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Pierwsza runda została zakończona. W drugiej rundzie (29.11.2026) autor wybrał 6 z 20 propozycji: 2 dla KokoKod i 4 dla Trasy, z poprawkami zapisanymi w zgłoszeniach. Pozostałe 14 odrzucono; nie stanowią backlogu. Szczegóły w prywatnych repozytoriach. T11 i T16 autor zlecił łącznie w Trasie 2.7; pozostałe cztery propozycje pozostają bez ustalonych wersji i kolejności.
+Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierdzono w QA-057; pasek postępu Trasy zatwierdzono w QA-055; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Pierwsza runda została zakończona. W drugiej rundzie (29.11.2026) autor wybrał 6 z 20 propozycji: 2 dla KokoKod i 4 dla Trasy, z poprawkami zapisanymi w zgłoszeniach. Pozostałe 14 odrzucono; nie stanowią backlogu. Szczegóły w prywatnych repozytoriach. T11 i T16 autor zlecił łącznie w Trasie 2.7; T20 autor zlecił w wersji 2.8; pozostałe trzy propozycje pozostają bez ustalonych wersji i kolejności.
 
 ## Do wykonania / W trakcie / Testowanie
 
 | Praca | Status |
 | --- | --- |
-| — | Brak aktywnych prac w tej sekcji |
+| Trasa 2.8 — T20: wybór daty archiwizowanej trasy | Testowanie — [Trasa #13](https://github.com/Sohrom/Trasa/issues/13), kompilacja #15 udana; oczekuje na QA |
 
-Trzy pomysły na nowe aplikacje i cztery usprawnienia istniejących aplikacji pozostają w backlogu (K12, K13, T17, T20). T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059.
+Trzy pomysły na nowe aplikacje i trzy usprawnienia istniejących aplikacji pozostają w backlogu (K12, K13, T17). T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059.
 
 ## Zakończone
 
