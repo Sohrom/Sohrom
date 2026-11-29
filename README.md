@@ -37,8 +37,8 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
-| KokoKod | 2.5 (263) | Udana, #41 (kontrola CI) | Oryginalna 2.5 (#36), QA-064 13/13 OK; test powrotu i CI oczekuje |
-| Trasa | 3.0 (30000) | Udana, #21 (kontrola CI) | QA-063: 49/49 OK (#20); test #21 oczekuje |
+| KokoKod | 2.5 (263) | Udana, #41 (kontrola CI) | QA-066: 6/6 OK (#41) — zatwierdzona; powrót 2.5 potwierdzony |
+| Trasa | 3.0 (30000) | Udana, #21 (kontrola CI) | QA-066: 6/6 OK (#21) — zatwierdzona; QA-063: 49/49 OK (#20) |
 
 **QA-064 · 29.11.2026:** KokoKod 2.5 (#36): 13/13 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Autor potwierdził obramowanie pola, zielony sygnał poprawnego odczytu, turkusowe oznaczenie bieżącej wersji i regresję w zakresie formularza na Samsung Galaxy S25 Ultra. K12 zatwierdzono.
 
@@ -70,7 +70,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 ### KokoKod — dziobnij, zeskanuj, wróć do roboty
 
-Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów z aparatu i galerii, zoom, latarkę, opcjonalny dźwięk i wibrację, schowek oraz automatyczne przekazywanie wyników do obsługiwanych pól. Współpracuje z MacroDroidem. W wersji 2.2 dodano ręczne kopiowanie bieżącego kodu i diagnostyki oraz dwie rozwijane historie po 10 poprzednich pozycji. W wersji 2.3 dodano sześć tekstowych poziomów zoomu (1×–10× w zakresie aparatu), współpracujących z gestem dwóch palców. W 2.4 dodano inteligentne wspomaganie skanowania: tryby oświetlenia, wskazówki odległości i ostrości, opcjonalne AF/autozoom oraz kontekstowe komunikaty. W 2.5 dodano subtelne obramowanie pola skanowania z zielonym potwierdzeniem odczytu i turkusowe oznaczenie aktualnej wersji; QA-064: 13/13 OK; wydanie zatwierdzone. Wydania 2.6–2.6.2 były eksperymentami K13, wycofanymi na decyzję autora 29.11.2026 po stwierdzeniu ograniczeń regulacji latarki podczas skanowania na Galaxy S25 Ultra. Powrócono do funkcjonalności 2.5 i CameraX 1.4.2; versionCode 263 umożliwia aktualizację z wersji eksperymentalnych. QA-065 anulowany bez zatwierdzenia. K13 świadomie anulowano z powodu ograniczeń publicznych API Androida i implementacji aparatu na urządzeniu testowym podczas skanowania. Stabilność i niezawodność działającego skanera mają pierwszeństwo przed dodatkową funkcją. K13 nie należy do backlogu; fizyczny test kompilacji #40 pozostaje do potwierdzenia.
+Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów z aparatu i galerii, zoom, latarkę, opcjonalny dźwięk i wibrację, schowek oraz automatyczne przekazywanie wyników do obsługiwanych pól. Współpracuje z MacroDroidem. W wersji 2.2 dodano ręczne kopiowanie bieżącego kodu i diagnostyki oraz dwie rozwijane historie po 10 poprzednich pozycji. W wersji 2.3 dodano sześć tekstowych poziomów zoomu (1×–10× w zakresie aparatu), współpracujących z gestem dwóch palców. W 2.4 dodano inteligentne wspomaganie skanowania: tryby oświetlenia, wskazówki odległości i ostrości, opcjonalne AF/autozoom oraz kontekstowe komunikaty. W 2.5 dodano subtelne obramowanie pola skanowania z zielonym potwierdzeniem odczytu i turkusowe oznaczenie aktualnej wersji; QA-064: 13/13 OK; wydanie zatwierdzone. Wydania 2.6–2.6.2 były eksperymentami K13, wycofanymi na decyzję autora 29.11.2026 po stwierdzeniu ograniczeń regulacji latarki podczas skanowania na Galaxy S25 Ultra. Powrócono do funkcjonalności 2.5 i CameraX 1.4.2; versionCode 263 umożliwia aktualizację z wersji eksperymentalnych. QA-065 anulowany bez zatwierdzenia. K13 świadomie anulowano z powodu ograniczeń publicznych API Androida i implementacji aparatu na urządzeniu testowym podczas skanowania. Stabilność i niezawodność działającego skanera mają pierwszeństwo przed dodatkową funkcją. K13 nie należy do backlogu; powrót funkcjonalności potwierdzono na #41 w QA-066, bez osobnego testu #40.
 
 **Założenie:** skanowanie ma przyspieszać pracę, a nie być kolejnym zadaniem do wykonania.
 
@@ -175,4 +175,4 @@ Pomysł nie jest obietnicą wydania. Kura najpierw sprawdza, czy ziarno warte dz
 
 ### Konserwacja infrastruktury CI — 29.11.2026
 
-Obie aplikacje: migracja akcji GitHub do Node.js 24, bez zmiany kodu aplikacji, numerów wersji ani kluczy podpisu. Trasa #21: udana, log bez ostrzeżeń; KokoKod #41: udana; log bez ostrzeżeń Node.js 20/setup-java v4, pozostają trzy ostrzeżenia kompilatora Kotlin o API Androida. Fizyczny QA obu kompilacji oczekuje.
+Obie aplikacje: migracja akcji GitHub do Node.js 24, bez zmiany kodu aplikacji, numerów wersji ani kluczy podpisu. Trasa #21: udana, log bez ostrzeżeń; KokoKod #41: udana; log bez ostrzeżeń Node.js 20/setup-java v4, pozostają trzy ostrzeżenia kompilatora Kotlin o API Androida. **QA-066 (29.11.2026): 12/12 OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag.** KokoKod #41: 6/6, Trasa #21: 6/6 na Samsung Galaxy S25 Ultra. Konserwacja zakończona; obie kompilacje zatwierdzone.
