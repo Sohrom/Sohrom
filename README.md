@@ -37,7 +37,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
-| KokoKod | 2.5 (263) | #40 — in_progress | Oryginalna 2.5 (#36), QA-064 13/13 OK; K13 odłożone |
+| KokoKod | 2.5 (263) | Udana, #40 | Oryginalna 2.5 (#36), QA-064 13/13 OK; K13 anulowane |
 | Trasa | 3.0 (30000) | Udana, #20 | QA-063: 49/49 OK — stabilne wydanie główne |
 
 **QA-064 · 29.11.2026:** KokoKod 2.5 (#36): 13/13 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Autor potwierdził obramowanie pola, zielony sygnał poprawnego odczytu, turkusowe oznaczenie bieżącej wersji i regresję w zakresie formularza na Samsung Galaxy S25 Ultra. K12 zatwierdzono.
@@ -70,7 +70,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 ### KokoKod — dziobnij, zeskanuj, wróć do roboty
 
-Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów z aparatu i galerii, zoom, latarkę, opcjonalny dźwięk i wibrację, schowek oraz automatyczne przekazywanie wyników do obsługiwanych pól. Współpracuje z MacroDroidem. W wersji 2.2 dodano ręczne kopiowanie bieżącego kodu i diagnostyki oraz dwie rozwijane historie po 10 poprzednich pozycji. W wersji 2.3 dodano sześć tekstowych poziomów zoomu (1×–10× w zakresie aparatu), współpracujących z gestem dwóch palców. W 2.4 dodano inteligentne wspomaganie skanowania: tryby oświetlenia, wskazówki odległości i ostrości, opcjonalne AF/autozoom oraz kontekstowe komunikaty. W 2.5 dodano subtelne obramowanie pola skanowania z zielonym potwierdzeniem odczytu i turkusowe oznaczenie aktualnej wersji; QA-064: 13/13 OK; wydanie zatwierdzone. Wydania 2.6–2.6.2 były eksperymentami K13, wycofanymi na decyzję autora 29.11.2026 po stwierdzeniu ograniczeń regulacji latarki podczas skanowania na Galaxy S25 Ultra. Powrócono do funkcjonalności 2.5 i CameraX 1.4.2; versionCode 263 umożliwia aktualizację z wersji eksperymentalnych. QA-065 anulowany bez zatwierdzenia.
+Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów z aparatu i galerii, zoom, latarkę, opcjonalny dźwięk i wibrację, schowek oraz automatyczne przekazywanie wyników do obsługiwanych pól. Współpracuje z MacroDroidem. W wersji 2.2 dodano ręczne kopiowanie bieżącego kodu i diagnostyki oraz dwie rozwijane historie po 10 poprzednich pozycji. W wersji 2.3 dodano sześć tekstowych poziomów zoomu (1×–10× w zakresie aparatu), współpracujących z gestem dwóch palców. W 2.4 dodano inteligentne wspomaganie skanowania: tryby oświetlenia, wskazówki odległości i ostrości, opcjonalne AF/autozoom oraz kontekstowe komunikaty. W 2.5 dodano subtelne obramowanie pola skanowania z zielonym potwierdzeniem odczytu i turkusowe oznaczenie aktualnej wersji; QA-064: 13/13 OK; wydanie zatwierdzone. Wydania 2.6–2.6.2 były eksperymentami K13, wycofanymi na decyzję autora 29.11.2026 po stwierdzeniu ograniczeń regulacji latarki podczas skanowania na Galaxy S25 Ultra. Powrócono do funkcjonalności 2.5 i CameraX 1.4.2; versionCode 263 umożliwia aktualizację z wersji eksperymentalnych. QA-065 anulowany bez zatwierdzenia. K13 świadomie anulowano z powodu ograniczeń publicznych API Androida i implementacji aparatu na urządzeniu testowym podczas skanowania. Stabilność i niezawodność działającego skanera mają pierwszeństwo przed dodatkową funkcją. K13 nie należy do backlogu; fizyczny test kompilacji #40 pozostaje do potwierdzenia.
 
 **Założenie:** skanowanie ma przyspieszać pracę, a nie być kolejnym zadaniem do wykonania.
 
