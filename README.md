@@ -38,7 +38,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
 | KokoKod | 2.4 (240) | Udana, #35 | 20/20 OK — zatwierdzona |
-| Trasa | 2.7.1 (20701) | Kompilacja #14 w toku | Oczekuje na QA; ostatnia zatwierdzona: 2.7 (#13), 31/31 OK |
+| Trasa | 2.7.1 (20701) | Udana, #14 | Oczekuje na QA; ostatnia zatwierdzona: 2.7 (#13), 31/31 OK |
 
 **QA-058 · 29.11.2026:** Trasa 2.7 (#13): 31/31 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Autor zaakceptował wszystkie testy na Samsung Galaxy S25 Ultra i zlecił osobną zmianę zakresu 2.7.1 — uchwyty i uwagi tylko przy zadaniach z checkboxami.
 
