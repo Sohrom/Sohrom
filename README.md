@@ -184,4 +184,4 @@ Obie aplikacje: migracja akcji GitHub do Node.js 24, bez zmiany kodu aplikacji, 
 
 [**🐔 Kura Software Enterprise — pobieranie aplikacji**](https://github.com/Sohrom/Kura-Software-Enterprise)
 
-Publiczny katalog stabilnych wydań Androida. Kod źródłowy projektów pozostaje prywatny. Pobieranie APK zostanie udostępnione po zakończeniu konfiguracji i kontroli bezpieczeństwa.
+Publiczny katalog stabilnych wydań Androida. Kod źródłowy projektów pozostaje prywatny. Połączenie dystrybucyjne obu projektów zweryfikowano. Pierwsze publiczne APK będą dostępne po technicznej kontroli i ponownym QA kompilacji produkcyjnych.
