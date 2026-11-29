@@ -31,7 +31,7 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 | Praca | Status |
 | --- | --- |
-| — | Brak aktywnych prac w tej sekcji |
+| Trasa 3.0.1 — korekta odstępów checkboxów przy blokowaniu | Testowanie — [Trasa #28](https://github.com/Sohrom/Trasa/issues/28); #22 w toku, QA-067 oczekuje |
 
 Trzy pomysły na nowe aplikacje pozostają w backlogu; K13 świadomie anulowano z powodu ograniczeń publicznych API Androida i aparatu podczas skanowania; stabilność skanera ma pierwszeństwo przed dodatkową funkcją. K13 nie należy do backlogu; K12 zatwierdzono w QA-064 (13/13 OK). Pięć z sześciu wybranych usprawnień drugiej rundy zatwierdzono, jedno świadomie anulowano bez realizacji docelowej; druga runda zamknięta zakresowo. T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059, T20 w QA-060 na 2.8.1. Poprawka uwag 2.8.2 zaakceptowana w QA-061; T17 i naprawa błędu edytora zatwierdzone w QA-062. Trasa 2.9 (#18) była poprzednim stabilnym wydaniem; wszystkie cztery wybrane usprawnienia Trasy z drugiej rundy zakończone. Autor zlecił uproszczenie menu i edycję daty archiwalnej trasy, następnie wybrał numer głównego wydania 3.0 zamiast roboczej 2.9.1. QA-063: 49/49 OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Trasa 3.0 (#20) zatwierdzona jako stabilne wydanie główne.
 
