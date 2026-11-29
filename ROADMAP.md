@@ -33,7 +33,7 @@ Z pięciu pomysłów wybranych 29.11.2026 dwa pozostają w backlogu; pasek post�
 
 | Praca | Status |
 | --- | --- |
-| Trasa — sygnalizacja ukończenia trasy (planowana 2.5.1) | Do wykonania — [Trasa #6](https://github.com/Sohrom/Trasa/issues/6), bez implementacji |
+| Trasa 2.5.1 — sygnalizacja ukończenia trasy | Testowanie — [Trasa #6](https://github.com/Sohrom/Trasa/issues/6), kompilacja #10 udana; oczekuje na test fizyczny |
 
 Trzy pomysły na nowe aplikacje i dwa usprawnienia istniejących aplikacji pozostają w backlogu.
 
