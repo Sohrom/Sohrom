@@ -37,7 +37,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
-| KokoKod | 2.4 (240) | #35 — w toku | Oczekuje na test; ostatnia zatwierdzona: 2.3 (#34), 14/14 OK |
+| KokoKod | 2.4 (240) | Udana, #35 | Oczekuje na test; ostatnia zatwierdzona: 2.3 (#34), 14/14 OK |
 | Trasa | 2.4.4 (20404) | Udana, #8 | 27/27 OK — zatwierdzona |
 
 **QA-053 · 29.11.2026:** KokoKod 2.3 (#34): 14/14 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Wszystkie sześć poziomów przybliżenia aktywne na Samsung Galaxy S25 Ultra. Wersja zatwierdzona w zakresie raportu autora.

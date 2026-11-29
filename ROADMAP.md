@@ -34,7 +34,7 @@ Z pięciu pomysłów wybranych 29.11.2026 trzy pozostają w backlogu; szybkie po
 
 | Praca | Status |
 | --- | --- |
-| KokoKod 2.4 — inteligentne wspomaganie skanowania | W trakcie — kod scalony, kompilacja #35 trwa |
+| KokoKod 2.4 — inteligentne wspomaganie skanowania | Testowanie — kompilacja #35 udana, oczekuje na QA-054 |
 
 Trzy pomysły na nowe aplikacje i trzy usprawnienia istniejących aplikacji pozostają w backlogu.
 
