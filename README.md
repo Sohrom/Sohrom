@@ -37,8 +37,10 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
-| KokoKod | 2.5 (250) | Udana, #36 | Oczekuje na QA-064; ostatnia zatwierdzona 2.4 (#35), 20/20 OK |
+| KokoKod | 2.5 (250) | Udana, #36 | QA-064: 13/13 OK — zatwierdzona |
 | Trasa | 3.0 (30000) | Udana, #20 | QA-063: 49/49 OK — stabilne wydanie główne |
+
+**QA-064 · 29.11.2026:** KokoKod 2.5 (#36): 13/13 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Autor potwierdził obramowanie pola, zielony sygnał poprawnego odczytu, turkusowe oznaczenie bieżącej wersji i regresję w zakresie formularza na Samsung Galaxy S25 Ultra. K12 zatwierdzono.
 
 **QA-063 · 29.11.2026:** Trasa 3.0 (#20): 49/49 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Autor uzupełnił T05 w ponownym pełnym raporcie. Stabilne wydanie główne zatwierdzone.
 
@@ -68,7 +70,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 ### KokoKod — dziobnij, zeskanuj, wróć do roboty
 
-Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów z aparatu i galerii, zoom, latarkę, opcjonalny dźwięk i wibrację, schowek oraz automatyczne przekazywanie wyników do obsługiwanych pól. Współpracuje z MacroDroidem. W wersji 2.2 dodano ręczne kopiowanie bieżącego kodu i diagnostyki oraz dwie rozwijane historie po 10 poprzednich pozycji. W wersji 2.3 dodano sześć tekstowych poziomów zoomu (1×–10× w zakresie aparatu), współpracujących z gestem dwóch palców. W 2.4 dodano inteligentne wspomaganie skanowania: tryby oświetlenia, wskazówki odległości i ostrości, opcjonalne AF/autozoom oraz kontekstowe komunikaty. W 2.5 dodano subtelne obramowanie pola skanowania z zielonym potwierdzeniem odczytu i turkusowe oznaczenie aktualnej wersji; QA-064 oczekuje.
+Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów z aparatu i galerii, zoom, latarkę, opcjonalny dźwięk i wibrację, schowek oraz automatyczne przekazywanie wyników do obsługiwanych pól. Współpracuje z MacroDroidem. W wersji 2.2 dodano ręczne kopiowanie bieżącego kodu i diagnostyki oraz dwie rozwijane historie po 10 poprzednich pozycji. W wersji 2.3 dodano sześć tekstowych poziomów zoomu (1×–10× w zakresie aparatu), współpracujących z gestem dwóch palców. W 2.4 dodano inteligentne wspomaganie skanowania: tryby oświetlenia, wskazówki odległości i ostrości, opcjonalne AF/autozoom oraz kontekstowe komunikaty. W 2.5 dodano subtelne obramowanie pola skanowania z zielonym potwierdzeniem odczytu i turkusowe oznaczenie aktualnej wersji; QA-064: 13/13 OK; wydanie zatwierdzone.
 
 **Założenie:** skanowanie ma przyspieszać pracę, a nie być kolejnym zadaniem do wykonania.
 
