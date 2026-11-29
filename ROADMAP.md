@@ -35,14 +35,15 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 | Praca | Status |
 | --- | --- |
-| Trasa 2.7.1 — uchwyty i uwagi tylko dla checkboxów | Testowanie — [Trasa #15](https://github.com/Sohrom/Trasa/issues/15), kompilacja #14 udana; oczekuje na QA |
+| — | Brak aktywnych prac w tej sekcji |
 
-Trzy pomysły na nowe aplikacje i cztery usprawnienia istniejących aplikacji pozostają w backlogu (K12, K13, T17, T20). T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 jest w testowaniu.
+Trzy pomysły na nowe aplikacje i cztery usprawnienia istniejących aplikacji pozostają w backlogu (K12, K13, T17, T20). T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059.
 
 ## Zakończone
 
 | Praca | Wynik |
 | --- | --- |
+| Trasa 2.7.1 (#14) — uchwyty i uwagi tylko dla checkboxów | QA-059: 10/10 OK; zatwierdzona, brak uwag; [Trasa #15](https://github.com/Sohrom/Trasa/issues/15) |
 | Trasa 2.7 (#13) — T11 i T16 | QA-058: 31/31 OK; zatwierdzona; [Trasa #10](https://github.com/Sohrom/Trasa/issues/10), [Trasa #11](https://github.com/Sohrom/Trasa/issues/11) |
 | Trasa 2.6.1 (#12) — godziny odhaczenia i większe Opcje | QA-057: 23/23 testów OK; zatwierdzona, brak uwag; [Trasa #4](https://github.com/Sohrom/Trasa/issues/4) |
 | Trasa 2.6 (#11) — archiwum | Zakończone — regresja archiwum zatwierdzona na 2.6.1 (#12) w QA-057; [Trasa #3](https://github.com/Sohrom/Trasa/issues/3) |
