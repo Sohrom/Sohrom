@@ -37,8 +37,8 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
-| KokoKod | 2.5 (263) | Udana, #40 | Oryginalna 2.5 (#36), QA-064 13/13 OK; K13 anulowane |
-| Trasa | 3.0 (30000) | Udana, #20 | QA-063: 49/49 OK — stabilne wydanie główne |
+| KokoKod | 2.5 (263) | #41 — kontrola CI w toku | Oryginalna 2.5 (#36), QA-064 13/13 OK; test powrotu i CI oczekuje |
+| Trasa | 3.0 (30000) | Udana, #21 (kontrola CI) | QA-063: 49/49 OK (#20); test #21 oczekuje |
 
 **QA-064 · 29.11.2026:** KokoKod 2.5 (#36): 13/13 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Autor potwierdził obramowanie pola, zielony sygnał poprawnego odczytu, turkusowe oznaczenie bieżącej wersji i regresję w zakresie formularza na Samsung Galaxy S25 Ultra. K12 zatwierdzono.
 
@@ -171,3 +171,8 @@ Pomysł nie jest obietnicą wydania. Kura najpierw sprawdza, czy ziarno warte dz
 *..by Sohrom*
 
 </div>
+
+
+### Konserwacja infrastruktury CI — 29.11.2026
+
+Obie aplikacje: migracja akcji GitHub do Node.js 24, bez zmiany kodu aplikacji, numerów wersji ani kluczy podpisu. Trasa #21: udana, log bez ostrzeżeń; KokoKod #41: kompilacja kontrolna uruchomiona. Fizyczny QA obu kompilacji oczekuje.
