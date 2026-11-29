@@ -38,7 +38,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
 | KokoKod | 2.5 (263) | Udana, #41 (kontrola CI) | QA-066: 6/6 OK (#41) — zatwierdzona; powrót 2.5 potwierdzony |
-| Trasa | 3.0.1 (30001) | Udana, #22 | QA-067 oczekuje; ostatnia zatwierdzona 3.0 (#21), QA-066 6/6 OK |
+| Trasa | 3.0.1 (30001) | Udana, #22 | QA-067: 6/6 OK (#22) — zatwierdzona |
 
 **QA-064 · 29.11.2026:** KokoKod 2.5 (#36): 13/13 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Autor potwierdził obramowanie pola, zielony sygnał poprawnego odczytu, turkusowe oznaczenie bieżącej wersji i regresję w zakresie formularza na Samsung Galaxy S25 Ultra. K12 zatwierdzono.
 
@@ -176,3 +176,5 @@ Pomysł nie jest obietnicą wydania. Kura najpierw sprawdza, czy ziarno warte dz
 ### Konserwacja infrastruktury CI — 29.11.2026
 
 Obie aplikacje: migracja akcji GitHub do Node.js 24, bez zmiany kodu aplikacji, numerów wersji ani kluczy podpisu. Trasa #21: udana, log bez ostrzeżeń; KokoKod #41: udana; log bez ostrzeżeń Node.js 20/setup-java v4, pozostają trzy ostrzeżenia kompilatora Kotlin o API Androida. **QA-066 (29.11.2026): 12/12 OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag.** KokoKod #41: 6/6, Trasa #21: 6/6 na Samsung Galaxy S25 Ultra. Konserwacja zakończona; obie kompilacje zatwierdzone.
+
+**QA-067 (29.11.2026):** Trasa 3.0.1 (#22), 6/6 OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Wyrównano minimalne odstępy wierszy z checkboxami niezależnie od blokady i uwag. Poprawka zatwierdzona na Samsung Galaxy S25 Ultra. KokoKod bez zmian.
