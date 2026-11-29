@@ -25,15 +25,15 @@
 | Projekt | Pomysł | Zgłoszenie | Stan |
 | --- | --- | --- | --- |
 
-Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierdzono w QA-057; pasek postępu Trasy zatwierdzono w QA-055; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Pierwsza runda została zakończona. W drugiej rundzie (29.11.2026) autor wybrał 6 z 20 propozycji: 2 dla KokoKod i 4 dla Trasy, z poprawkami zapisanymi w zgłoszeniach. Pozostałe 14 odrzucono; nie stanowią backlogu. Szczegóły w prywatnych repozytoriach. T11 i T16 autor zlecił łącznie w Trasie 2.7; T20 autor zlecił w wersji 2.8; T17 autor zlecił w 2.9 wraz z naprawą edytora; K12 autor zlecił w KokoKod 2.5 wraz z turkusowym znacznikiem obecnie; K13 autor zlecił w KokoKod 2.6; testowanie.
+Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierdzono w QA-057; pasek postępu Trasy zatwierdzono w QA-055; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Pierwsza runda została zakończona. W drugiej rundzie (29.11.2026) autor wybrał 6 z 20 propozycji: 2 dla KokoKod i 4 dla Trasy, z poprawkami zapisanymi w zgłoszeniach. Pozostałe 14 odrzucono; nie stanowią backlogu. Szczegóły w prywatnych repozytoriach. T11 i T16 autor zlecił łącznie w Trasie 2.7; T20 autor zlecił w wersji 2.8; T17 autor zlecił w 2.9 wraz z naprawą edytora; K12 autor zlecił w KokoKod 2.5 wraz z turkusowym znacznikiem obecnie; K13 autor zlecił w KokoKod 2.6; brak regulacji na urządzeniu autora, diagnostyka 2.6.1.
 
 ## Do wykonania / W trakcie / Testowanie
 
 | Praca | Status |
 | --- | --- |
-| KokoKod 2.6 — K13: regulacja intensywności latarki | Testowanie — [KokoKod #9](https://github.com/Sohrom/KokoKod/issues/9), kompilacja #37 w toku; oczekuje na QA-065 |
+| KokoKod 2.6.1 — K13: diagnostyka sprzętowa | W trakcie — [KokoKod #9](https://github.com/Sohrom/KokoKod/issues/9); #37 udana, brak regulacji na urządzeniu autora; QA-065 wstrzymany |
 
-Trzy pomysły na nowe aplikacje pozostają w backlogu; K13 jest w testowaniu; K12 zatwierdzono w QA-064 (13/13 OK). Pięć z sześciu wybranych usprawnień drugiej rundy zakończono. T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059, T20 w QA-060 na 2.8.1. Poprawka uwag 2.8.2 zaakceptowana w QA-061; T17 i naprawa błędu edytora zatwierdzone w QA-062. Trasa 2.9 (#18) była poprzednim stabilnym wydaniem; wszystkie cztery wybrane usprawnienia Trasy z drugiej rundy zakończone. Autor zlecił uproszczenie menu i edycję daty archiwalnej trasy, następnie wybrał numer głównego wydania 3.0 zamiast roboczej 2.9.1. QA-063: 49/49 OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Trasa 3.0 (#20) zatwierdzona jako stabilne wydanie główne.
+Trzy pomysły na nowe aplikacje pozostają w backlogu; K13 jest w diagnostyce; K12 zatwierdzono w QA-064 (13/13 OK). Pięć z sześciu wybranych usprawnień drugiej rundy zakończono. T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059, T20 w QA-060 na 2.8.1. Poprawka uwag 2.8.2 zaakceptowana w QA-061; T17 i naprawa błędu edytora zatwierdzone w QA-062. Trasa 2.9 (#18) była poprzednim stabilnym wydaniem; wszystkie cztery wybrane usprawnienia Trasy z drugiej rundy zakończone. Autor zlecił uproszczenie menu i edycję daty archiwalnej trasy, następnie wybrał numer głównego wydania 3.0 zamiast roboczej 2.9.1. QA-063: 49/49 OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Trasa 3.0 (#20) zatwierdzona jako stabilne wydanie główne.
 
 ## Zakończone
 
