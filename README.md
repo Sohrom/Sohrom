@@ -38,7 +38,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
 | KokoKod | 2.4 (240) | Udana, #35 | 20/20 OK — zatwierdzona |
-| Trasa | 2.6 (20600) | Udana, #11 | Oczekuje na test; ostatnia zatwierdzona: 2.5.1 (#10), 10/10 OK |
+| Trasa | 2.6.1 (20601) | Udana, #12 | Oczekuje na QA; 2.6 ogólnie zaakceptowana przez autora, ostatni pełny QA: 2.5.1 (#10), 10/10 OK |
 
 **QA-056 · 29.11.2026:** Trasa 2.5.1 (#10): 10/10 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Testy autora na Samsung Galaxy S25 Ultra; sygnalizacja ukończenia trasy zatwierdzona w zakresie raportu.
 
@@ -60,7 +60,7 @@ Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów 
 
 ### Trasa — ogarnij chaos, zanim chaos ogarnie Ciebie
 
-Jedna stale zapisywana notatka, checklisty, formatowanie, motyw jasny i ciemny, blokada edycji oraz kopie zapasowe. W 2.5 dodano cienki turkusowy pasek postępu oparty wyłącznie na checkboxach, bez wyświetlania liczb i procentów. W 2.5.1 pasek zmienia kolor na zielony po ukończeniu wszystkich zadań. W 2.6 dodano lokalne archiwum tras, wyszukiwanie, podgląd, szablony i kopie zapasowe; test fizyczny oczekuje. Bez zbędnego kombajnu funkcji. Narzędzie stworzone do codziennego użytku w trasie.
+Jedna stale zapisywana notatka, checklisty, formatowanie, motyw jasny i ciemny, blokada edycji oraz kopie zapasowe. W 2.5 dodano cienki turkusowy pasek postępu oparty wyłącznie na checkboxach, bez wyświetlania liczb i procentów. W 2.5.1 pasek zmienia kolor na zielony po ukończeniu wszystkich zadań. W 2.6 dodano lokalne archiwum tras, wyszukiwanie, podgląd, szablony i kopie zapasowe. W 2.6.1 dodano większe menu Opcje i godziny odhaczania w archiwum; pełny test fizyczny oczekuje. Bez zbędnego kombajnu funkcji. Narzędzie stworzone do codziennego użytku w trasie.
 
 **Założenie:** prostota jest funkcją, nie brakiem funkcji.
 
