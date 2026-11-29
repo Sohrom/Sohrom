@@ -26,14 +26,13 @@
 | --- | --- | --- | --- |
 | — | — | — | Brak kolejnych uzgodnionych usprawnień w backlogu |
 
-Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin przechodzą testowanie; pasek postępu Trasy zatwierdzono w QA-055; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Zakres pozostałych zmian do uzgodnienia. Szczegóły w prywatnych repozytoriach.
+Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierdzono w QA-057; pasek postępu Trasy zatwierdzono w QA-055; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Zakres pozostałych zmian do uzgodnienia. Szczegóły w prywatnych repozytoriach.
 
 ## Do wykonania / W trakcie / Testowanie
 
 | Praca | Status |
 | --- | --- |
-| Trasa 2.6 — archiwum poprzednich tras | Testowanie — [Trasa #3](https://github.com/Sohrom/Trasa/issues/3), kompilacja #11 udana; ogólna akceptacja autora, szczegółowa regresja w QA 2.6.1 |
-| Trasa 2.6.1 — godziny odhaczenia i większe Opcje | Testowanie — [Trasa #4](https://github.com/Sohrom/Trasa/issues/4), kompilacja #12 udana; oczekuje na QA |
+| — | Brak aktywnych prac w tej sekcji |
 
 Trzy pomysły na nowe aplikacje pozostają w backlogu.
 
@@ -41,6 +40,8 @@ Trzy pomysły na nowe aplikacje pozostają w backlogu.
 
 | Praca | Wynik |
 | --- | --- |
+| Trasa 2.6.1 (#12) — godziny odhaczenia i większe Opcje | QA-057: 23/23 testów OK; zatwierdzona, brak uwag; [Trasa #4](https://github.com/Sohrom/Trasa/issues/4) |
+| Trasa 2.6 (#11) — archiwum | Zakończone — regresja archiwum zatwierdzona na 2.6.1 (#12) w QA-057; [Trasa #3](https://github.com/Sohrom/Trasa/issues/3) |
 | Trasa 2.5.1 (#10) — sygnalizacja ukończenia trasy | QA-056: 10/10 testów OK; zatwierdzona, 0 zgłoszonych błędów, brak uwag; [Trasa #6](https://github.com/Sohrom/Trasa/issues/6) |
 | Trasa 2.5 (#9) — pasek postępu | QA-055: 12/12 testów OK; zatwierdzona, 0 zgłoszonych błędów |
 | KokoKod 2.4 (#35) — inteligentne wspomaganie skanowania | QA-054: 20/20 testów OK; zatwierdzona, 0 zgłoszonych błędów |
