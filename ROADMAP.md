@@ -34,7 +34,7 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 | Praca | Status |
 | --- | --- |
-| Trasa 2.8 — T20: wybór daty archiwizowanej trasy | Testowanie — [Trasa #13](https://github.com/Sohrom/Trasa/issues/13), kompilacja #15 udana; oczekuje na QA |
+| Trasa 2.8.1 — T20: wybór daty i kalendarz zgodny z motywem | Testowanie — [Trasa #13](https://github.com/Sohrom/Trasa/issues/13), kompilacja #16 udana; po uwagach autora do 2.8, QA-060 odroczony |
 
 Trzy pomysły na nowe aplikacje i trzy usprawnienia istniejących aplikacji pozostają w backlogu (K12, K13, T17). T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059.
 
