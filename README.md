@@ -37,8 +37,8 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
-| KokoKod | 2.5 (263) | Udana, #41 (kontrola CI) | QA-066: 6/6 OK (#41) — zatwierdzona; powrót 2.5 potwierdzony |
-| Trasa | 3.0.1 (30001) | Udana, #22 | QA-067: 6/6 OK (#22) — zatwierdzona |
+| KokoKod | 2.5 (263) | Udana, #42 (produkcja) | QA-068: 10/10 OK — STABLE |
+| Trasa | 3.0.1 (30001) | Udana, #23 (produkcja) | QA-068: 10/10 OK — STABLE |
 
 **QA-064 · 29.11.2026:** KokoKod 2.5 (#36): 13/13 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Autor potwierdził obramowanie pola, zielony sygnał poprawnego odczytu, turkusowe oznaczenie bieżącej wersji i regresję w zakresie formularza na Samsung Galaxy S25 Ultra. K12 zatwierdzono.
 
@@ -184,4 +184,4 @@ Obie aplikacje: migracja akcji GitHub do Node.js 24, bez zmiany kodu aplikacji, 
 
 [**🐔 Kura Software Enterprise — pobieranie aplikacji**](https://github.com/Sohrom/Kura-Software-Enterprise)
 
-Publiczny katalog stabilnych wydań Androida. Kod źródłowy projektów pozostaje prywatny. Połączenie dystrybucyjne obu projektów zweryfikowano. Pierwsze publiczne APK będą dostępne po technicznej kontroli i ponownym QA kompilacji produkcyjnych.
+Publiczny katalog stabilnych wydań Androida. Kod źródłowy projektów pozostaje prywatny. Centrum działa. KokoKod 2.5 (#42) i Trasa 3.0.1 (#23) są dostępne publicznie jako stabilne APK. QA-068: 20/20 testów fizycznych OK, brak błędów i uwag. Obie publikacje, prywatna archiwizacja i kontrola integralności zakończone pomyślnie. Kolejne stabilne wydania zarejestrowanych aplikacji trafiają do katalogu bez dodatkowej zgody.
