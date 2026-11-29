@@ -33,7 +33,7 @@ Z pięciu pomysłów wybranych 29.11.2026 dwa pozostają w backlogu; pasek post�
 
 | Praca | Status |
 | --- | --- |
-| Trasa 2.5.1 — sygnalizacja ukończenia trasy | Testowanie — [Trasa #6](https://github.com/Sohrom/Trasa/issues/6), kompilacja #10 udana; oczekuje na test fizyczny |
+| — | Brak aktywnych prac w tej sekcji |
 
 Trzy pomysły na nowe aplikacje i dwa usprawnienia istniejących aplikacji pozostają w backlogu.
 
@@ -41,6 +41,7 @@ Trzy pomysły na nowe aplikacje i dwa usprawnienia istniejących aplikacji pozos
 
 | Praca | Wynik |
 | --- | --- |
+| Trasa 2.5.1 (#10) — sygnalizacja ukończenia trasy | QA-056: 10/10 testów OK; zatwierdzona, 0 zgłoszonych błędów, brak uwag; [Trasa #6](https://github.com/Sohrom/Trasa/issues/6) |
 | Trasa 2.5 (#9) — pasek postępu | QA-055: 12/12 testów OK; zatwierdzona, 0 zgłoszonych błędów |
 | KokoKod 2.4 (#35) — inteligentne wspomaganie skanowania | QA-054: 20/20 testów OK; zatwierdzona, 0 zgłoszonych błędów |
 | KokoKod 2.3 (#34) — szybkie poziomy zoomu | QA-053: 14/14 testów OK; zatwierdzona, wszystkie poziomy aktywne na urządzeniu testowym |
