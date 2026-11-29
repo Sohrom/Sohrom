@@ -24,9 +24,14 @@
 
 | Projekt | Pomysł | Zgłoszenie | Stan |
 | --- | --- | --- | --- |
-| — | — | — | Brak kolejnych uzgodnionych usprawnień w backlogu |
+| KokoKod | K12 — Subtelne obramowanie pola skanowania | [KokoKod #8](https://github.com/Sohrom/KokoKod/issues/8) | Backlog — wybrany, bez implementacji |
+| KokoKod | K13 — Regulacja intensywności latarki | [KokoKod #9](https://github.com/Sohrom/KokoKod/issues/9) | Backlog — wybrany, bez implementacji |
+| Trasa | T11 — Przenoszenie wierszy uchwytem | [Trasa #10](https://github.com/Sohrom/Trasa/issues/10) | Backlog — wybrany, bez implementacji |
+| Trasa | T16 — Dodatkowe uwagi do zadań | [Trasa #11](https://github.com/Sohrom/Trasa/issues/11) | Backlog — wybrany, bez implementacji |
+| Trasa | T17 — Grupowe checkboxy | [Trasa #12](https://github.com/Sohrom/Trasa/issues/12) | Backlog — wybrany, bez implementacji |
+| Trasa | T20 — Wybór daty archiwizowanej trasy | [Trasa #13](https://github.com/Sohrom/Trasa/issues/13) | Backlog — wybrany, bez implementacji |
 
-Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierdzono w QA-057; pasek postępu Trasy zatwierdzono w QA-055; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Zakres pozostałych zmian do uzgodnienia. Szczegóły w prywatnych repozytoriach.
+Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierdzono w QA-057; pasek postępu Trasy zatwierdzono w QA-055; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Pierwsza runda została zakończona. W drugiej rundzie (29.11.2026) autor wybrał 6 z 20 propozycji: 2 dla KokoKod i 4 dla Trasy, z poprawkami zapisanymi w zgłoszeniach. Pozostałe 14 odrzucono; nie stanowią backlogu. Szczegóły w prywatnych repozytoriach. Numery wersji i kolejność realizacji nieustalone.
 
 ## Do wykonania / W trakcie / Testowanie
 
@@ -34,7 +39,7 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 | --- | --- |
 | — | Brak aktywnych prac w tej sekcji |
 
-Trzy pomysły na nowe aplikacje pozostają w backlogu.
+Trzy pomysły na nowe aplikacje oraz sześć wybranych usprawnień istniejących aplikacji pozostają w backlogu. Autor nie zlecił jeszcze implementacji.
 
 ## Zakończone
 
