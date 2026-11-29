@@ -38,7 +38,9 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
 | KokoKod | 2.4 (240) | Udana, #35 | 20/20 OK — zatwierdzona |
-| Trasa | 2.5 (20500) | Udana, #9 | Oczekuje na test; ostatnia zatwierdzona: 2.4.4 (#8), 27/27 OK |
+| Trasa | 2.5 (20500) | Udana, #9 | 12/12 OK — zatwierdzona |
+
+**QA-055 · 29.11.2026:** Trasa 2.5 (#9): 12/12 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Testy autora na Samsung Galaxy S25 Ultra; pasek postępu zatwierdzony w zakresie raportu. Kolejne usprawnienie wizualne pozostaje do wykonania.
 
 **QA-054 · 29.11.2026:** KokoKod 2.4 (#35): 20/20 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Testy autora na Samsung Galaxy S25 Ultra; inteligentne wspomaganie skanowania zatwierdzone w zakresie raportu, bez zgłoszonych uwag wymagających poprawek.
 
