@@ -178,3 +178,10 @@ Pomysł nie jest obietnicą wydania. Kura najpierw sprawdza, czy ziarno warte dz
 Obie aplikacje: migracja akcji GitHub do Node.js 24, bez zmiany kodu aplikacji, numerów wersji ani kluczy podpisu. Trasa #21: udana, log bez ostrzeżeń; KokoKod #41: udana; log bez ostrzeżeń Node.js 20/setup-java v4, pozostają trzy ostrzeżenia kompilatora Kotlin o API Androida. **QA-066 (29.11.2026): 12/12 OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag.** KokoKod #41: 6/6, Trasa #21: 6/6 na Samsung Galaxy S25 Ultra. Konserwacja zakończona; obie kompilacje zatwierdzone.
 
 **QA-067 (29.11.2026):** Trasa 3.0.1 (#22), 6/6 OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Wyrównano minimalne odstępy wierszy z checkboxami niezależnie od blokady i uwag. Poprawka zatwierdzona na Samsung Galaxy S25 Ultra. KokoKod bez zmian.
+
+
+## Oficjalne centrum dystrybucji
+
+[**🐔 Kura Software Enterprise — pobieranie aplikacji**](https://github.com/Sohrom/Kura-Software-Enterprise)
+
+Publiczny katalog stabilnych wydań Androida. Kod źródłowy projektów pozostaje prywatny. Pobieranie APK zostanie udostępnione po zakończeniu konfiguracji i kontroli bezpieczeństwa.
