@@ -38,7 +38,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
 | KokoKod | 2.5 (263) | Udana, #41 (kontrola CI) | QA-066: 6/6 OK (#41) — zatwierdzona; powrót 2.5 potwierdzony |
-| Trasa | 3.0 (30000) | Udana, #21 (kontrola CI) | QA-066: 6/6 OK (#21) — zatwierdzona; QA-063: 49/49 OK (#20) |
+| Trasa | 3.0.1 (30001) | #22 — w toku | QA-067 oczekuje; ostatnia zatwierdzona 3.0 (#21), QA-066 6/6 OK |
 
 **QA-064 · 29.11.2026:** KokoKod 2.5 (#36): 13/13 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Autor potwierdził obramowanie pola, zielony sygnał poprawnego odczytu, turkusowe oznaczenie bieżącej wersji i regresję w zakresie formularza na Samsung Galaxy S25 Ultra. K12 zatwierdzono.
 
