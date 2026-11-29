@@ -24,18 +24,19 @@
 
 | Projekt | Pomysł | Zgłoszenie | Stan |
 | --- | --- | --- | --- |
-| KokoKod | Inteligentne wspomaganie skanowania | [KokoKod #4](https://github.com/Sohrom/KokoKod/issues/4) | Backlog |
 | Trasa | Licznik wykonanych zadań | [Trasa #2](https://github.com/Sohrom/Trasa/issues/2) | Backlog |
 | Trasa | Archiwum poprzednich tras | [Trasa #3](https://github.com/Sohrom/Trasa/issues/3) | Backlog |
 | Trasa | Automatyczny zapis czasu wykonania zadania | [Trasa #4](https://github.com/Sohrom/Trasa/issues/4) | Backlog |
 
-Z pięciu pomysłów wybranych 29.11.2026 cztery pozostają w backlogu; szybkie poziomy przybliżenia zrealizowano i zatwierdzono w QA-053. Zakres pozostałych zmian do uzgodnienia. Szczegóły w prywatnych repozytoriach.
+Z pięciu pomysłów wybranych 29.11.2026 trzy pozostają w backlogu; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania przeniesiono do realizacji. Zakres pozostałych zmian do uzgodnienia. Szczegóły w prywatnych repozytoriach.
 
 ## Do wykonania / W trakcie / Testowanie
 
-Brak prac w realizacji lub oczekujących na testy.
+| Praca | Status |
+| --- | --- |
+| KokoKod 2.4 — inteligentne wspomaganie skanowania | W trakcie — kod scalony, kompilacja #35 trwa |
 
-Trzy pomysły na nowe aplikacje i cztery usprawnienia istniejących aplikacji pozostają w backlogu.
+Trzy pomysły na nowe aplikacje i trzy usprawnienia istniejących aplikacji pozostają w backlogu.
 
 ## Zakończone
 

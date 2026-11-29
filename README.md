@@ -37,7 +37,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
-| KokoKod | 2.3 (230) | Udana, #34 | 14/14 OK — zatwierdzona |
+| KokoKod | 2.4 (240) | #35 — w toku | Oczekuje na test; ostatnia zatwierdzona: 2.3 (#34), 14/14 OK |
 | Trasa | 2.4.4 (20404) | Udana, #8 | 27/27 OK — zatwierdzona |
 
 **QA-053 · 29.11.2026:** KokoKod 2.3 (#34): 14/14 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Wszystkie sześć poziomów przybliżenia aktywne na Samsung Galaxy S25 Ultra. Wersja zatwierdzona w zakresie raportu autora.
@@ -48,7 +48,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 ### KokoKod — dziobnij, zeskanuj, wróć do roboty
 
-Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów z aparatu i galerii, zoom, latarkę, opcjonalny dźwięk i wibrację, schowek oraz automatyczne przekazywanie wyników do obsługiwanych pól. Współpracuje z MacroDroidem. W wersji 2.2 dodano ręczne kopiowanie bieżącego kodu i diagnostyki oraz dwie rozwijane historie po 10 poprzednich pozycji. W wersji 2.3 dodano sześć tekstowych poziomów zoomu (1×–10× w zakresie aparatu), współpracujących z gestem dwóch palców.
+Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów z aparatu i galerii, zoom, latarkę, opcjonalny dźwięk i wibrację, schowek oraz automatyczne przekazywanie wyników do obsługiwanych pól. Współpracuje z MacroDroidem. W wersji 2.2 dodano ręczne kopiowanie bieżącego kodu i diagnostyki oraz dwie rozwijane historie po 10 poprzednich pozycji. W wersji 2.3 dodano sześć tekstowych poziomów zoomu (1×–10× w zakresie aparatu), współpracujących z gestem dwóch palców. W 2.4 dodano inteligentne wspomaganie skanowania: tryby oświetlenia, wskazówki odległości i ostrości, opcjonalne AF/autozoom oraz kontekstowe komunikaty.
 
 **Założenie:** skanowanie ma przyspieszać pracę, a nie być kolejnym zadaniem do wykonania.
 
