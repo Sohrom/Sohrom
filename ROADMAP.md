@@ -35,7 +35,7 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 | Praca | Status |
 | --- | --- |
-| Trasa 2.7.1 — uchwyty i uwagi tylko dla checkboxów | Testowanie — [Trasa #15](https://github.com/Sohrom/Trasa/issues/15), kompilacja #14 w toku; oczekuje na QA |
+| Trasa 2.7.1 — uchwyty i uwagi tylko dla checkboxów | Testowanie — [Trasa #15](https://github.com/Sohrom/Trasa/issues/15), kompilacja #14 udana; oczekuje na QA |
 
 Trzy pomysły na nowe aplikacje i cztery usprawnienia istniejących aplikacji pozostają w backlogu (K12, K13, T17, T20). T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 jest w testowaniu.
 
