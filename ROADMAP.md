@@ -33,9 +33,9 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 | Praca | Status |
 | --- | --- |
-| Trasa 2.9.1 — uproszczenie menu i edycja daty w archiwum | Testowanie — [Trasa #23](https://github.com/Sohrom/Trasa/issues/23), kompilacja #19 w toku; oczekuje na QA |
+| Trasa 3.0 — uproszczenie menu i edycja daty w archiwum | Testowanie — [Trasa #23](https://github.com/Sohrom/Trasa/issues/23), robocza #19 udana; kompilacja 3.0 i QA-063 oczekują |
 
-Trzy pomysły na nowe aplikacje i dwa usprawnienia istniejących aplikacji pozostają w backlogu (K12, K13). T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059, T20 w QA-060 na 2.8.1. Poprawka uwag 2.8.2 zaakceptowana w QA-061; T17 i naprawa błędu edytora zatwierdzone w QA-062. Trasa 2.9 (#18) jest finalną, stabilną wersją na obecnym etapie; wszystkie cztery wybrane usprawnienia Trasy z drugiej rundy zakończone. Autor zlecił dodatkową poprawkę 2.9.1: uproszczenie menu i edycja daty archiwalnej trasy.
+Trzy pomysły na nowe aplikacje i dwa usprawnienia istniejących aplikacji pozostają w backlogu (K12, K13). T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059, T20 w QA-060 na 2.8.1. Poprawka uwag 2.8.2 zaakceptowana w QA-061; T17 i naprawa błędu edytora zatwierdzone w QA-062. Trasa 2.9 (#18) jest finalną, stabilną wersją na obecnym etapie; wszystkie cztery wybrane usprawnienia Trasy z drugiej rundy zakończone. Autor zlecił uproszczenie menu i edycję daty archiwalnej trasy, następnie wybrał numer głównego wydania 3.0 zamiast roboczej 2.9.1. Pełne QA-063 oczekuje.
 
 ## Zakończone
 
