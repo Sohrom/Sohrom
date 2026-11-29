@@ -38,7 +38,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
 | KokoKod | 2.4 (240) | Udana, #35 | 20/20 OK — zatwierdzona |
-| Trasa | 2.9 (20900) | Kompilacja #18 w toku | Oczekuje na QA; 2.8.2: podgląd uwag zaakceptowany, zgłoszono odrębny błąd edytora |
+| Trasa | 2.9 (20900) | Udana, #18 | Oczekuje na QA; 2.8.2: podgląd uwag zaakceptowany, zgłoszono odrębny błąd edytora |
 
 **QA-061 · 29.11.2026:** Trasa 2.8.2 (#17): autor zaakceptował poprawkę wyglądu uwag, bez odrębnego formularza; jednocześnie zgłosił błąd usuwania ostatniego zadania. Nie jest to pełna regresja bez błędów. Naprawa i T17 w wersji 2.9.
 
