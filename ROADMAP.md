@@ -25,18 +25,19 @@
 | Projekt | Pomysł | Zgłoszenie | Stan |
 | --- | --- | --- | --- |
 | KokoKod | Inteligentne wspomaganie skanowania | [KokoKod #4](https://github.com/Sohrom/KokoKod/issues/4) | Backlog |
-| KokoKod | Szybkie poziomy przybliżenia | [KokoKod #5](https://github.com/Sohrom/KokoKod/issues/5) | Backlog |
 | Trasa | Licznik wykonanych zadań | [Trasa #2](https://github.com/Sohrom/Trasa/issues/2) | Backlog |
 | Trasa | Archiwum poprzednich tras | [Trasa #3](https://github.com/Sohrom/Trasa/issues/3) | Backlog |
 | Trasa | Automatyczny zapis czasu wykonania zadania | [Trasa #4](https://github.com/Sohrom/Trasa/issues/4) | Backlog |
 
-Pięć pomysłów wybranych przez autora 29.11.2026 do późniejszej realizacji. Zakres, priorytety, wersje i terminy do uzgodnienia; bez rozpoczęcia implementacji. Szczegóły w prywatnych repozytoriach.
+Z pięciu pomysłów wybranych 29.11.2026 cztery pozostają w backlogu; szybkie poziomy przybliżenia przeniesiono do realizacji. Zakres pozostałych zmian do uzgodnienia. Szczegóły w prywatnych repozytoriach.
 
 ## Do wykonania / W trakcie / Testowanie
 
-Brak prac w realizacji lub oczekujących na testy.
+| Praca | Status |
+| --- | --- |
+| KokoKod 2.3 — szybkie poziomy zoomu | W trakcie — kod scalony, kompilacja #34 trwa |
 
-Trzy pomysły na nowe aplikacje i pięć usprawnień istniejących aplikacji pozostają w backlogu.
+Trzy pomysły na nowe aplikacje i cztery usprawnienia istniejących aplikacji pozostają w backlogu.
 
 ## Zakończone
 
