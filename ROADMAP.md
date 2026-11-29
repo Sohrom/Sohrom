@@ -33,14 +33,15 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 | Praca | Status |
 | --- | --- |
-| Trasa 3.0 — uproszczenie menu i edycja daty w archiwum | Testowanie — [Trasa #23](https://github.com/Sohrom/Trasa/issues/23), kompilacja #20 udana; QA-063: 48/49 OK, T05 bez odpowiedzi; wydanie niezatwierdzone |
+| — | Brak aktywnych prac w tej sekcji |
 
-Trzy pomysły na nowe aplikacje i dwa usprawnienia istniejących aplikacji pozostają w backlogu (K12, K13). T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059, T20 w QA-060 na 2.8.1. Poprawka uwag 2.8.2 zaakceptowana w QA-061; T17 i naprawa błędu edytora zatwierdzone w QA-062. Trasa 2.9 (#18) jest finalną, stabilną wersją na obecnym etapie; wszystkie cztery wybrane usprawnienia Trasy z drugiej rundy zakończone. Autor zlecił uproszczenie menu i edycję daty archiwalnej trasy, następnie wybrał numer głównego wydania 3.0 zamiast roboczej 2.9.1. QA-063: 48/49 OK, 0 błędów, 0 nietestowanych, 1 bez odpowiedzi (T05); Issue #23 pozostaje otwarte do zaliczenia brakującego testu.
+Trzy pomysły na nowe aplikacje i dwa usprawnienia istniejących aplikacji pozostają w backlogu (K12, K13). T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059, T20 w QA-060 na 2.8.1. Poprawka uwag 2.8.2 zaakceptowana w QA-061; T17 i naprawa błędu edytora zatwierdzone w QA-062. Trasa 2.9 (#18) była poprzednim stabilnym wydaniem; wszystkie cztery wybrane usprawnienia Trasy z drugiej rundy zakończone. Autor zlecił uproszczenie menu i edycję daty archiwalnej trasy, następnie wybrał numer głównego wydania 3.0 zamiast roboczej 2.9.1. QA-063: 49/49 OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Trasa 3.0 (#20) zatwierdzona jako stabilne wydanie główne.
 
 ## Zakończone
 
 | Praca | Wynik |
 | --- | --- |
+| Trasa 3.0 (#20) — uproszczenie menu i edycja daty w archiwum | QA-063: 49/49 OK; stabilne wydanie główne; [Trasa #23](https://github.com/Sohrom/Trasa/issues/23) |
 | Trasa 2.9 (#18) — T17 i naprawa edytora | QA-062: 27/27 OK; finalna, stabilna; [Trasa #12](https://github.com/Sohrom/Trasa/issues/12), [Trasa #21](https://github.com/Sohrom/Trasa/issues/21) |
 | Trasa 2.8.2 (#17) — czytelniejszy podgląd uwag | QA-061: zakres zaakceptowany zbiorczo; osobny błąd edytora w #21; [Trasa #19](https://github.com/Sohrom/Trasa/issues/19) |
 | Trasa 2.8.1 (#16) — T20, wybór daty i kalendarz zgodny z motywem | QA-060: 18/18 OK (zbiorcze potwierdzenie autora); zatwierdzona; [Trasa #13](https://github.com/Sohrom/Trasa/issues/13) |
