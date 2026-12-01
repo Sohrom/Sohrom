@@ -39,7 +39,7 @@ Standard obowiązuje przy pracach nad projektami KSE wykonywanych w przyszłych 
 
 ## Kanon graficzny gry Don't mess with Kicia
 
-Przy każdej pracy nad grą, również w nowej sesji, odczytaj [zatwierdzony kanon Kici i Misia](docs/dont-mess-with-kicia/CHARACTERS.md) oraz oryginalną kartę referencyjną wskazaną w tym dokumencie. Obraz jest nadrzędny wobec opisów. Zachowuj wygląd i wzajemne proporcje postaci, a zmieniaj jedynie stroje, mimikę, pozy i inne elementy potrzebne w scenie. Nie zastępuj kanonu nową generacją. Po założeniu repozytorium gry skopiuj dokument i niezmienioną kartę, a w jego AGENTS.md zapisz ten obowiązek. Jeśli obraz nie jest dostępny, poproś o oryginał zamiast odtwarzać go z pamięci. Projekt pozostaje w backlogu do odrębnej decyzji autora.
+Przy każdej pracy nad grą, również w nowej sesji, odczytaj [zatwierdzony kanon Kici i Misia](docs/dont-mess-with-kicia/CHARACTERS.md) oraz oryginalną kartę referencyjną wskazaną w tym dokumencie. Obraz jest nadrzędny wobec opisów. Zachowuj wygląd i wzajemne proporcje postaci, a zmieniaj jedynie stroje, mimikę, pozy i inne elementy potrzebne w scenie. Nie zastępuj kanonu nową generacją. Po założeniu repozytorium gry skopiuj dokument i niezmienioną kartę, a w jego AGENTS.md zapisz ten obowiązek. Jeśli obraz nie jest dostępny, poproś o oryginał zamiast odtwarzać go z pamięci. Autor zatwierdził realizację 01.12.2026. Aktualnym źródłem roboczym jest [prywatne repozytorium gry](https://github.com/Sohrom/Dont-mess-with-Kicia), jego AGENTS.md oraz lokalna dokumentacja kanonów. Kopie publiczne zachować bez zmian do decyzji autora. Pierwsza ALPHA w przygotowaniu.
 
 ### Biblioteka emocji i rang
 
