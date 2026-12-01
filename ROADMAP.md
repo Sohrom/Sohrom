@@ -19,7 +19,7 @@
 | Rejestrator czasu pracy kierowcy | [#1](https://github.com/Sohrom/Sohrom/issues/1) | Pomysł, odłożony |
 | Szablony wiadomości | [#2](https://github.com/Sohrom/Sohrom/issues/2) | Pomysł |
 | Intent Tester | [#3](https://github.com/Sohrom/Sohrom/issues/3) | Pomysł |
-| Don't Mess Me — Nie drażnij Kici | [#7](https://github.com/Sohrom/Sohrom/issues/7) | Pomysł — krótka gra dialogowa, rozgałęzienia fabuły i ukryte interakcje |
+| Don't mess with Kicia — Nie drażnij Kici | [#7](https://github.com/Sohrom/Sohrom/issues/7) | Pomysł — krótka gra dialogowa, rozgałęzienia fabuły i ukryte interakcje |
 
 ### Planowane usprawnienia istniejących aplikacji
 
