@@ -2,7 +2,7 @@
 
 **Nie drażnij Kici** · Kura Software Enterprise
 
-Status: zapisany projekt systemu ocen, 01.12.2026. Gra pozostaje w backlogu. Zachowano wszystkie 11 pierwotnych rang z punktu 4 koncepcji i dodano 10 rang pośrednich. Łącznie 21 poziomów od 0% do 100% co 5 punktów procentowych.
+**Status: ZATWIERDZONY — niezmienny kanon rang v1.0, 01.12.2026.** Gra pozostaje w backlogu. Zachowano wszystkie 11 pierwotnych rang z punktu 4 koncepcji i dodano 10 rang pośrednich. Łącznie 21 poziomów od 0% do 100% co 5 punktów procentowych.
 
 | Postęp fabuły | Ranga gracza |
 | ---: | --- |
@@ -29,6 +29,8 @@ Status: zapisany projekt systemu ocen, 01.12.2026. Gra pozostaje w backlogu. Zac
 | 100% | **MASTER OF DISASTER** |
 
 ## Zasady
+
+- Wszystkie 21 nazw rang, ich kolejność, przypisane progi i pisownia są zatwierdzone na sztywno. Nie zmieniać, usuwać, dodawać ani przestawiać rang bez wyraźnej zgody autora. Przy implementacji przenieść tabelę 1:1 do danych gry i sprawdzić zgodność w QA. Ten dokument stanowi nadrzędne źródło rang również w przyszłych sesjach.
 
 - Postęp podstawowy mierzy najdalszy ukończony etap fabuły, a nie liczbę kliknięć ani zdobyte bonusy.
 - Ranga końcowa odpowiada najwyższemu osiągniętemu progowi procentowemu (np. 63% oznacza rangę z progu 60%). To proponowana reguła dla wyników pomiędzy progami, do potwierdzenia podczas projektowania rozgrywki.
