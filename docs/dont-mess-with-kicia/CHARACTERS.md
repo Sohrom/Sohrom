@@ -97,3 +97,7 @@ W karcie Miś stoi stabilnie, z nogami lekko rozstawionymi, ramionami swobodnie 
 Kanon obejmuje zaakceptowaną kartę, oficjalne imiona, kontrast postaci, komiksowy charakter i bazowe stroje. Nie ustalono dokładnych wymiarów anatomicznych, kodów kolorów, wieku, głosów, pełnej garderoby, scenariusza, konkretnych sprite’ów ani animacji. Nie dopowiadać tych cech jako zatwierdzonych. Niniejszy dokument opisuje fikcyjne postacie; nie jest profilem rzeczywistych osób.
 
 Zachowanie tego dokumentu i obrazu w GitHubie ma zapewniać ciągłość projektu między rozmowami. Nie zastępuje dostępu do pliku referencyjnego przy nowej pracy. Zapis kanonu nie oznacza rozpoczęcia implementacji gry.
+
+## 7. Kanon emocji — Emotion Canon v1.0
+
+Zatwierdzona [biblioteka emocji](emotions/README.md) zawiera 12 zweryfikowanych plansz WebP: sześć dla Kici i sześć dla Misia, po 30 stanów (w tym Neutral), łącznie 60 wariantów. Stan na 01.12.2026: 12/12 zgodnych z archiwum źródłowym. Zachować nazwy plików, kolejność i zawartość plansz. Używać odpowiedniej planszy jako dodatkowej referencji mimiki, gestów i pozy, z nadrzędnością bazowej karty postaci. To materiały koncepcyjne, nie gotowe sprite'y. Przy produkcji ujednolicić skalę bez modyfikowania źródeł. Przenieść bibliotekę do repozytorium gry wraz z dokumentacją przy rozpoczęciu implementacji.
