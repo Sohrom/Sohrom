@@ -2,7 +2,7 @@
 
 Don't mess with Kicia · Kura Software Enterprise
 
-**Status: 12 plansz pozytywnie ocenionych jako referencje koncepcyjne; katalog przygotowany, oczekuje na wgranie plików przez autora i weryfikację zawartości.**
+**Status: ZATWIERDZONY I ZWERYFIKOWANY — Emotion Canon v1.0, 01.12.2026.** Wszystkie 12 plansz wgrano na main w commicie `a4859dfd6f52e95f8760630299eadbc5eb530d5e`. Porównanie rozmiarów i identyfikatorów Git blob SHA-1 z przygotowanym archiwum ZIP: 12/12 zgodnych bajtowo. Wszystkie pliki WebP, 1536 × 1087 px. Bez zmian nazw, obrazów i kolejności bez wyraźnej zgody autora.
 
 Nadrzędny kanon wyglądu: [CHARACTERS.md](../CHARACTERS.md) i [kicia-mis-canon.webp](../kicia-mis-canon.webp). Plansze emocji uzupełniają go o mimikę, gesty i pozy, nie zastępują pierwotnego wzoru. Zachować te same postacie, ich proporcje, rysy i bazowe stroje. Drobne różnice skali lub kreski ujednolicić przy przygotowaniu sprite'ów; nie nadpisywać referencji.
 
@@ -19,7 +19,7 @@ Nadrzędny kanon wyglądu: [CHARACTERS.md](../CHARACTERS.md) i [kicia-mis-canon.
 
 30 stanów na postać (wliczając Neutral), łącznie 60 wariantów. Wszystkie pliki mają pozostać w formacie WebP, pod podanymi nazwami, bez rekompresji. Są to pełne plansze koncepcyjne, nie gotowe indywidualne sprite'y.
 
-## Wgranie
+## Wgranie — zakończone
 
 Rozpakować dont-mess-with-kicia-emotion-references-v1.zip. Wgrać bezpośrednio wszystkie 12 plików WebP do tego katalogu (nie ZIP i nie dodatkowy folder). Commit na main: `docs: add Kicia and Mis emotion reference sheets [skip ci]`. Po wgraniu sprawdzić nazwy, liczbę, rozmiary i zgodność z paczką. Nie usuwać README.md. 
 
