@@ -19,7 +19,6 @@
 | Rejestrator czasu pracy kierowcy | [#1](https://github.com/Sohrom/Sohrom/issues/1) | Pomysł, odłożony |
 | Szablony wiadomości | [#2](https://github.com/Sohrom/Sohrom/issues/2) | Pomysł |
 | Intent Tester | [#3](https://github.com/Sohrom/Sohrom/issues/3) | Pomysł |
-| Don't mess with Kicia — Nie drażnij Kici | [#7](https://github.com/Sohrom/Sohrom/issues/7) | Pomysł — krótka gra dialogowa, rozgałęzienia fabuły i ukryte interakcje |
 
 ### Planowane usprawnienia istniejących aplikacji
 
@@ -30,11 +29,13 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 ## Do wykonania / W trakcie / Testowanie
 
+**Don't mess with Kicia — W trakcie: przygotowanie ALPHA 0.1.0.** [Prywatne repozytorium](https://github.com/Sohrom/Dont-mess-with-Kicia) · [#7](https://github.com/Sohrom/Sohrom/issues/7). Zgoda na realizację 01.12.2026. Przygotowano strukturę, kanony i zasady aktualizacji APK; pierwsza kompilacja i QA jeszcze przed nami.
+
 | Praca | Status |
 | --- | --- |
 | — | Brak aktywnych prac w tej sekcji |
 
-Cztery pomysły na nowe aplikacje pozostają w backlogu; K13 świadomie anulowano z powodu ograniczeń publicznych API Androida i aparatu podczas skanowania; stabilność skanera ma pierwszeństwo przed dodatkową funkcją. K13 nie należy do backlogu; K12 zatwierdzono w QA-064 (13/13 OK). Pięć z sześciu wybranych usprawnień drugiej rundy zatwierdzono, jedno świadomie anulowano bez realizacji docelowej; druga runda zamknięta zakresowo. T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059, T20 w QA-060 na 2.8.1. Poprawka uwag 2.8.2 zaakceptowana w QA-061; T17 i naprawa błędu edytora zatwierdzone w QA-062. Trasa 2.9 (#18) była poprzednim stabilnym wydaniem; wszystkie cztery wybrane usprawnienia Trasy z drugiej rundy zakończone. Autor zlecił uproszczenie menu i edycję daty archiwalnej trasy, następnie wybrał numer głównego wydania 3.0 zamiast roboczej 2.9.1. QA-063: 49/49 OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Trasa 3.0 (#20) zatwierdzona jako stabilne wydanie główne.
+Trzy pomysły na nowe aplikacje pozostają w backlogu; K13 świadomie anulowano z powodu ograniczeń publicznych API Androida i aparatu podczas skanowania; stabilność skanera ma pierwszeństwo przed dodatkową funkcją. K13 nie należy do backlogu; K12 zatwierdzono w QA-064 (13/13 OK). Pięć z sześciu wybranych usprawnień drugiej rundy zatwierdzono, jedno świadomie anulowano bez realizacji docelowej; druga runda zamknięta zakresowo. T11 i T16 zatwierdzono w QA-058; osobna łatka 2.7.1 zatwierdzona w QA-059, T20 w QA-060 na 2.8.1. Poprawka uwag 2.8.2 zaakceptowana w QA-061; T17 i naprawa błędu edytora zatwierdzone w QA-062. Trasa 2.9 (#18) była poprzednim stabilnym wydaniem; wszystkie cztery wybrane usprawnienia Trasy z drugiej rundy zakończone. Autor zlecił uproszczenie menu i edycję daty archiwalnej trasy, następnie wybrał numer głównego wydania 3.0 zamiast roboczej 2.9.1. QA-063: 49/49 OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi. Trasa 3.0 (#20) zatwierdzona jako stabilne wydanie główne.
 
 ## Zakończone
 
@@ -72,6 +73,6 @@ Szczegółowe zgłoszenia dotyczące wydań i testów aplikacji są w ich prywat
 4. Testy na urządzeniu, raport i poprawki.
 5. Akceptacja wydania, dokumentacja i aktualizacja profilu.
 
-Patrz [AGENTS.md](AGENTS.md) i [BRAND.md](BRAND.md). Żaden nowy projekt nie jest jeszcze w implementacji.
+Patrz [AGENTS.md](AGENTS.md) i [BRAND.md](BRAND.md). Don't mess with Kicia jest w trakcie przygotowania pierwszej wersji ALPHA.
 
 *Nie każdy pomysł musi zostać wydziobany. Każde wdrożenie powinno zostać sprawdzone pazurem.*
