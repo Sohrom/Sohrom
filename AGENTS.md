@@ -44,3 +44,7 @@ Przy każdej pracy nad grą, również w nowej sesji, odczytaj [zatwierdzony kan
 ### Biblioteka emocji i rang
 
 Przy pracy nad mimiką, pozami i reakcjami bohaterów korzystaj także z [Emotion Canon v1.0](docs/dont-mess-with-kicia/emotions/README.md) oraz odpowiednich plansz WebP (12/12 zweryfikowanych, 30 stanów na postać). Nie zmieniaj źródłowych plansz ani kolejności stanów bez zgody autora. Bazowa karta postaci pozostaje nadrzędna. Przy implementacji zachowaj również [zatwierdzony kanon 21 rang gracza](docs/dont-mess-with-kicia/PLAYER-RANKS.md) 1:1. Przy zakładaniu repozytorium gry przenieś oba kanony wraz z plikami referencyjnymi.
+
+### Kanon fabularny gry
+
+02.12.2026 zatwierdzono piąty kanon — Story & Gameplay Canon v1.0. Przed każdą pracą nad grą odczytaj prywatne repozytorium Sohrom/Dont-mess-with-Kicia, jego AGENTS.md oraz docs/story/README.md, SCENARIO.md i MECHANICS.md. Rozwijać rozdziały w uzgodnionym zakresie, zachowywać wszystkie zatwierdzone kanony. Nowe założenia tylko po zgodzie autora. Nie publikować fabuły, dialogów, rozwiązań i sekretów na publicznym profilu.
