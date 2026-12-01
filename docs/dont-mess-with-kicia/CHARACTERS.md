@@ -8,9 +8,11 @@
 
 Obowiązująca karta pokazuje każdą postać w ujęciach frontowym, profilowym i trzy czwarte. Oficjalne imiona to **Kicia** i **Miś** (z polskim znakiem ś), również w dialogach i dokumentacji. Są fikcyjnymi ludzkimi bohaterami o stylizowanych cechach zwierzęcych, nie antropomorficznym kotem i niedźwiedziem. Oryginalny obraz rozstrzyga wszelkie niejednoznaczności opisu. Nie wolno zastępować go kolejną generacją, interpretacją ani poprawioną wersją bez wyraźnej decyzji autora.
 
-Docelowy plik referencji: `kicia-mis-canon.webp` w tym katalogu. Kopia dostarczona do przygotowania dokumentacji ma rozdzielczość 1536 × 1152, format WebP, SHA-256 `8677e633f1fef251f39197c7014e5b33338d8e4f12fd68c085cc1ec7ac9cc099`. Zachować oryginalne bajty. Plik graficzny wymaga jeszcze wgrania przez właściciela repozytorium.
+**Nadrzędny plik referencji:** [`kicia-mis-canon.webp`](kicia-mis-canon.webp), 1536 × 1152 px, 138088 bajtów. Wgranie przez właściciela zweryfikowano: Git blob SHA-1 `ce4310a4f917aa7d6b7b4b0e55424f7d72631758` jest identyczny z identyfikatorem obliczonym z przygotowanego lokalnego pliku; SHA-256 `8677e633f1fef251f39197c7014e5b33338d8e4f12fd68c085cc1ec7ac9cc099`. Zachować oryginalne bajty.
 
-[Docelowa karta referencyjna po wgraniu](kicia-mis-canon.webp).
+![Zatwierdzony kanon wizualny Kici i Misia v1.0](kicia-mis-canon.webp)
+
+**Oryginalna karta PNG (archiwalna):** [`file_00000000d1a0821094569288413be277.png`](file_00000000d1a0821094569288413be277.png), 1448 × 1086 px, 1967315 bajtów; Git blob SHA-1 `ae678b84890e2e7e82a93e50e3f6f7ca0315f5f4` zgodny z oryginalnym lokalnym PNG. SHA-256 `4c688e08bddee7cc0d23897616ef2d74d89318561b2aabaa04b6b1c8a2737887`. Ta sama koncepcja, inny format i rozdzielczość. Nie usuwać ani nie nadpisywać. W razie wątpliwości używać nadrzędnego WebP wskazanego przez autora. Oba pliki są dostępne w repozytorium.
 
 ## 2. Wspólny język plastyczny
 
