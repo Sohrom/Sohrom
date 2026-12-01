@@ -29,7 +29,7 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 ## Do wykonania / W trakcie / Testowanie
 
-**Don't mess with Kicia — W trakcie: przygotowanie ALPHA 0.1.0.** [Prywatne repozytorium](https://github.com/Sohrom/Dont-mess-with-Kicia) · [#7](https://github.com/Sohrom/Sohrom/issues/7). Zgoda na realizację 01.12.2026. Przygotowano strukturę, kanony i zasady aktualizacji APK; pierwsza kompilacja i QA jeszcze przed nami.
+**Don't mess with Kicia — W trakcie: przygotowanie ALPHA 0.1.0.** [Prywatne repozytorium](https://github.com/Sohrom/Dont-mess-with-Kicia) · [#7](https://github.com/Sohrom/Sohrom/issues/7). Zgoda na realizację 01.12.2026. Przygotowano strukturę, kanony i zasady aktualizacji APK. 02.12.2026 zatwierdzono pełny kanon fabuły i mechanik; dalsza realizacja rozdział po rozdziale w prywatnym repozytorium. Pierwsza kompilacja i QA jeszcze przed nami.
 
 | Praca | Status |
 | --- | --- |
