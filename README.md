@@ -128,7 +128,7 @@ Czasem coś trafi się jak ślepej kurze ziarno. Wtedy trzeba jeszcze sprawdzić
 
 ## 05 · Dział badawczo-rozwojowy
 
-Interesują mnie automatyzacje, integracje Androida, narzędzia ułatwiające pracę, technologia i nietypowe eksperymenty. Kolejne pomysły krążą wokół rejestracji czasu pracy, szablonów wiadomości i testowania intencji Androida.
+Interesują mnie automatyzacje, integracje Androida, narzędzia ułatwiające pracę, technologia i nietypowe eksperymenty. Kolejne pomysły obejmują rejestrację czasu pracy, szablony wiadomości, testowanie intencji Androida oraz krótką komiksową grę narracyjną.
 
 Nie wszystko musi trafić do produkcji. Niektóre projekty powstają po prostu dlatego, że chcę wiedzieć, czy da się je zrobić.
 
@@ -139,6 +139,7 @@ Nie wszystko musi trafić do produkcji. Niektóre projekty powstają po prostu d
 | [Rejestrator czasu pracy kierowcy](https://github.com/Sohrom/Sohrom/issues/1) | Backlog — realizacja odłożona |
 | [Szablony wiadomości](https://github.com/Sohrom/Sohrom/issues/2) | Backlog |
 | [Intent Tester](https://github.com/Sohrom/Sohrom/issues/3) | Backlog |
+| [Don't Mess Me — Nie drażnij Kici](https://github.com/Sohrom/Sohrom/issues/7) | Backlog — humorystyczna gra dialogowa |
 
 [Roadmapa i organizacja prac](ROADMAP.md) · [Zgłoszenia KSE](https://github.com/Sohrom/Sohrom/issues)
 
