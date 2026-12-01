@@ -40,3 +40,7 @@ Standard obowiązuje przy pracach nad projektami KSE wykonywanych w przyszłych 
 ## Kanon graficzny gry Don't mess with Kicia
 
 Przy każdej pracy nad grą, również w nowej sesji, odczytaj [zatwierdzony kanon Kici i Misia](docs/dont-mess-with-kicia/CHARACTERS.md) oraz oryginalną kartę referencyjną wskazaną w tym dokumencie. Obraz jest nadrzędny wobec opisów. Zachowuj wygląd i wzajemne proporcje postaci, a zmieniaj jedynie stroje, mimikę, pozy i inne elementy potrzebne w scenie. Nie zastępuj kanonu nową generacją. Po założeniu repozytorium gry skopiuj dokument i niezmienioną kartę, a w jego AGENTS.md zapisz ten obowiązek. Jeśli obraz nie jest dostępny, poproś o oryginał zamiast odtwarzać go z pamięci. Projekt pozostaje w backlogu do odrębnej decyzji autora.
+
+### Biblioteka emocji i rang
+
+Przy pracy nad mimiką, pozami i reakcjami bohaterów korzystaj także z [Emotion Canon v1.0](docs/dont-mess-with-kicia/emotions/README.md) oraz odpowiednich plansz WebP (12/12 zweryfikowanych, 30 stanów na postać). Nie zmieniaj źródłowych plansz ani kolejności stanów bez zgody autora. Bazowa karta postaci pozostaje nadrzędna. Przy implementacji zachowaj również [zatwierdzony kanon 21 rang gracza](docs/dont-mess-with-kicia/PLAYER-RANKS.md) 1:1. Przy zakładaniu repozytorium gry przenieś oba kanony wraz z plikami referencyjnymi.
