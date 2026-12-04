@@ -25,8 +25,8 @@
 | Projekt | Pomysł | Zgłoszenie | Stan |
 | --- | --- | --- | --- |
 | Trasa | 3.8.3 (30803) — STABLE | Udana, #46 | QA-074: 24/24 OK, brak uwag — STABLE opublikowana |
-| Trasa | 3.9.1 (30901) — kandydat | Udana, #49 | QA-075 oczekuje; publiczna STABLE 3.8.3 |
-| Trasa | Rozszerzone wyszukiwanie w archiwum | [#53](https://github.com/Sohrom/Trasa/issues/53) | Testowanie — korekta 3.9.1, PR #72–73 scalone, CI #49 SUCCESS, QA-075 oczekuje |
+| Trasa | 3.9.1.1 (3090101) — kandydat | #50 — w toku | QA-075 oczekuje; publiczna STABLE 3.8.3 |
+| Trasa | Rozszerzone wyszukiwanie w archiwum | [#53](https://github.com/Sohrom/Trasa/issues/53) | Testowanie — łatka 3.9.1.1, PR #74 scalony, CI #50 w toku, QA-075 oczekuje |
 | Trasa | Nawigowanie do adresu w zablokowanej trasie | [#59](https://github.com/Sohrom/Trasa/issues/59) | Backlog — do opracowania |
 | Trasa | Statystyki pracy | [#54](https://github.com/Sohrom/Trasa/issues/54) | Backlog — do opracowania |
 | Trasa | Raport PDF trasy lub punktu | [#55](https://github.com/Sohrom/Trasa/issues/55) | Backlog — do opracowania |
@@ -105,3 +105,6 @@ Patrz [AGENTS.md](AGENTS.md) i [BRAND.md](BRAND.md). Don't mess with Kicia jest 
 
 ## Numeracja wydań Trasy — decyzja autora
 Runda R3 (siedem wybranych funkcji) pozostaje w serii 3.9.x. R3-01 ma już kandydata 3.9 (30900), build #47, QA-075 oczekuje; kolejne funkcjonalne wydania otrzymują 3.9.1, 3.9.2, 3.9.3 itd. Kolejność pozostałych funkcji ustala autor osobno; numeracja może być kontynuowana w razie dodatkowych poprawek. Ukończenie puli nie jest zgodą na wydanie 4.0: przejście do 4.0 wymaga odrębnej, wyraźnej decyzji autora. Dotychczasowe zasady QA i dystrybucji STABLE pozostają bez zmian. Decyzja dokumentacyjna, bez zmiany kodu, numeru aktualnego kandydata ani uruchamiania kompilacji.
+
+
+Łatki czteroczłonowe Trasy: 3.9.1.1 nie zużywa numeru kolejnej funkcji (3.9.2). Nowe kody Android: 3090101 dla 3.9.1.1, 3090200 dla 3.9.2; szczegóły w AGENTS.md Trasy.
