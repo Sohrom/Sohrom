@@ -25,13 +25,14 @@
 | Projekt | Pomysł | Zgłoszenie | Stan |
 | --- | --- | --- | --- |
 | Trasa | Rozszerzone wyszukiwanie archiwum | [#53](https://github.com/Sohrom/Trasa/issues/53) | Backlog — do opracowania |
+| Trasa | Nawigowanie do adresu w zablokowanej trasie | [#59](https://github.com/Sohrom/Trasa/issues/59) | Backlog — do opracowania |
 | Trasa | Statystyki pracy | [#54](https://github.com/Sohrom/Trasa/issues/54) | Backlog — do opracowania |
 | Trasa | Raport PDF trasy lub punktu | [#55](https://github.com/Sohrom/Trasa/issues/55) | Backlog — do opracowania |
 | Trasa | Podsumowanie trasy | [#56](https://github.com/Sohrom/Trasa/issues/56) | Backlog — do opracowania |
 | Trasa | Wzory uwag | [#57](https://github.com/Sohrom/Trasa/issues/57) | Backlog — do opracowania |
 | Trasa | Automatyczne kopie | [#58](https://github.com/Sohrom/Trasa/issues/58) | Backlog — do opracowania |
 
-04.12.2026 — trzecia runda propozycji Trasy: 6 wybrano do dalszego opracowania, 4 odłożono, 10 odrzucono. Szczegóły i lista niepowielania w prywatnym rejestrze decyzji Trasy; bez zgody na implementację, bez numerów wersji.
+04.12.2026 — trzecia runda propozycji Trasy: 7 wybrano do dalszego opracowania, 4 odłożono, 9 odrzucono (R3-02 przeniesiono z odrzuconych do wybranych decyzją autora). Szczegóły i lista niepowielania w prywatnym rejestrze decyzji Trasy; bez zgody na implementację, bez numerów wersji.
 
 Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierdzono w QA-057; pasek postępu Trasy zatwierdzono w QA-055; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Pierwsza runda została zakończona. W drugiej rundzie (29.11.2026) autor wybrał 6 z 20 propozycji: 2 dla KokoKod i 4 dla Trasy, z poprawkami zapisanymi w zgłoszeniach. Pozostałe 14 odrzucono; nie stanowią backlogu. Szczegóły w prywatnych repozytoriach. T11 i T16 autor zlecił łącznie w Trasie 2.7; T20 autor zlecił w wersji 2.8; T17 autor zlecił w 2.9 wraz z naprawą edytora; K12 autor zlecił w KokoKod 2.5 wraz z turkusowym znacznikiem obecnie; K13 autor zlecił w KokoKod 2.6; po diagnostyce 2.6.1 i 2.6.2 świadomie anulował pomysł bez zatwierdzenia i zlecił powrót do 2.5.
 
