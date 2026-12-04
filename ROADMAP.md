@@ -24,7 +24,7 @@
 
 | Projekt | Pomysł | Zgłoszenie | Stan |
 | --- | --- | --- | --- |
-| Trasa | Rozszerzone wyszukiwanie archiwum | [#53](https://github.com/Sohrom/Trasa/issues/53) | Backlog — do opracowania |
+| Trasa | 3.8.3 (30803) — STABLE | Udana, #46 | QA-074: 24/24 OK, brak uwag — STABLE opublikowana |
 | Trasa | Nawigowanie do adresu w zablokowanej trasie | [#59](https://github.com/Sohrom/Trasa/issues/59) | Backlog — do opracowania |
 | Trasa | Statystyki pracy | [#54](https://github.com/Sohrom/Trasa/issues/54) | Backlog — do opracowania |
 | Trasa | Raport PDF trasy lub punktu | [#55](https://github.com/Sohrom/Trasa/issues/55) | Backlog — do opracowania |
@@ -46,11 +46,11 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 **Trasa 3.8 — Zakończone:** [#60](https://github.com/Sohrom/Trasa/issues/60). 19 wybranych zmian kosmetycznych, 11 odrzuconych, 0 bez decyzji. PR #61 i #62 scalone; uzupełnienie tej samej wersji 3.8, CI #40 udana; QA-073 31/31 OK, bez uwag; #60 zamknięte, STABLE opublikowana. Siedem większych funkcji pozostaje w backlogu.
 
-**Trasa 3.8.1 — Wymaga poprawki:** [#63](https://github.com/Sohrom/Trasa/issues/63). Stałe kolumny metadanych archiwum i siedem ostatnich kolorów z szarym separatorem. PR #64 scalony; CI #41 udana, fizyczne QA oczekuje. STABLE 3.8 bez zmian. Fizyczny test: paleta OK, wyrównanie niezaliczone.
+**Trasa 3.8.1 — Zastąpiona:** [#63](https://github.com/Sohrom/Trasa/issues/63). Stałe kolumny metadanych archiwum i siedem ostatnich kolorów z szarym separatorem. PR #64 scalony; CI #41 udana, fizyczne QA oczekuje. STABLE 3.8 bez zmian. Fizyczny test: paleta OK, wyrównanie niezaliczone. Zakres poprawiony i zaliczony na 3.8.3 (#46, QA-074).
 
-**Trasa 3.8.2 — Testowanie:** [#63](https://github.com/Sohrom/Trasa/issues/63). PR #65–67 scalone; buildy #42–43 zatrzymane przez test geometrii; #44 SUCCESS, Chromium 1000/1000, fizyczne QA oczekuje. STABLE 3.8 bez zmian.
+**Trasa 3.8.2 — Zakończone:** [#63](https://github.com/Sohrom/Trasa/issues/63). PR #65–67 scalone; buildy #42–43 zatrzymane przez test geometrii; #44 SUCCESS, Chromium 1000/1000, zakres #63 zaliczony w QA-074 na 3.8.3 (#46); Issue zamknięte.
 
-**Trasa 3.8.3 — Testowanie:** [#68](https://github.com/Sohrom/Trasa/issues/68). Zestaw dokumentów jako ikona szablonu; sześć istniejących akcji w dymku po przytrzymaniu kafelka. PR #69–70 scalone; build #45 zatrzymany przez historyczny marker testu, #46 SUCCESS, Chromium 1096 asercji zaliczonych, fizyczne QA oczekuje. STABLE 3.8 bez zmian.
+**Trasa 3.8.3 — Zakończone:** [#68](https://github.com/Sohrom/Trasa/issues/68). Zestaw dokumentów jako ikona szablonu; sześć istniejących akcji w dymku po przytrzymaniu kafelka. PR #69–70 scalone; build #45 zatrzymany przez historyczny marker testu, #46 SUCCESS, Chromium 1096 asercji zaliczonych, QA-074: 24/24 OK, bez uwag; #68 zamknięte, STABLE opublikowana.
 
 **Don't mess with Kicia — W trakcie: przygotowanie ALPHA 0.1.0.** [Prywatne repozytorium](https://github.com/Sohrom/Dont-mess-with-Kicia) · [#7](https://github.com/Sohrom/Sohrom/issues/7). Zgoda na realizację 01.12.2026. Przygotowano strukturę, kanony i zasady aktualizacji APK. 02.12.2026 zatwierdzono pełny kanon fabuły i mechanik; dalsza realizacja rozdział po rozdziale w prywatnym repozytorium. Pierwsza kompilacja i QA jeszcze przed nami.
 
