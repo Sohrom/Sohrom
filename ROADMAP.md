@@ -44,6 +44,8 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 **Trasa 3.7 — Testowanie:** [#51](https://github.com/Sohrom/Trasa/issues/51). Rozszerzenie menu fotografii archiwalnych o natywne udostępnianie pojedynczego zdjęcia bez wcześniejszego zapisu do galerii. PR #52 scalony; CI #38 udana, fizyczne QA oczekuje. STABLE 3.6.1 pozostaje bez zmian.
 
+**Trasa 3.8 — Testowanie:** [#60](https://github.com/Sohrom/Trasa/issues/60). 13 wybranych zmian kosmetycznych, 7 odrzuconych i 10 bez decyzji. PR #61 scalony, CI i fizyczne QA oczekują. Siedem większych funkcji pozostaje w backlogu.
+
 **Don't mess with Kicia — W trakcie: przygotowanie ALPHA 0.1.0.** [Prywatne repozytorium](https://github.com/Sohrom/Dont-mess-with-Kicia) · [#7](https://github.com/Sohrom/Sohrom/issues/7). Zgoda na realizację 01.12.2026. Przygotowano strukturę, kanony i zasady aktualizacji APK. 02.12.2026 zatwierdzono pełny kanon fabuły i mechanik; dalsza realizacja rozdział po rozdziale w prywatnym repozytorium. Pierwsza kompilacja i QA jeszcze przed nami.
 
 | Praca | Status |
