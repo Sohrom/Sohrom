@@ -25,8 +25,8 @@
 | Projekt | Pomysł | Zgłoszenie | Stan |
 | --- | --- | --- | --- |
 | Trasa | 3.8.3 (30803) — STABLE | Udana, #46 | QA-074: 24/24 OK, brak uwag — STABLE opublikowana |
-| Trasa | 3.9.1 (30901) — kandydat | #48 — w toku | QA-075 oczekuje; publiczna STABLE 3.8.3 |
-| Trasa | Rozszerzone wyszukiwanie w archiwum | [#53](https://github.com/Sohrom/Trasa/issues/53) | Testowanie — korekta 3.9.1, PR #72 scalony, CI #48 w toku, QA-075 oczekuje |
+| Trasa | 3.9.1 (30901) — kandydat | Udana, #49 | QA-075 oczekuje; publiczna STABLE 3.8.3 |
+| Trasa | Rozszerzone wyszukiwanie w archiwum | [#53](https://github.com/Sohrom/Trasa/issues/53) | Testowanie — korekta 3.9.1, PR #72–73 scalone, CI #49 SUCCESS, QA-075 oczekuje |
 | Trasa | Nawigowanie do adresu w zablokowanej trasie | [#59](https://github.com/Sohrom/Trasa/issues/59) | Backlog — do opracowania |
 | Trasa | Statystyki pracy | [#54](https://github.com/Sohrom/Trasa/issues/54) | Backlog — do opracowania |
 | Trasa | Raport PDF trasy lub punktu | [#55](https://github.com/Sohrom/Trasa/issues/55) | Backlog — do opracowania |
