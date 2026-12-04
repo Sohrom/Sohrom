@@ -39,7 +39,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | :--- | :--- | :--- | :--- |
 | KokoKod | 2.5 (263) | Udana, #42 (produkcja) | QA-068: 10/10 OK — STABLE |
 | Trasa | 3.8.3 (30803) — STABLE | Udana, #46 | QA-074: 24/24 OK, brak uwag — STABLE opublikowana |
-| Trasa | 3.9.1 (30901) — kandydat | Udana, #49 | QA-075 oczekuje; publiczna STABLE 3.8.3 |
+| Trasa | 3.9.1.1 (3090101) — kandydat | #50 — w toku | QA-075 oczekuje; publiczna STABLE 3.8.3 |
 
 **QA-064 · 29.11.2026:** KokoKod 2.5 (#36): 13/13 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Autor potwierdził obramowanie pola, zielony sygnał poprawnego odczytu, turkusowe oznaczenie bieżącej wersji i regresję w zakresie formularza na Samsung Galaxy S25 Ultra. K12 zatwierdzono.
 
@@ -77,7 +77,7 @@ Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów 
 
 ### Trasa — ogarnij chaos, zanim chaos ogarnie Ciebie
 
-Trasa 3.9.1 (kandydat): rozszerzone lokalne wyszukiwanie archiwum, wszystkie dopasowania na kafelku i kompaktowy filtr daty z czerwonym X. Fizyczne QA nadal wymagane; publiczna STABLE 3.8.3 bez zmian.
+Trasa 3.9.1.1 (kandydat): rozszerzone lokalne wyszukiwanie archiwum od trzech znaków, z rozróżnianiem polskich znaków i bez rozróżniania wielkości liter; wszystkie dopasowania na kafelku i kompaktowy filtr daty. Fizyczne QA nadal wymagane; publiczna STABLE 3.8.3 bez zmian.
 
 Trasa 3.8.3: stałe kolumny archiwum, siedem ostatnich kolorów z separatorem, odrębna ikona szablonu i menu sześciu akcji po przytrzymaniu trasy. QA-074: 24/24 OK, bez uwag; build #46 opublikowany jako STABLE.
 
