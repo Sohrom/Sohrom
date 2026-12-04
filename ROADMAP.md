@@ -2,7 +2,7 @@
 
 ![Kura Software Enterprise](assets/brand/banner.webp)
 
-**Od ziarna do wdrożenia.** Centralna roadmapa KSE, powiązana z rzeczywistymi zgłoszeniami GitHub Issues. To widok dokumentacyjny, nie natywna tablica GitHub Projects. Aktualizacja: 01.12.2026.
+**Od ziarna do wdrożenia.** Centralna roadmapa KSE, powiązana z rzeczywistymi zgłoszeniami GitHub Issues. To widok dokumentacyjny, nie natywna tablica GitHub Projects. Aktualizacja: 04.12.2026.
 
 | Status | Znaczenie |
 | --- | --- |
@@ -28,6 +28,8 @@
 Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierdzono w QA-057; pasek postępu Trasy zatwierdzono w QA-055; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Pierwsza runda została zakończona. W drugiej rundzie (29.11.2026) autor wybrał 6 z 20 propozycji: 2 dla KokoKod i 4 dla Trasy, z poprawkami zapisanymi w zgłoszeniach. Pozostałe 14 odrzucono; nie stanowią backlogu. Szczegóły w prywatnych repozytoriach. T11 i T16 autor zlecił łącznie w Trasie 2.7; T20 autor zlecił w wersji 2.8; T17 autor zlecił w 2.9 wraz z naprawą edytora; K12 autor zlecił w KokoKod 2.5 wraz z turkusowym znacznikiem obecnie; K13 autor zlecił w KokoKod 2.6; po diagnostyce 2.6.1 i 2.6.2 świadomie anulował pomysł bez zatwierdzenia i zlecił powrót do 2.5.
 
 ## Do wykonania / W trakcie / Testowanie
+
+**Trasa 3.5 — Testowanie:** [#45](https://github.com/Sohrom/Trasa/issues/45). Czytelne statusy i edytowalne uwagi w archiwum; kandydat #34 w kompilacji, fizyczne QA oczekuje. Ostatnie publiczne wydanie STABLE: 3.4.3 (#33), QA-070 40/40 OK.
 
 **Don't mess with Kicia — W trakcie: przygotowanie ALPHA 0.1.0.** [Prywatne repozytorium](https://github.com/Sohrom/Dont-mess-with-Kicia) · [#7](https://github.com/Sohrom/Sohrom/issues/7). Zgoda na realizację 01.12.2026. Przygotowano strukturę, kanony i zasady aktualizacji APK. 02.12.2026 zatwierdzono pełny kanon fabuły i mechanik; dalsza realizacja rozdział po rozdziale w prywatnym repozytorium. Pierwsza kompilacja i QA jeszcze przed nami.
 
