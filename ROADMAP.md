@@ -48,7 +48,7 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 **Trasa 3.8.1 — Wymaga poprawki:** [#63](https://github.com/Sohrom/Trasa/issues/63). Stałe kolumny metadanych archiwum i siedem ostatnich kolorów z szarym separatorem. PR #64 scalony; CI #41 udana, fizyczne QA oczekuje. STABLE 3.8 bez zmian. Fizyczny test: paleta OK, wyrównanie niezaliczone.
 
-**Trasa 3.8.2 — Testowanie:** [#63](https://github.com/Sohrom/Trasa/issues/63). PR #65 scalony; rzeczywisty test geometrii Chromium w CI. STABLE 3.8 bez zmian.
+**Trasa 3.8.2 — Testowanie:** [#63](https://github.com/Sohrom/Trasa/issues/63). PR #65–67 scalone; buildy #42–43 zatrzymane przez test geometrii; #44 SUCCESS, Chromium 1000/1000, fizyczne QA oczekuje. STABLE 3.8 bez zmian.
 
 **Don't mess with Kicia — W trakcie: przygotowanie ALPHA 0.1.0.** [Prywatne repozytorium](https://github.com/Sohrom/Dont-mess-with-Kicia) · [#7](https://github.com/Sohrom/Sohrom/issues/7). Zgoda na realizację 01.12.2026. Przygotowano strukturę, kanony i zasady aktualizacji APK. 02.12.2026 zatwierdzono pełny kanon fabuły i mechanik; dalsza realizacja rozdział po rozdziale w prywatnym repozytorium. Pierwsza kompilacja i QA jeszcze przed nami.
 
