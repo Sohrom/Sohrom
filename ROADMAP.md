@@ -31,7 +31,7 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 **Trasa 3.5 — Zakończone:** [#45](https://github.com/Sohrom/Trasa/issues/45). Czytelne statusy i edytowalne uwagi w archiwum; #34, QA-071 13/13 OK, brak uwag — STABLE, opublikowana w oficjalnym katalogu.
 
-**Trasa 3.6.1 — Testowanie:** [#47](https://github.com/Sohrom/Trasa/issues/47). Ręczny zapis fotografii z archiwum do galerii i dyskretny wskaźnik obecności zdjęć. PR #48–50 scalone; korekta pionowej osi godzin, ikon i kropek po zgłoszeniu autora. CI #37 udana, fizyczne QA oczekuje. Wydanie STABLE 3.5 pozostaje bez zmian.
+**Trasa 3.6.1 — Zakończone:** [#47](https://github.com/Sohrom/Trasa/issues/47). Ręczny zapis fotografii z archiwum do galerii i dyskretny wskaźnik obecności zdjęć. PR #48–50 scalone; korekta pionowej osi godzin, ikon i kropek po zgłoszeniu autora. CI #37 udana, QA-072 14/14 OK, bez uwag. Issue #47 zamknięte; STABLE 3.6.1 opublikowana w oficjalnym katalogu.
 
 **Don't mess with Kicia — W trakcie: przygotowanie ALPHA 0.1.0.** [Prywatne repozytorium](https://github.com/Sohrom/Dont-mess-with-Kicia) · [#7](https://github.com/Sohrom/Sohrom/issues/7). Zgoda na realizację 01.12.2026. Przygotowano strukturę, kanony i zasady aktualizacji APK. 02.12.2026 zatwierdzono pełny kanon fabuły i mechanik; dalsza realizacja rozdział po rozdziale w prywatnym repozytorium. Pierwsza kompilacja i QA jeszcze przed nami.
 
