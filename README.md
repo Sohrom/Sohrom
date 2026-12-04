@@ -38,7 +38,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
 | KokoKod | 2.5 (263) | Udana, #42 (produkcja) | QA-068: 10/10 OK — STABLE |
-| Trasa | 3.8 (30800) — kandydat; 3.6.1 STABLE | Udana, #40 | 19 zmian kosmetycznych i udostępnianie zdjęć; QA 3.7/3.8 oczekuje. |
+| Trasa | 3.8 (30800) — STABLE | Udana, #40 | QA-073: 31/31 OK, brak uwag — STABLE opublikowana |
 
 **QA-064 · 29.11.2026:** KokoKod 2.5 (#36): 13/13 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Autor potwierdził obramowanie pola, zielony sygnał poprawnego odczytu, turkusowe oznaczenie bieżącej wersji i regresję w zakresie formularza na Samsung Galaxy S25 Ultra. K12 zatwierdzono.
 
@@ -75,6 +75,8 @@ Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów 
 **Założenie:** skanowanie ma przyspieszać pracę, a nie być kolejnym zadaniem do wykonania.
 
 ### Trasa — ogarnij chaos, zanim chaos ogarnie Ciebie
+
+Trasa 3.8 wprowadza natywne udostępnianie zdjęć archiwum oraz 19 usprawnień interfejsu, m.in. skalę czcionki, historię kolorów, wygodniejsze archiwum, ochronę niezapisanych uwag i animacje. QA-073: 31/31 OK, brak uwag; build #40 opublikowany jako STABLE.
 
 W wydaniu 3.6.1 dodano ręczny zapis wybranych zdjęć z archiwum do galerii telefonu, turkusowy wskaźnik obecności fotografii przy uwagach i wyrównanie godzin oraz ikon do pierwszej linii adresu. QA-072: 14/14 OK, bez uwag; #37 opublikowana jako STABLE.
 
@@ -187,4 +189,4 @@ Obie aplikacje: migracja akcji GitHub do Node.js 24, bez zmiany kodu aplikacji, 
 
 [**🐔 Kura Software Enterprise — pobieranie aplikacji**](https://github.com/Sohrom/Kura-Software-Enterprise)
 
-Publiczny katalog stabilnych wydań Androida. Kod źródłowy projektów pozostaje prywatny. Centrum działa. KokoKod 2.5 (#42, QA-068 10/10) i Trasa 3.6.1 (#37, QA-072 14/14) są dostępne publicznie jako stabilne APK. Publikacja Trasy 3.6.1, prywatna archiwizacja i kontrola integralności zakończone pomyślnie 04.12.2026. Poprzednie Trasa 3.0.1 (#23) i 3.2 (#26) zachowane w prywatnym archiwum. Kolejne stabilne wydania zarejestrowanych aplikacji trafiają do katalogu bez dodatkowej zgody.
+Publiczny katalog stabilnych wydań Androida. Kod źródłowy projektów pozostaje prywatny. Centrum działa. KokoKod 2.5 (#42, QA-068 10/10) i Trasa 3.8 (#40, QA-073 31/31) są dostępne publicznie jako stabilne APK. Publikacja Trasy 3.8, prywatna archiwizacja i kontrola integralności zakończone pomyślnie 04.12.2026. Poprzednie Trasa 3.0.1 (#23) i 3.2 (#26) zachowane w prywatnym archiwum. Kolejne stabilne wydania zarejestrowanych aplikacji trafiają do katalogu bez dodatkowej zgody.
