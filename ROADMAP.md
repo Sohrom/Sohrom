@@ -46,7 +46,7 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 **Trasa 3.8 — Zakończone:** [#60](https://github.com/Sohrom/Trasa/issues/60). 19 wybranych zmian kosmetycznych, 11 odrzuconych, 0 bez decyzji. PR #61 i #62 scalone; uzupełnienie tej samej wersji 3.8, CI #40 udana; QA-073 31/31 OK, bez uwag; #60 zamknięte, STABLE opublikowana. Siedem większych funkcji pozostaje w backlogu.
 
-**Trasa 3.8.1 — Testowanie:** [#63](https://github.com/Sohrom/Trasa/issues/63). Stałe kolumny metadanych archiwum i siedem ostatnich kolorów z szarym separatorem. PR #64 scalony, CI i fizyczne QA oczekują. STABLE 3.8 bez zmian.
+**Trasa 3.8.1 — Testowanie:** [#63](https://github.com/Sohrom/Trasa/issues/63). Stałe kolumny metadanych archiwum i siedem ostatnich kolorów z szarym separatorem. PR #64 scalony; CI #41 udana, fizyczne QA oczekuje. STABLE 3.8 bez zmian.
 
 **Don't mess with Kicia — W trakcie: przygotowanie ALPHA 0.1.0.** [Prywatne repozytorium](https://github.com/Sohrom/Dont-mess-with-Kicia) · [#7](https://github.com/Sohrom/Sohrom/issues/7). Zgoda na realizację 01.12.2026. Przygotowano strukturę, kanony i zasady aktualizacji APK. 02.12.2026 zatwierdzono pełny kanon fabuły i mechanik; dalsza realizacja rozdział po rozdziale w prywatnym repozytorium. Pierwsza kompilacja i QA jeszcze przed nami.
 
