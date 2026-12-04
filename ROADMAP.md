@@ -101,3 +101,7 @@ Szczegółowe zgłoszenia dotyczące wydań i testów aplikacji są w ich prywat
 Patrz [AGENTS.md](AGENTS.md) i [BRAND.md](BRAND.md). Don't mess with Kicia jest w trakcie przygotowania pierwszej wersji ALPHA.
 
 *Nie każdy pomysł musi zostać wydziobany. Każde wdrożenie powinno zostać sprawdzone pazurem.*
+
+
+## Numeracja wydań Trasy — decyzja autora
+Runda R3 (siedem wybranych funkcji) pozostaje w serii 3.9.x. R3-01 ma już kandydata 3.9 (30900), build #47, QA-075 oczekuje; kolejne funkcjonalne wydania otrzymują 3.9.1, 3.9.2, 3.9.3 itd. Kolejność pozostałych funkcji ustala autor osobno; numeracja może być kontynuowana w razie dodatkowych poprawek. Ukończenie puli nie jest zgodą na wydanie 4.0: przejście do 4.0 wymaga odrębnej, wyraźnej decyzji autora. Dotychczasowe zasady QA i dystrybucji STABLE pozostają bez zmian. Decyzja dokumentacyjna, bez zmiany kodu, numeru aktualnego kandydata ani uruchamiania kompilacji.
