@@ -30,7 +30,8 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | Projekt | Do czego służy | Technologie |
 | :--- | :--- | :--- |
 | **KokoKod** | Szybkie skanowanie kodów kreskowych na Androidzie, odczyt ze zdjęć, przekazywanie wyników do innych aplikacji. | Kotlin · CameraX · Google ML Kit |
-| **Trasa** | Lekki edytor notatek i checklist do organizacji codziennej pracy w trasie. | HTML · CSS · JavaScript · Android WebView |
+| **Trasa** | Edytor notatek i checklist, archiwum tras, statystyki, zdjęcia, kopie zapasowe i raporty PDF. | HTML · CSS · JavaScript · Java · Android WebView |
+| **Don't mess with Kicia** | Komediowa gra narracyjna point-and-click na Androida, w fazie ALPHA. | HTML · CSS · JavaScript · Kotlin · Android WebView |
 | **Automatyzacje** | Kontekstowe skróty, nakładki, obsługa intencji i łączenie narzędzi w jeden system pracy. | MacroDroid · Android Intents · Shizuku |
 
 ### Aktualny stan kurnika
@@ -39,7 +40,10 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | :--- | :--- | :--- | :--- |
 | KokoKod | 2.5 (263) | Udana, #42 (produkcja) | QA-068: 10/10 OK — STABLE |
 | Trasa | 3.8.3 (30803) — STABLE | Udana, #46 | QA-074: 24/24 OK, brak uwag — STABLE opublikowana |
-| Trasa | 3.9.9.2 (3090902) — kandydat | Udana, #80 | QA-083 oczekuje; raport autora QA-082 348/348 na #76; publiczna STABLE 3.8.3 |
+| Trasa | 3.9.9.2 (3090902) — kandydat | Udana, #80 | CI 3244/3244; QA-083 oczekuje; publiczna STABLE 3.8.3 |
+| Don't mess with Kicia | ALPHA 0.1.3 | Udana, #6 | 9/9 OK — zakres menu i dźwięku; nadal ALPHA |
+
+**QA-082 · Trasa 3.9.8.1 (#76):** raport autora potwierdza 348/348 testów fizycznych OK w 16 sekcjach, 0 błędów, 0 pominiętych, brak uwag. Zakres: zmiany od STABLE 3.8.3 i pełna regresja. Wynik dotyczy #76, nie późniejszych kompilacji. Autor wybrał dalszą stabilizację 3.9.9.x; docelowe wydanie 4.0 wymaga odrębnego zatwierdzenia. QA-083 dla najnowszych poprawek nadal oczekuje.
 
 **QA-064 · 29.11.2026:** KokoKod 2.5 (#36): 13/13 testów fizycznych OK, 0 błędów, 0 nietestowanych, 0 bez odpowiedzi; brak uwag. Autor potwierdził obramowanie pola, zielony sygnał poprawnego odczytu, turkusowe oznaczenie bieżącej wersji i regresję w zakresie formularza na Samsung Galaxy S25 Ultra. K12 zatwierdzono.
 
@@ -77,7 +81,7 @@ Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów 
 
 ### Trasa — ogarnij chaos, zanim chaos ogarnie Ciebie
 
-Trasa 3.9.9.2 (kandydat): wycentrowany przycisk Usuń, marginesy banera PDF i większy LKRM; odstępy przycisków w oknach kopii zapasowych i powrót z podglądu JSON; jeden nadpisywany plik pełnej kopii Trasa.json; etap stabilizacji 3.9.9.x; poprawione odstępy filtrów i dopasowanie ramek zdjęć; druga runda kosmetyczna — 16 wybranych pozycji (14 nowych, 2 już obecne); wyrównane odstępy w konfiguratorze PDF; opcjonalny ciemny PDF i szeroki baner KSE z małymi marginesami w obu orientacjach; poprawka renderowania emoji w PDF; lokalne raporty PDF całej trasy lub zadania, konfiguracja treści, zapis, podgląd, udostępnianie i druk; automatyczna pełna kopia JSON do jednego pliku w wybranym folderze lokalnym, przywracanie z pliku i kopia własnych wzorów, współpraca z zewnętrznym synchronizatorem do testów; wyrównane kafelki wzorów uwag; własne nazwane wzory uwag i usuwanie przez przytrzymanie; poprawka migania interfejsu i stabilne przejścia między oknami; pełny edytor wzoru trasy i edytowalna biblioteka współdzielonych wzorów uwag, spójne ikony menu; podsumowanie zapisanej trasy, liczniki i zarejestrowany przedział BAZA; wybór okresu statystyk zgodny z motywem; statystyki pracy oparte na faktycznych datach tras, średnie dzienne i miesięczne; nawigacja do adresu w Mapach Google z dymka w zablokowanej trasie i podglądzie archiwum; adres zadania nad każdym trafieniem w uwadze; rozszerzone lokalne wyszukiwanie archiwum od trzech znaków, z rozróżnianiem polskich znaków i bez rozróżniania wielkości liter; wszystkie dopasowania na kafelku i kompaktowy filtr daty. Fizyczne QA nadal wymagane; publiczna STABLE 3.8.3 bez zmian.
+Trasa 3.9.9.2 (kandydat): wycentrowany przycisk Usuń, marginesy banera PDF i większy LKRM; odstępy przycisków w oknach kopii zapasowych i powrót z podglądu JSON; jeden nadpisywany plik pełnej kopii Trasa.json; etap stabilizacji 3.9.9.x; poprawione odstępy filtrów i dopasowanie ramek zdjęć; druga runda kosmetyczna — 16 wybranych pozycji (14 nowych, 2 już obecne); wyrównane odstępy w konfiguratorze PDF; opcjonalny ciemny PDF i szeroki baner KSE z małymi marginesami w obu orientacjach; poprawka renderowania emoji w PDF; lokalne raporty PDF całej trasy lub zadania, konfiguracja treści, zapis, podgląd, udostępnianie i druk; automatyczna pełna kopia JSON do jednego pliku w wybranym folderze lokalnym, przywracanie z pliku i kopia własnych wzorów, współpraca z zewnętrznym synchronizatorem; autor potwierdził działanie harmonogramu MacroDroid i Autosync (nie stanowi to zaliczenia QA-083 dla #80); wyrównane kafelki wzorów uwag; własne nazwane wzory uwag i usuwanie przez przytrzymanie; poprawka migania interfejsu i stabilne przejścia między oknami; pełny edytor wzoru trasy i edytowalna biblioteka współdzielonych wzorów uwag, spójne ikony menu; podsumowanie zapisanej trasy, liczniki i zarejestrowany przedział BAZA; wybór okresu statystyk zgodny z motywem; statystyki pracy oparte na faktycznych datach tras, średnie dzienne i miesięczne; nawigacja do adresu w Mapach Google z dymka w zablokowanej trasie i podglądzie archiwum; adres zadania nad każdym trafieniem w uwadze; rozszerzone lokalne wyszukiwanie archiwum od trzech znaków, z rozróżnianiem polskich znaków i bez rozróżniania wielkości liter; wszystkie dopasowania na kafelku i kompaktowy filtr daty. Fizyczne QA nadal wymagane; publiczna STABLE 3.8.3 bez zmian.
 
 Trasa 3.8.3: stałe kolumny archiwum, siedem ostatnich kolorów z separatorem, odrębna ikona szablonu i menu sześciu akcji po przytrzymaniu trasy. QA-074: 24/24 OK, bez uwag; build #46 opublikowany jako STABLE.
 
@@ -89,7 +93,7 @@ Jedna stale zapisywana notatka, checklisty, formatowanie, motyw jasny i ciemny, 
 
 **Założenie:** prostota jest funkcją, nie brakiem funkcji.
 
-*Kod źródłowy obu aplikacji pozostaje prywatny. To wizytówka projektów, nie publiczne repozytorium ich implementacji.*
+*Kod źródłowy aplikacji i gry pozostaje prywatny. To wizytówka projektów, nie publiczne repozytorium ich implementacji.*
 
 ## 03 · Skrzynka narzędziowa
 
@@ -97,6 +101,7 @@ Jedna stale zapisywana notatka, checklisty, formatowanie, motyw jasny i ciemny, 
 
 ![Android](https://img.shields.io/badge/Android-0D2138?style=for-the-badge&logo=android&logoColor=3EDBEA)
 ![Kotlin](https://img.shields.io/badge/Kotlin-0D2138?style=for-the-badge&logo=kotlin&logoColor=3EDBEA)
+![Java](https://img.shields.io/badge/Java-0D2138?style=for-the-badge&logoColor=3EDBEA)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0D2138?style=for-the-badge&logo=javascript&logoColor=3EDBEA)
 ![HTML5](https://img.shields.io/badge/HTML5-0D2138?style=for-the-badge&logo=html5&logoColor=3EDBEA)
 ![CSS](https://img.shields.io/badge/CSS-0D2138?style=for-the-badge&logo=css&logoColor=3EDBEA)
@@ -194,4 +199,4 @@ Obie aplikacje: migracja akcji GitHub do Node.js 24, bez zmiany kodu aplikacji, 
 
 [**🐔 Kura Software Enterprise — pobieranie aplikacji**](https://github.com/Sohrom/Kura-Software-Enterprise)
 
-Publiczny katalog stabilnych wydań Androida. Kod źródłowy projektów pozostaje prywatny. Centrum działa. KokoKod 2.5 (#42, QA-068 10/10) i Trasa 3.8 (#40, QA-073 31/31) są dostępne publicznie jako stabilne APK. Publikacja Trasy 3.8, prywatna archiwizacja i kontrola integralności zakończone pomyślnie 04.12.2026. Poprzednie Trasa 3.0.1 (#23) i 3.2 (#26) zachowane w prywatnym archiwum. Kolejne stabilne wydania zarejestrowanych aplikacji trafiają do katalogu bez dodatkowej zgody.
+Publiczny katalog stabilnych wydań Androida. Kod źródłowy projektów pozostaje prywatny. Centrum działa. KokoKod 2.5 (#42, QA-068 10/10) i Trasa 3.8.3 (#46, QA-074 24/24) są dostępne publicznie jako stabilne APK. Aktualne publiczne wydania zweryfikowano 05.12.2026. Poprzednie wydania pozostają w historii projektu. Trasa 3.9.9.2 (#80) jest kandydatem testowym, a Don't mess with Kicia pozostaje prywatną grą w fazie ALPHA. Kolejne dopuszczone stabilne wydania zarejestrowanych aplikacji trafiają do katalogu zgodnie z zasadami QA i decyzjami autora.

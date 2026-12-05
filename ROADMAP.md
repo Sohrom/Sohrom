@@ -2,7 +2,7 @@
 
 ![Kura Software Enterprise](assets/brand/banner.webp)
 
-**Od ziarna do wdrożenia.** Centralna roadmapa KSE, powiązana z rzeczywistymi zgłoszeniami GitHub Issues. To widok dokumentacyjny, nie natywna tablica GitHub Projects. Aktualizacja: 04.12.2026.
+**Od ziarna do wdrożenia.** Centralna roadmapa KSE, powiązana z rzeczywistymi zgłoszeniami GitHub Issues. To widok dokumentacyjny, nie natywna tablica GitHub Projects. Aktualizacja: 05.12.2026.
 
 | Status | Znaczenie |
 | --- | --- |
@@ -25,24 +25,24 @@
 | Projekt | Pomysł | Zgłoszenie | Stan |
 | --- | --- | --- | --- |
 | Trasa | 3.8.3 (30803) — STABLE | Udana, #46 | QA-074: 24/24 OK, brak uwag — STABLE opublikowana |
-| Trasa | 3.9.9.2 (3090902) — kandydat | Udana, #80 | QA-083 oczekuje; raport autora QA-082 348/348 na #76; publiczna STABLE 3.8.3 |
-| Trasa | Rozszerzone wyszukiwanie w archiwum | [#53](https://github.com/Sohrom/Trasa/issues/53) | Testowanie — łatka 3.9.1.2, PR #75 scalony, CI #51 SUCCESS, QA-075 oczekuje |
-| Trasa | Nawigowanie do adresu w zablokowanej trasie i archiwum | [#59](https://github.com/Sohrom/Trasa/issues/59) | Testowanie — PR #76–77 scalone, CI #53 SUCCESS, QA-076 oczekuje |
-| Trasa | Statystyki pracy | [#54](https://github.com/Sohrom/Trasa/issues/54) | Testowanie — łatka 3.9.3.1, PR #79 scalony, CI #55 SUCCESS, QA-077 oczekuje |
-| Trasa | Raport PDF trasy lub punktu | [#55](https://github.com/Sohrom/Trasa/issues/55) | Testowanie — PR #92–93, #95, #97–98, #100–101 scalone, CI #74 SUCCESS, QA-081 oczekuje; emoji #94, ciemny PDF i baner #96, odstępy #99 |
-| Trasa | Podsumowanie trasy | [#56](https://github.com/Sohrom/Trasa/issues/56) | Testowanie — PR #80 scalony, CI #56 SUCCESS, QA-078 oczekuje |
-| Trasa | Wzory trasy i uwag | [#57](https://github.com/Sohrom/Trasa/issues/57) | Testowanie — łatka 3.9.5.5, PR #89 scalony, CI #65 SUCCESS, QA-079 oczekuje |
-| Trasa | Automatyczne kopie | [#58](https://github.com/Sohrom/Trasa/issues/58) | Testowanie — PR #90–91 scalone, CI #67 SUCCESS, QA-080 oczekuje |
+| Trasa | 3.9.9.2 (3090902) — kandydat | Udana, #80 | QA-083 oczekuje; CI 3244/3244; publiczna STABLE 3.8.3 |
+| Trasa | Rozszerzone wyszukiwanie w archiwum | [#53](https://github.com/Sohrom/Trasa/issues/53) | Testowanie — łatka 3.9.1.2, PR #75 scalony, CI #51 SUCCESS, zakres QA-075 sprawdzony zbiorczo w QA-082 na #76; formalne rozliczenie oczekuje |
+| Trasa | Nawigowanie do adresu w zablokowanej trasie i archiwum | [#59](https://github.com/Sohrom/Trasa/issues/59) | Testowanie — PR #76–77 scalone, CI #53 SUCCESS, zakres QA-076 sprawdzony zbiorczo w QA-082 na #76; formalne rozliczenie oczekuje |
+| Trasa | Statystyki pracy | [#54](https://github.com/Sohrom/Trasa/issues/54) | Testowanie — łatka 3.9.3.1, PR #79 scalony, CI #55 SUCCESS, zakres QA-077 sprawdzony zbiorczo w QA-082 na #76; formalne rozliczenie oczekuje |
+| Trasa | Raport PDF trasy lub punktu | [#55](https://github.com/Sohrom/Trasa/issues/55) | Testowanie — PR #92–93, #95, #97–98, #100–101 scalone, CI #74 SUCCESS, zakres QA-081 sprawdzony zbiorczo w QA-082 na #76; formalne rozliczenie oczekuje; emoji #94, ciemny PDF i baner #96, odstępy #99 |
+| Trasa | Podsumowanie trasy | [#56](https://github.com/Sohrom/Trasa/issues/56) | Testowanie — PR #80 scalony, CI #56 SUCCESS, zakres QA-078 sprawdzony zbiorczo w QA-082 na #76; formalne rozliczenie oczekuje |
+| Trasa | Wzory trasy i uwag | [#57](https://github.com/Sohrom/Trasa/issues/57) | Testowanie — łatka 3.9.5.5, PR #89 scalony, CI #65 SUCCESS, zakres QA-079 sprawdzony zbiorczo w QA-082 na #76; formalne rozliczenie oczekuje |
+| Trasa | Automatyczne kopie | [#58](https://github.com/Sohrom/Trasa/issues/58) | Testowanie — PR #90–91 scalone, CI #67 SUCCESS, zakres QA-080 sprawdzony zbiorczo w QA-082 na #76; formalne rozliczenie oczekuje |
 
-04.12.2026 — trzecia runda propozycji Trasy: 7 wybrano do dalszego opracowania, 4 odłożono, 9 odrzucono (R3-02 przeniesiono z odrzuconych do wybranych decyzją autora). Szczegóły i lista niepowielania w prywatnym rejestrze decyzji Trasy; bez zgody na implementację, bez numerów wersji.
+04.12.2026 — trzecia runda propozycji Trasy: 7 wybrano do dalszego opracowania, 4 odłożono, 9 odrzucono (R3-02 przeniesiono z odrzuconych do wybranych decyzją autora). Szczegóły i lista niepowielania w prywatnym rejestrze decyzji Trasy. Wszystkie siedem wybranych funkcji następnie zlecono i zaimplementowano w serii 3.9.x; cztery odłożone i dziewięć odrzuconych nie są aktywnymi zadaniami.
 
 Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierdzono w QA-057; pasek postępu Trasy zatwierdzono w QA-055; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Pierwsza runda została zakończona. W drugiej rundzie (29.11.2026) autor wybrał 6 z 20 propozycji: 2 dla KokoKod i 4 dla Trasy, z poprawkami zapisanymi w zgłoszeniach. Pozostałe 14 odrzucono; nie stanowią backlogu. Szczegóły w prywatnych repozytoriach. T11 i T16 autor zlecił łącznie w Trasie 2.7; T20 autor zlecił w wersji 2.8; T17 autor zlecił w 2.9 wraz z naprawą edytora; K12 autor zlecił w KokoKod 2.5 wraz z turkusowym znacznikiem obecnie; K13 autor zlecił w KokoKod 2.6; po diagnostyce 2.6.1 i 2.6.2 świadomie anulował pomysł bez zatwierdzenia i zlecił powrót do 2.5.
 
-**Trasa 3.9.8 — Testowanie:** [#102](https://github.com/Sohrom/Trasa/issues/102), PR #103 scalony, CI #75 SUCCESS (2866/2866 Chromium), druga runda kosmetyczna C31–C50: 16 zaakceptowanych (14 nowych, 2 zachowane), 4 odrzucone. Fizyczne QA oczekuje; STABLE bez zmian.
+**Trasa 3.9.8 — Testowanie:** [#102](https://github.com/Sohrom/Trasa/issues/102), PR #103 scalony, CI #75 SUCCESS (2866/2866 Chromium), druga runda kosmetyczna C31–C50: 16 zaakceptowanych (14 nowych, 2 zachowane), 4 odrzucone. Zakres sprawdzony zbiorczo w QA-082 na #76; STABLE bez zmian.
 
-**Trasa 3.9.8.1 — Testowanie:** [#104](https://github.com/Sohrom/Trasa/issues/104), PR #105 scalony, CI #76 SUCCESS (2932/2932 Chromium), odstępy filtrów archiwum i korekta C43. Fizyczne QA oczekuje; STABLE bez zmian.
+**Trasa 3.9.8.1 — QA fizyczne zaliczone:** [#104](https://github.com/Sohrom/Trasa/issues/104), PR #105 scalony, CI #76 SUCCESS (2932/2932 Chromium), odstępy filtrów archiwum i korekta C43. Raport autora QA-082: 348/348 OK w 16 sekcjach, 0 NOK/NT, brak uwag. Obejmuje zakresy QA-075–081 i obie rundy kosmetyczne na #76, nie oznacza osobnych testów wcześniejszych buildów. Formalne rozliczenie zgłoszeń pozostaje odrębnym etapem. STABLE bez zmian, zgodnie z decyzją o dalszej stabilizacji.
 
-**Trasa 3.9.9 — Testowanie:** [#106](https://github.com/Sohrom/Trasa/issues/106), PR #107–108 scalone, CI #78 SUCCESS (2934/2934 Chromium). Jeden nadpisywany plik pełnej kopii Trasa.json; fizyczne QA-083 oczekuje. Seria 3.9.9.x wyłącznie stabilizacja, 4.0 po odrębnej decyzji autora. Publiczna STABLE bez zmian.
+**Trasa 3.9.9 — Testowanie:** [#106](https://github.com/Sohrom/Trasa/issues/106), PR #107–108 scalone, CI #78 SUCCESS (2934/2934 Chromium). Jeden nadpisywany plik pełnej kopii Trasa.json; fizyczne QA-083 oczekuje. Seria 3.9.9.x wyłącznie stabilizacja, 4.0 jako docelowe wydanie finalne po pełnym QA i odrębnej decyzji autora. Publiczna STABLE bez zmian.
 
 **Trasa 3.9.9.1 — Testowanie:** [#109](https://github.com/Sohrom/Trasa/issues/109), PR #110 scalony, CI #79 SUCCESS (3208/3208 Chromium). Odstępy przycisków i powrót z ręcznych podglądów JSON. QA-083 oczekuje; STABLE bez zmian.
 
@@ -56,7 +56,7 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 **Trasa 3.7 — Zakończone:** [#51](https://github.com/Sohrom/Trasa/issues/51). Rozszerzenie menu fotografii archiwalnych o natywne udostępnianie pojedynczego zdjęcia bez wcześniejszego zapisu do galerii. PR #52 scalony; CI #38 udana. Zakres #51 zaliczony na 3.8 (#40), QA-073 31/31 OK; Issue zamknięte. Funkcja dostępna w STABLE 3.8.
 
-**Trasa 3.8 — Zakończone:** [#60](https://github.com/Sohrom/Trasa/issues/60). 19 wybranych zmian kosmetycznych, 11 odrzuconych, 0 bez decyzji. PR #61 i #62 scalone; uzupełnienie tej samej wersji 3.8, CI #40 udana; QA-073 31/31 OK, bez uwag; #60 zamknięte, STABLE opublikowana. Siedem większych funkcji pozostaje w backlogu.
+**Trasa 3.8 — Zakończone:** [#60](https://github.com/Sohrom/Trasa/issues/60). 19 wybranych zmian kosmetycznych, 11 odrzuconych, 0 bez decyzji. PR #61 i #62 scalone; uzupełnienie tej samej wersji 3.8, CI #40 udana; QA-073 31/31 OK, bez uwag; #60 zamknięte, STABLE opublikowana. Siedem większych funkcji stanowiło kolejny zakres R3, zrealizowany następnie w serii 3.9.x.
 
 **Trasa 3.8.1 — Zastąpiona:** [#63](https://github.com/Sohrom/Trasa/issues/63). Stałe kolumny metadanych archiwum i siedem ostatnich kolorów z szarym separatorem. PR #64 scalony; CI #41 udana, fizyczne QA oczekuje. STABLE 3.8 bez zmian. Fizyczny test: paleta OK, wyrównanie niezaliczone. Zakres poprawiony i zaliczony na 3.8.3 (#46, QA-074).
 
@@ -64,7 +64,7 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 
 **Trasa 3.8.3 — Zakończone:** [#68](https://github.com/Sohrom/Trasa/issues/68). Zestaw dokumentów jako ikona szablonu; sześć istniejących akcji w dymku po przytrzymaniu kafelka. PR #69–70 scalone; build #45 zatrzymany przez historyczny marker testu, #46 SUCCESS, Chromium 1096 asercji zaliczonych, QA-074: 24/24 OK, bez uwag; #68 zamknięte, STABLE opublikowana.
 
-**Don't mess with Kicia — W trakcie: przygotowanie ALPHA 0.1.0.** [Prywatne repozytorium](https://github.com/Sohrom/Dont-mess-with-Kicia) · [#7](https://github.com/Sohrom/Sohrom/issues/7). Zgoda na realizację 01.12.2026. Przygotowano strukturę, kanony i zasady aktualizacji APK. 02.12.2026 zatwierdzono pełny kanon fabuły i mechanik; dalsza realizacja rozdział po rozdziale w prywatnym repozytorium. Pierwsza kompilacja i QA jeszcze przed nami.
+**Don't mess with Kicia — W trakcie: ALPHA 0.1.3 (#6).** [Prywatne repozytorium](https://github.com/Sohrom/Dont-mess-with-Kicia) · [#7](https://github.com/Sohrom/Sohrom/issues/7). Zgoda na realizację 01.12.2026, pełny kanon fabuły i mechanik zatwierdzony 02.12.2026. Menu 0.1.1 (#4) — 8/8 OK; menu i dźwięk 0.1.3 (#6) — 9/9 OK 03.12.2026. Pełna gra nadal w realizacji; nie jest wydaniem STABLE. Dalsza praca i szersze kryteria regresji w prywatnym repozytorium.
 
 | Praca | Status |
 | --- | --- |
@@ -108,13 +108,13 @@ Szczegółowe zgłoszenia dotyczące wydań i testów aplikacji są w ich prywat
 4. Testy na urządzeniu, raport i poprawki.
 5. Akceptacja wydania, dokumentacja i aktualizacja profilu.
 
-Patrz [AGENTS.md](AGENTS.md) i [BRAND.md](BRAND.md). Don't mess with Kicia jest w trakcie przygotowania pierwszej wersji ALPHA.
+Patrz [AGENTS.md](AGENTS.md) i [BRAND.md](BRAND.md). Don't mess with Kicia jest w trakcie rozwoju ALPHA 0.1.3.
 
 *Nie każdy pomysł musi zostać wydziobany. Każde wdrożenie powinno zostać sprawdzone pazurem.*
 
 
 ## Numeracja wydań Trasy — decyzja autora
-Runda R3 (siedem wybranych funkcji) pozostaje w serii 3.9.x. R3-01 ma już kandydata 3.9 (30900), build #47, QA-075 oczekuje; kolejne funkcjonalne wydania otrzymują 3.9.1, 3.9.2, 3.9.3 itd. Kolejność pozostałych funkcji ustala autor osobno; numeracja może być kontynuowana w razie dodatkowych poprawek. Ukończenie puli nie jest zgodą na wydanie 4.0: przejście do 4.0 wymaga odrębnej, wyraźnej decyzji autora. Dotychczasowe zasady QA i dystrybucji STABLE pozostają bez zmian. Decyzja dokumentacyjna, bez zmiany kodu, numeru aktualnego kandydata ani uruchamiania kompilacji.
+Runda R3 (siedem wybranych funkcji) pozostaje w serii 3.9.x. R3-01 rozpoczął serię od 3.9 (30900), build #47. Wszystkie siedem wybranych funkcji zostało wdrożonych, a zakres objęto raportem QA-082 na 3.9.8.1 (#76). Od 3.9.9 obowiązuje etap stabilizacji: 3.9.9.1, 3.9.9.2, 3.9.9.3 itd. wyłącznie poprawki istniejących funkcji, kosmetyka i optymalizacja. Aktualny kandydat to 3.9.9.2 (#80), QA-083 oczekuje. Ukończenie puli nie jest zgodą na wydanie 4.0: przejście do 4.0 wymaga odrębnej, wyraźnej decyzji autora. Dotychczasowe zasady QA i dystrybucji STABLE pozostają bez zmian. Decyzja dokumentacyjna, bez zmiany kodu, numeru aktualnego kandydata ani uruchamiania kompilacji.
 
 
 Łatki czteroczłonowe Trasy: 3.9.1.1 nie zużywa numeru kolejnej funkcji (3.9.2). Nowe kody Android: 3090101 dla 3.9.1.1, 3090200 dla 3.9.2; szczegóły w AGENTS.md Trasy.
