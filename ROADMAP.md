@@ -25,7 +25,7 @@
 | Projekt | Pomysł | Zgłoszenie | Stan |
 | --- | --- | --- | --- |
 | Trasa | 3.8.3 (30803) — STABLE | Udana, #46 | QA-074: 24/24 OK, brak uwag — STABLE opublikowana |
-| Trasa | 3.9.7.2 (3090702) — kandydat | Udana, #74 | QA-075/076/077/078/079/080/081 oczekują; publiczna STABLE 3.8.3 |
+| Trasa | 3.9.8 (3090800) — kandydat | Udana, #75 | QA-075/076/077/078/079/080/081 oczekują; publiczna STABLE 3.8.3 |
 | Trasa | Rozszerzone wyszukiwanie w archiwum | [#53](https://github.com/Sohrom/Trasa/issues/53) | Testowanie — łatka 3.9.1.2, PR #75 scalony, CI #51 SUCCESS, QA-075 oczekuje |
 | Trasa | Nawigowanie do adresu w zablokowanej trasie i archiwum | [#59](https://github.com/Sohrom/Trasa/issues/59) | Testowanie — PR #76–77 scalone, CI #53 SUCCESS, QA-076 oczekuje |
 | Trasa | Statystyki pracy | [#54](https://github.com/Sohrom/Trasa/issues/54) | Testowanie — łatka 3.9.3.1, PR #79 scalony, CI #55 SUCCESS, QA-077 oczekuje |
@@ -37,6 +37,8 @@
 04.12.2026 — trzecia runda propozycji Trasy: 7 wybrano do dalszego opracowania, 4 odłożono, 9 odrzucono (R3-02 przeniesiono z odrzuconych do wybranych decyzją autora). Szczegóły i lista niepowielania w prywatnym rejestrze decyzji Trasy; bez zgody na implementację, bez numerów wersji.
 
 Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierdzono w QA-057; pasek postępu Trasy zatwierdzono w QA-055; szybkie poziomy przybliżenia zatwierdzono w QA-053, a inteligentne wspomaganie skanowania zatwierdzono w QA-054. Pierwsza runda została zakończona. W drugiej rundzie (29.11.2026) autor wybrał 6 z 20 propozycji: 2 dla KokoKod i 4 dla Trasy, z poprawkami zapisanymi w zgłoszeniach. Pozostałe 14 odrzucono; nie stanowią backlogu. Szczegóły w prywatnych repozytoriach. T11 i T16 autor zlecił łącznie w Trasie 2.7; T20 autor zlecił w wersji 2.8; T17 autor zlecił w 2.9 wraz z naprawą edytora; K12 autor zlecił w KokoKod 2.5 wraz z turkusowym znacznikiem obecnie; K13 autor zlecił w KokoKod 2.6; po diagnostyce 2.6.1 i 2.6.2 świadomie anulował pomysł bez zatwierdzenia i zlecił powrót do 2.5.
+
+**Trasa 3.9.8 — Testowanie:** [#102](https://github.com/Sohrom/Trasa/issues/102), PR #103 scalony, CI #75 SUCCESS (2866/2866 Chromium), druga runda kosmetyczna C31–C50: 16 zaakceptowanych (14 nowych, 2 zachowane), 4 odrzucone. Fizyczne QA oczekuje; STABLE bez zmian.
 
 ## Do wykonania / W trakcie / Testowanie
 
