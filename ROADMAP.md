@@ -25,13 +25,13 @@
 | Projekt | Pomysł | Zgłoszenie | Stan |
 | --- | --- | --- | --- |
 | Trasa | 3.8.3 (30803) — STABLE | Udana, #46 | QA-074: 24/24 OK, brak uwag — STABLE opublikowana |
-| Trasa | 3.9.5.2 (3090502) — kandydat | Udana, #61 | QA-075/076/077/078/079 oczekują; publiczna STABLE 3.8.3 |
+| Trasa | 3.9.5.3 (3090503) — kandydat | Udana, #62 | QA-075/076/077/078/079 oczekują; publiczna STABLE 3.8.3 |
 | Trasa | Rozszerzone wyszukiwanie w archiwum | [#53](https://github.com/Sohrom/Trasa/issues/53) | Testowanie — łatka 3.9.1.2, PR #75 scalony, CI #51 SUCCESS, QA-075 oczekuje |
 | Trasa | Nawigowanie do adresu w zablokowanej trasie i archiwum | [#59](https://github.com/Sohrom/Trasa/issues/59) | Testowanie — PR #76–77 scalone, CI #53 SUCCESS, QA-076 oczekuje |
 | Trasa | Statystyki pracy | [#54](https://github.com/Sohrom/Trasa/issues/54) | Testowanie — łatka 3.9.3.1, PR #79 scalony, CI #55 SUCCESS, QA-077 oczekuje |
 | Trasa | Raport PDF trasy lub punktu | [#55](https://github.com/Sohrom/Trasa/issues/55) | Backlog — do opracowania |
 | Trasa | Podsumowanie trasy | [#56](https://github.com/Sohrom/Trasa/issues/56) | Testowanie — PR #80 scalony, CI #56 SUCCESS, QA-078 oczekuje |
-| Trasa | Wzory trasy i uwag | [#57](https://github.com/Sohrom/Trasa/issues/57) | Testowanie — łatka 3.9.5.2, PR #83–85 scalone, CI #61 SUCCESS, QA-079 oczekuje |
+| Trasa | Wzory trasy i uwag | [#57](https://github.com/Sohrom/Trasa/issues/57) | Testowanie — łatka 3.9.5.3, PR #86 scalony, CI #62 SUCCESS, QA-079 oczekuje |
 | Trasa | Automatyczne kopie | [#58](https://github.com/Sohrom/Trasa/issues/58) | Backlog — do opracowania |
 
 04.12.2026 — trzecia runda propozycji Trasy: 7 wybrano do dalszego opracowania, 4 odłożono, 9 odrzucono (R3-02 przeniesiono z odrzuconych do wybranych decyzją autora). Szczegóły i lista niepowielania w prywatnym rejestrze decyzji Trasy; bez zgody na implementację, bez numerów wersji.
