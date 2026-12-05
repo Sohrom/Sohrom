@@ -25,7 +25,7 @@
 | Projekt | Pomysł | Zgłoszenie | Stan |
 | --- | --- | --- | --- |
 | Trasa | 3.8.3 (30803) — STABLE | Udana, #46 | QA-074: 24/24 OK, brak uwag — STABLE opublikowana |
-| Trasa | 3.9.9 (3090900) — kandydat | Udana, #78 | QA-083 oczekuje; raport autora QA-082 348/348 na #76; publiczna STABLE 3.8.3 |
+| Trasa | 3.9.9.1 (3090901) — kandydat | Udana, #79 | QA-083 oczekuje; raport autora QA-082 348/348 na #76; publiczna STABLE 3.8.3 |
 | Trasa | Rozszerzone wyszukiwanie w archiwum | [#53](https://github.com/Sohrom/Trasa/issues/53) | Testowanie — łatka 3.9.1.2, PR #75 scalony, CI #51 SUCCESS, QA-075 oczekuje |
 | Trasa | Nawigowanie do adresu w zablokowanej trasie i archiwum | [#59](https://github.com/Sohrom/Trasa/issues/59) | Testowanie — PR #76–77 scalone, CI #53 SUCCESS, QA-076 oczekuje |
 | Trasa | Statystyki pracy | [#54](https://github.com/Sohrom/Trasa/issues/54) | Testowanie — łatka 3.9.3.1, PR #79 scalony, CI #55 SUCCESS, QA-077 oczekuje |
@@ -43,6 +43,8 @@ Z pięciu pomysłów wybranych 29.11.2026 archiwum Trasy i zapis godzin zatwierd
 **Trasa 3.9.8.1 — Testowanie:** [#104](https://github.com/Sohrom/Trasa/issues/104), PR #105 scalony, CI #76 SUCCESS (2932/2932 Chromium), odstępy filtrów archiwum i korekta C43. Fizyczne QA oczekuje; STABLE bez zmian.
 
 **Trasa 3.9.9 — Testowanie:** [#106](https://github.com/Sohrom/Trasa/issues/106), PR #107–108 scalone, CI #78 SUCCESS (2934/2934 Chromium). Jeden nadpisywany plik pełnej kopii Trasa.json; fizyczne QA-083 oczekuje. Seria 3.9.9.x wyłącznie stabilizacja, 4.0 po odrębnej decyzji autora. Publiczna STABLE bez zmian.
+
+**Trasa 3.9.9.1 — Testowanie:** [#109](https://github.com/Sohrom/Trasa/issues/109), PR #110 scalony, CI #79 SUCCESS (3208/3208 Chromium). Odstępy przycisków i powrót z ręcznych podglądów JSON. QA-083 oczekuje; STABLE bez zmian.
 
 ## Do wykonania / W trakcie / Testowanie
 
