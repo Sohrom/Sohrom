@@ -29,7 +29,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 | Projekt | Do czego służy | Technologie |
 | :--- | :--- | :--- |
-| **KokoKod** | Szybkie skanowanie kodów kreskowych na Androidzie, odczyt ze zdjęć, przekazywanie wyników do innych aplikacji. | Kotlin · CameraX · Google ML Kit |
+| **KokoKod** | Szybkie skanowanie kodów kreskowych na Androidzie, Smart Scan Recovery, lokalny OCR z potwierdzeniem, odczyt ze zdjęć i przekazywanie wyników. | Kotlin · CameraX · ML Kit · ZXing |
 | **Trasa** | Edytor notatek i checklist, archiwum tras, statystyki, zdjęcia, kopie zapasowe i raporty PDF. | HTML · CSS · JavaScript · Java · Android WebView |
 | **Don't mess with Kicia** | Komediowa gra narracyjna point-and-click na Androida, w fazie ALPHA. | HTML · CSS · JavaScript · Kotlin · Android WebView |
 | **Automatyzacje** | Kontekstowe skróty, nakładki, obsługa intencji i łączenie narzędzi w jeden system pracy. | MacroDroid · Android Intents · Shizuku |
@@ -38,11 +38,14 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 | Projekt | Wersja | Kompilacja | Test najnowszej poprawki |
 | :--- | :--- | :--- | :--- |
-| KokoKod | 3.1.2 (312) — STABLE | Udana, #50 | QA-099: 80/80 OK — publiczna STABLE |
-| KokoKod | 2.5 (263) — poprzednia STABLE | Udana, #42 | QA-068: 10/10 OK; zastąpiona przez 3.1.2 |
+| KokoKod | 3.2.3 (323) — STABLE | Udana, #56 | QA-103: 60/60 OK — publiczna STABLE |
+| KokoKod | 3.1.2 (312) — poprzednia STABLE | Udana, #50 | QA-099: 80/80 OK; zastąpiona przez 3.2.3 |
+| KokoKod | 2.5 (263) — poprzednia STABLE | Udana, #42 | QA-068: 10/10 OK; zastąpiona przez nowsze wydania |
 | Trasa | 4.0 (400000000) — STABLE | Udana, #134 | QA-095: 187/187 OK, 7792 asercje CI, brak uwag — publiczna STABLE |
 | Trasa | 3.8.3 (30803) — poprzednia STABLE | Udana, #46 | QA-074: 24/24 OK; zastąpiona przez 4.0 |
 | Don't mess with Kicia | ALPHA 0.1.3 | Udana, #6 | 9/9 OK — zakres menu i dźwięku; nadal ALPHA |
+
+**QA-103 · KokoKod 3.2.3 (#56):** 07.12.2026 — autor potwierdził 60/60 testów fizycznych OK na Samsung Galaxy S25 Ultra, zero błędów i pominiętych testów. CI i weryfikacja publikacyjna zaliczone. Publiczna STABLE 3.2.3 opublikowana.
 
 **QA-099 · KokoKod 3.1.2 (#50):** 07.12.2026 — autor potwierdził 80/80 testów fizycznych OK na Samsung Galaxy S25 Ultra, zero błędów i pominiętych testów. CI i weryfikacja publikacyjna zaliczone. Publiczna STABLE 3.1.2 opublikowana.
 
@@ -80,7 +83,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 ### KokoKod — dziobnij, zeskanuj, wróć do roboty
 
-KokoKod 3.1.2 STABLE: ochrona sesji skanowania, szyfrowana historia, ustawienia prywatności, odświeżony skaner i menu, tryb minimalistyczny i oryginalna identyfikacja KSE. QA-099: 80/80 OK, build #50. [Pobierz APK](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/kokokod-stable).
+KokoKod 3.2.3 STABLE: Smart Scan Recovery, lokalny OCR z ręcznym potwierdzeniem numerów PSP, dwa kierunki animacji i turkusowy punkt ze smugą. Zachowana ochrona sesji, szyfrowana historia, prywatność i integracje. QA-103: 60/60 OK, build #56. [Pobierz APK](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/kokokod-stable).
 
 Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów z aparatu i galerii, zoom, latarkę, opcjonalny dźwięk i wibrację, schowek oraz automatyczne przekazywanie wyników do obsługiwanych pól. Współpracuje z MacroDroidem. W wersji 2.2 dodano ręczne kopiowanie bieżącego kodu i diagnostyki oraz dwie rozwijane historie po 10 poprzednich pozycji. W wersji 2.3 dodano sześć tekstowych poziomów zoomu (1×–10× w zakresie aparatu), współpracujących z gestem dwóch palców. W 2.4 dodano inteligentne wspomaganie skanowania: tryby oświetlenia, wskazówki odległości i ostrości, opcjonalne AF/autozoom oraz kontekstowe komunikaty. W 2.5 dodano subtelne obramowanie pola skanowania z zielonym potwierdzeniem odczytu i turkusowe oznaczenie aktualnej wersji; QA-064: 13/13 OK; wydanie zatwierdzone. Wydania 2.6–2.6.2 były eksperymentami K13, wycofanymi na decyzję autora 29.11.2026 po stwierdzeniu ograniczeń regulacji latarki podczas skanowania na Galaxy S25 Ultra. Powrócono do funkcjonalności 2.5 i CameraX 1.4.2; versionCode 263 umożliwia aktualizację z wersji eksperymentalnych. QA-065 anulowany bez zatwierdzenia. K13 świadomie anulowano z powodu ograniczeń publicznych API Androida i implementacji aparatu na urządzeniu testowym podczas skanowania. Stabilność i niezawodność działającego skanera mają pierwszeństwo przed dodatkową funkcją. K13 nie należy do backlogu; powrót funkcjonalności potwierdzono na #41 w QA-066, bez osobnego testu #40.
 
@@ -208,4 +211,4 @@ Obie aplikacje: migracja akcji GitHub do Node.js 24, bez zmiany kodu aplikacji, 
 
 [**🐔 Kura Software Enterprise — pobieranie aplikacji**](https://github.com/Sohrom/Kura-Software-Enterprise)
 
-Publiczny katalog stabilnych wydań Androida. Kod źródłowy projektów pozostaje prywatny. Centrum działa. KokoKod 3.1.2 (#50, QA-099 80/80) i Trasa 4.0 (#134, QA-095 187/187) są dostępne publicznie jako stabilne APK. Publiczną dystrybucję KokoKodu zweryfikowano 07.12.2026, a Trasy 06.12.2026. Poprzednie wydania pozostają w prywatnej historii projektu. Don't mess with Kicia pozostaje prywatną grą w fazie ALPHA. Kolejne dopuszczone stabilne wydania zarejestrowanych aplikacji trafiają do katalogu zgodnie z zasadami QA i decyzjami autora.
+Publiczny katalog stabilnych wydań Androida. Kod źródłowy projektów pozostaje prywatny. Centrum działa. KokoKod 3.2.3 (#56, QA-103 60/60) i Trasa 4.0 (#134, QA-095 187/187) są dostępne publicznie jako stabilne APK. Publiczną dystrybucję KokoKodu zweryfikowano 07.12.2026, a Trasy 06.12.2026. Poprzednie wydania pozostają w prywatnej historii projektu. Don't mess with Kicia pozostaje prywatną grą w fazie ALPHA. Kolejne dopuszczone stabilne wydania zarejestrowanych aplikacji trafiają do katalogu zgodnie z zasadami QA i decyzjami autora.
