@@ -91,7 +91,7 @@ Skaner uruchamiany bez zbędnych ekranów pośrednich. Obsługuje odczyt kodów 
 
 ### Trasa — ogarnij chaos, zanim chaos ogarnie Ciebie
 
-Rozwój: Trasa 4.9 — statystyki pracy w ujęciu tygodniowym, miesięcznym i rocznym, ewidencja nieobecności i dziennik pracy ze zdjęciami, kandydat QA-131 w trakcie weryfikacji; publiczna wersja pozostaje 4.0 STABLE.
+Rozwój: Trasa 4.9.1 — dziennik pracy ze zdjęciami, zwijane miesiące, różowe znaczniki kalendarza i menu kontekstowe wpisów; kandydat QA-132 w trakcie weryfikacji. Publiczna wersja pozostaje 4.0 STABLE.
 
 Trasa 4.0 STABLE: zegar pracy, statystyki, raporty PDF, KSE Direct Import, wzory, kopie zapasowe, dopracowany interfejs i haptyka. QA-095: 187/187 OK, build #134. [Pobierz APK](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/trasa-stable).
 
