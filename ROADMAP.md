@@ -17,11 +17,16 @@
 
 | Pomysł | Status |
 | --- | --- |
-| [Rejestrator czasu pracy kierowcy](https://github.com/Sohrom/Sohrom/issues/1) | Odłożony |
 | [Szablony wiadomości](https://github.com/Sohrom/Sohrom/issues/2) | Backlog |
 | [Intent Tester](https://github.com/Sohrom/Sohrom/issues/3) | Backlog |
 
 Szczegóły dalszego rozwoju i zgłoszenia aplikacji pozostają w ich prywatnych repozytoriach. Historyczne otwarte zadania wymagają indywidualnego rozliczenia; nie oznaczają automatycznie błędów w bieżącym STABLE.
+
+## Pomysły zamknięte / włączone do innych projektów
+
+| Pomysł | Status | Decyzja autora |
+| --- | --- | --- |
+| [Rejestrator czasu pracy kierowcy](https://github.com/Sohrom/Sohrom/issues/1) | Zamknięty — włączony funkcjonalnie do Trasy | 13.12.2026: obecne funkcje rejestrowania pracy w Trasie zaspokajają potrzeby autora; osobna aplikacja nie będzie rozwijana. Zachowano historię pomysłu. |
 
 ## Organizacja pracy
 
