@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | Trasa | STABLE 5.0 | QA-169: 150/150 OK; [publiczne wydanie](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/trasa-stable) |
 | KokoKod | STABLE 3.4 | QA-110; [publiczne wydanie](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/kokokod-stable) |
-| Don't Mess with Kicia | ALPHA 0.1.3 — w trakcie | Zatwierdzone kanony, menu i dźwięk; dalsza realizacja scen, [zgłoszenie #7](https://github.com/Sohrom/Sohrom/issues/7) |
+| Don't Mess with Kicia | ALPHA 0.1.3 — w trakcie | P01 zakończony; P02 — projekt sceny rozdziału I. Prywatna kompilacja #9; ostatnie pełne QA menu i dźwięku #6 (9/9 OK), [zgłoszenie #7](https://github.com/Sohrom/Sohrom/issues/7) |
 | Infrastruktura KSE | Zakończony etap | Prywatne OTA trzech projektów, rozdzielenie kanałów testowych i stabilnych; QA instalacji potwierdzone |
 
 ## Backlog
