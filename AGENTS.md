@@ -28,6 +28,13 @@ Standard obowiązuje przy pracach nad projektami KSE wykonywanych w przyszłych 
 - Statusy: Backlog → Do wykonania → W trakcie → Testowanie → Zakończone. Nie oznaczaj prac jako zakończonych przed potwierdzeniem wymaganych testów; w razie błędu wróć do realizacji. Zapisuj rzeczywiste wyniki i identyfikatory kompilacji.
 - Zamykaj Issue po zakończeniu zakresu i aktualizacji dokumentacji. Uzupełniaj ROADMAP.md, profil i statusy zgłoszeń przy istotnych zmianach. Szczegóły prywatnych projektów pozostają w prywatnych repozytoriach. Jeśli właściciel utworzy natywną tablicę GitHub Projects, można powiązać z nią istniejące Issues; ROADMAP.md nie udaje takiej tablicy.
 
+## Utrzymanie porządku w repozytoriach
+
+- Po zatwierdzeniu wydania rozlicz powiązane Issues i PR na podstawie rzeczywistego zakresu, historii commitów oraz wyników QA. Nie pozostawiaj zakończonych etapów jako aktywnych zadań, ale nie zamykaj niepotwierdzonych kryteriów ani odłożonych prac. Zachowuj opis historyczny i przyczynę zamknięcia; nie oznaczaj administracyjnego zamknięcia jako osobnego testu fizycznego.
+- Przed usunięciem gałęzi sprawdź jej końcowy SHA, osiągalność z zachowywanych referencji, otwarte PR, zależności workflow, manifestów dystrybucji i tagów. Zachowaj main, aktywne gałęzie QA oraz gałęzie potrzebne do odtworzenia zatwierdzonych wydań. Nie wymuszaj scalenia, nie przepisuj historii i nie usuwaj tagów tylko dla porządku.
+- Rozbieżność main i ostatniego wydania TESTING oceniaj według zmian, a nie samej liczby commitów. Przed kolejną implementacją potwierdź aktualną bazę kodu, konfigurację budowania i dystrybucji oraz rosnący versionCode. Nie publikuj APK z powodu samego porządkowania dokumentacji.
+- W publicznych Issues, README, Release i innych opisach nie umieszczaj danych pracy ani szczegółów sekretów. Zgłoszenia wymagające prywatnych materiałów diagnostycznych należy obsłużyć w odpowiednim prywatnym repozytorium.
+
 ## Oficjalna dystrybucja — odrębna akceptacja STABLE
 
 - Publiczny katalog: https://github.com/Sohrom/Kura-Software-Enterprise. KokoKod i Trasa są zarejestrowane. Przy pierwszym stabilnym wydaniu nowej aplikacji zapytaj autora raz, czy włączyć ją do katalogu. Później nie pytaj ponownie.
