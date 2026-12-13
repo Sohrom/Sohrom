@@ -2,7 +2,7 @@
 
 ![Kura Software Enterprise](assets/brand/banner.webp)
 
-**Od ziarna do wdrożenia.** Centralna roadmapa dokumentacyjna KSE. Aktualizacja: 13.12.2026. Nie jest to natywna tablica GitHub Projects.
+**Od ziarna do wdrożenia.** Centralna roadmapa dokumentacyjna KSE. Aktualizacja: 14.12.2026. Nie jest to natywna tablica GitHub Projects.
 
 ## Aktualny stan
 
@@ -18,7 +18,13 @@
 | Pomysł | Status |
 | --- | --- |
 | [Szablony wiadomości](https://github.com/Sohrom/Sohrom/issues/2) | Backlog |
-| [Intent Tester](https://github.com/Sohrom/Sohrom/issues/3) | Backlog |
+| [Lab](https://github.com/Sohrom/Sohrom/issues/3) | Backlog — multitool Android: intencje, diagnostyka, czujniki, terminal; przyszłe ADB/root |
+| [QRa](https://github.com/Sohrom/Sohrom/issues/8) | Backlog — kreator kodów QR i wizytówek |
+| [Pic’owanko](https://github.com/Sohrom/Sohrom/issues/9) | Backlog — aparat z nakładką referencyjną, porównania i GIF-y |
+| [MAJA_CORE](https://github.com/Sohrom/Sohrom/issues/10) | Backlog — osobisty asystent Android z charakterystyczną osobowością |
+| [KSE Control Center](https://github.com/Sohrom/Sohrom/issues/11) | Backlog — mobilny panel GitHub |
+
+Lab łączy dawny Intent Tester z pomysłami KokoLab i KokoInspector; nie są to oddzielne projekty. Nowe koncepcje pozostają w backlogu do osobnej decyzji autora o rozpoczęciu implementacji.
 
 Szczegóły dalszego rozwoju i zgłoszenia aplikacji pozostają w ich prywatnych repozytoriach. Historyczne otwarte zadania wymagają indywidualnego rozliczenia; nie oznaczają automatycznie błędów w bieżącym STABLE.
 
