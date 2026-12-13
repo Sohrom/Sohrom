@@ -116,7 +116,7 @@ Czasem coś trafi się jak ślepej kurze ziarno. Wtedy trzeba jeszcze sprawdzić
 
 ## 05 · Dział badawczo-rozwojowy
 
-Interesują mnie automatyzacje, integracje Androida, narzędzia ułatwiające pracę, technologia i nietypowe eksperymenty. W backlogu pozostają szablony wiadomości i testowanie intencji Androida. Dawny pomysł osobnego rejestratora czasu pracy został zamknięty 13.12.2026: potrzeby autora w tym zakresie pokrywa aplikacja Trasa. Pierwsza komiksowa gra narracyjna Don't mess with Kicia przeszła do realizacji 01.12.2026.
+Interesują mnie automatyzacje, integracje Androida, narzędzia ułatwiające pracę, technologia i nietypowe eksperymenty. W backlogu pozostają szablony wiadomości, Lab (uniwersalne narzędzie diagnostyczne Androida, rozwinięcie dawnego Intent Testera), QRa, Pic’owanko, MAJA_CORE i KSE Control Center. Dawny pomysł osobnego rejestratora czasu pracy został zamknięty 13.12.2026: potrzeby autora w tym zakresie pokrywa aplikacja Trasa. Pierwsza komiksowa gra narracyjna Don't mess with Kicia przeszła do realizacji 01.12.2026.
 
 Nie wszystko musi trafić do produkcji. Niektóre projekty powstają po prostu dlatego, że chcę wiedzieć, czy da się je zrobić.
 
@@ -125,7 +125,11 @@ Nie wszystko musi trafić do produkcji. Niektóre projekty powstają po prostu d
 | Pomysł | Status |
 | :--- | :--- |
 | [Szablony wiadomości](https://github.com/Sohrom/Sohrom/issues/2) | Backlog |
-| [Intent Tester](https://github.com/Sohrom/Sohrom/issues/3) | Backlog |
+| [Lab](https://github.com/Sohrom/Sohrom/issues/3) | Backlog — multitool Android: intencje, diagnostyka, czujniki, terminal; przyszłe ADB/root |
+| [QRa](https://github.com/Sohrom/Sohrom/issues/8) | Backlog — kreator kodów QR i wizytówek |
+| [Pic’owanko](https://github.com/Sohrom/Sohrom/issues/9) | Backlog — aparat z nakładką referencyjną, porównania i GIF-y |
+| [MAJA_CORE](https://github.com/Sohrom/Sohrom/issues/10) | Backlog — osobisty asystent Android z charakterystyczną osobowością |
+| [KSE Control Center](https://github.com/Sohrom/Sohrom/issues/11) | Backlog — mobilny panel GitHub |
 | [Don't mess with Kicia — Nie drażnij Kici](https://github.com/Sohrom/Sohrom/issues/7) | W trakcie — pełny kanon fabuły i mechanik zatwierdzony 02.12.2026; ALPHA 0.1.3 — menu startowe, informacje o grze, historia, autorska muzyka i ustawienia dźwięku zaliczyły testy na urządzeniu; [repozytorium prywatne](https://github.com/Sohrom/Dont-mess-with-Kicia) |
 
 **Pomysły zamknięte:** [Rejestrator czasu pracy kierowcy](https://github.com/Sohrom/Sohrom/issues/1) — włączony funkcjonalnie do Trasy; bez osobnej aplikacji (13.12.2026).
