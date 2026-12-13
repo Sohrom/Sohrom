@@ -13,18 +13,18 @@
 | Don't Mess with Kicia | ALPHA 0.1.3 — w trakcie | P01 zakończony; P02 — projekt sceny rozdziału I. Prywatna kompilacja #9; ostatnie pełne QA menu i dźwięku #6 (9/9 OK), [zgłoszenie #7](https://github.com/Sohrom/Sohrom/issues/7) |
 | Infrastruktura KSE | Zakończony etap | Prywatne OTA trzech projektów, rozdzielenie kanałów testowych i stabilnych; QA instalacji potwierdzone |
 
-## Backlog
+## Backlog — zatwierdzone koncepcje
 
 | Pomysł | Status |
 | --- | --- |
-| [Szablony wiadomości](https://github.com/Sohrom/Sohrom/issues/2) | Backlog |
-| [Lab](https://github.com/Sohrom/Sohrom/issues/3) | Backlog — multitool Android: intencje, diagnostyka, czujniki, terminal; przyszłe ADB/root |
-| [QRa](https://github.com/Sohrom/Sohrom/issues/8) | Backlog — kreator kodów QR i wizytówek |
-| [Pic’owanko](https://github.com/Sohrom/Sohrom/issues/9) | Backlog — aparat z nakładką referencyjną, porównania i GIF-y |
-| [MAJA_CORE](https://github.com/Sohrom/Sohrom/issues/10) | Backlog — osobisty asystent Android z charakterystyczną osobowością |
-| [KSE Control Center](https://github.com/Sohrom/Sohrom/issues/11) | Backlog — mobilny panel GitHub |
+| [Szablony wiadomości](https://github.com/Sohrom/Sohrom/issues/2) | Zatwierdzona koncepcja |
+| [Lab](https://github.com/Sohrom/Sohrom/issues/3) | Zatwierdzona koncepcja — multitool Android: intencje, diagnostyka, czujniki, terminal; przyszłe ADB/root |
+| [QRa](https://github.com/Sohrom/Sohrom/issues/8) | Zatwierdzona koncepcja — kreator kodów QR i wizytówek |
+| [Pic’owanko](https://github.com/Sohrom/Sohrom/issues/9) | Zatwierdzona koncepcja — aparat referencyjny, przed/po, GIF-y i kreatywna podwójna ekspozycja |
+| [MAJA_CORE](https://github.com/Sohrom/Sohrom/issues/10) | Zatwierdzona koncepcja — osobisty asystent Android — ciągłość zatwierdzonego kanonu postaci KSE |
+| [KSE Control Center](https://github.com/Sohrom/Sohrom/issues/11) | Zatwierdzona koncepcja — mobilny panel GitHub |
 
-Lab łączy dawny Intent Tester z pomysłami KokoLab i KokoInspector; nie są to oddzielne projekty. Nowe koncepcje pozostają w backlogu do osobnej decyzji autora o rozpoczęciu implementacji.
+Lab łączy dawny Intent Tester z pomysłami KokoLab i KokoInspector; nie są to oddzielne projekty. 14.12.2026 autor zatwierdził wszystkie sześć koncepcji w backlogu do przyszłej realizacji. Pic’owanko obejmuje kreatywną podwójną ekspozycję z maskowaniem jasności; MAJA_CORE kontynuuje zatwierdzony kanon postaci. Szczegółowe specyfikacje i kryteria przyszłego QA są w zgłoszeniach #9 i #10; szczegóły niespodzianek pozostają prywatne. Kolejność, MVP i rozpoczęcie implementacji wymagają osobnej decyzji.
 
 Szczegóły dalszego rozwoju i zgłoszenia aplikacji pozostają w ich prywatnych repozytoriach. Historyczne otwarte zadania wymagają indywidualnego rozliczenia; nie oznaczają automatycznie błędów w bieżącym STABLE.
 
