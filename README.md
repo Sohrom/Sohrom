@@ -40,7 +40,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | :--- | :--- | :--- |
 | **Trasa** | [5.0 STABLE](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/trasa-stable) | QA-169: 150/150 OK; publiczny APK |
 | **KokoKod** | [3.4 STABLE](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/kokokod-stable) | QA-110: zaakceptowane; publiczny, kompletny APK |
-| **Don't Mess with Kicia** | ALPHA 0.1.3 | Prywatne testy; brak publicznego wydania |
+| **Don't Mess with Kicia** | ALPHA 0.1.3 | Prywatna kompilacja #9; ostatnie pełne QA menu i dźwięku: #6 (9/9 OK); brak publicznego wydania |
 
 **[Oficjalne centrum pobierania KSE](https://github.com/Sohrom/Kura-Software-Enterprise)** — jedno stabilne wydanie na aplikację. Wersje testowe nie są częścią publicznego katalogu.
 
@@ -54,7 +54,7 @@ Skaner uruchamiany bez zbędnych ekranów pośrednich. Odczyt z aparatu i zdję�
 
 ### Don't Mess with Kicia — Nie drażnij Kici
 
-Gra narracyjna w produkcji. Zatwierdzono koncepcję, kanony postaci i fabuły oraz przetestowano menu i autorską oprawę dźwiękową. Pełna gra nie jest jeszcze gotowa do publicznego wydania.
+Gra narracyjna w produkcji. Zatwierdzono koncepcję, kanony postaci i fabuły oraz przetestowano menu i autorską oprawę dźwiękową. Zakończono etap P01; kolejny etap to projekt sceny rozdziału I. Pełna gra nie jest jeszcze gotowa do publicznego wydania.
 
 ### Nie wszystko widać od razu…
 
