@@ -124,19 +124,19 @@ Nie wszystko musi trafić do produkcji. Niektóre projekty powstają po prostu d
 
 | Pomysł | Status |
 | :--- | :--- |
-| [Szablony wiadomości](https://github.com/Sohrom/Sohrom/issues/2) | Backlog |
-| [Lab](https://github.com/Sohrom/Sohrom/issues/3) | Backlog — multitool Android: intencje, diagnostyka, czujniki, terminal; przyszłe ADB/root |
-| [QRa](https://github.com/Sohrom/Sohrom/issues/8) | Backlog — kreator kodów QR i wizytówek |
-| [Pic’owanko](https://github.com/Sohrom/Sohrom/issues/9) | Backlog — aparat z nakładką referencyjną, porównania i GIF-y |
-| [MAJA_CORE](https://github.com/Sohrom/Sohrom/issues/10) | Backlog — osobisty asystent Android z charakterystyczną osobowością |
-| [KSE Control Center](https://github.com/Sohrom/Sohrom/issues/11) | Backlog — mobilny panel GitHub |
+| [Szablony wiadomości](https://github.com/Sohrom/Sohrom/issues/2) | Zatwierdzona koncepcja |
+| [Lab](https://github.com/Sohrom/Sohrom/issues/3) | Zatwierdzona koncepcja — multitool Android: intencje, diagnostyka, czujniki, terminal; przyszłe ADB/root |
+| [QRa](https://github.com/Sohrom/Sohrom/issues/8) | Zatwierdzona koncepcja — kreator kodów QR i wizytówek |
+| [Pic’owanko](https://github.com/Sohrom/Sohrom/issues/9) | Zatwierdzona koncepcja — aparat referencyjny, przed/po, GIF-y i kreatywna podwójna ekspozycja |
+| [MAJA_CORE](https://github.com/Sohrom/Sohrom/issues/10) | Zatwierdzona koncepcja — osobisty asystent Android — ciągłość zatwierdzonego kanonu postaci KSE |
+| [KSE Control Center](https://github.com/Sohrom/Sohrom/issues/11) | Zatwierdzona koncepcja — mobilny panel GitHub |
 | [Don't mess with Kicia — Nie drażnij Kici](https://github.com/Sohrom/Sohrom/issues/7) | W trakcie — pełny kanon fabuły i mechanik zatwierdzony 02.12.2026; ALPHA 0.1.3 — menu startowe, informacje o grze, historia, autorska muzyka i ustawienia dźwięku zaliczyły testy na urządzeniu; [repozytorium prywatne](https://github.com/Sohrom/Dont-mess-with-Kicia) |
 
 **Pomysły zamknięte:** [Rejestrator czasu pracy kierowcy](https://github.com/Sohrom/Sohrom/issues/1) — włączony funkcjonalnie do Trasy; bez osobnej aplikacji (13.12.2026).
 
 [Roadmapa i organizacja prac](ROADMAP.md) · [Zgłoszenia KSE](https://github.com/Sohrom/Sohrom/issues)
 
-Pomysł nie jest obietnicą wydania. Kura najpierw sprawdza, czy ziarno warte dziobania.
+14.12.2026 autor zatwierdził sześć koncepcji w backlogu do przyszłej realizacji. Zatwierdzenie pomysłu nie jest rozpoczęciem produkcji ani obietnicą daty wydania. Kura najpierw sprawdza, czy ziarno warte dziobania.
 
 ## 06 · Zarząd KSE
 
