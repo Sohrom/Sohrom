@@ -42,3 +42,7 @@ Nagłówek profilowego README wykorzystuje oryginalny `assets/brand/banner.webp`
   <img src="assets/brand/logo-full.webp" width="45%" alt="Pełne logo KSE">
   <img src="assets/brand/logo-mark.webp" width="45%" alt="Znak KSE bez napisów">
 </p>
+
+## Motto KSE — 14.12.2026
+
+**In Laziness We Trust.** — oficjalne motto zatwierdzone przez autora. Od następnej aktualizacji każdej aplikacji umieszczać dyskretnie przy identyfikacji KSE (np. O programie), zachowując angielską pisownię. Nie wydawać osobnych APK tylko w tym celu ani modyfikować już zatwierdzonego artefaktu.
