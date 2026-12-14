@@ -38,7 +38,7 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 
 | Projekt | Oficjalne wydanie | Stan |
 | :--- | :--- | :--- |
-| **Trasa** | [5.0 STABLE](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/trasa-stable) | QA-169: 150/150 OK; publiczny APK |
+| **Trasa** | [5.1 STABLE](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/trasa-stable) | QA-172: zbiorcza akceptacja autora 8/8; publiczny APK |
 | **KokoKod** | [3.4 STABLE](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/kokokod-stable) | QA-110: zaakceptowane; publiczny, kompletny APK |
 | **Don't Mess with Kicia** | ALPHA 0.1.3 | Prywatna kompilacja #9; ostatnie pełne QA menu i dźwięku: #6 (9/9 OK); brak publicznego wydania |
 
@@ -171,4 +171,4 @@ Nie wszystko musi trafić do produkcji. Niektóre projekty powstają po prostu d
 
 [**🐔 Kura Software Enterprise — pobieranie aplikacji**](https://github.com/Sohrom/Kura-Software-Enterprise)
 
-Aktualnie: **Trasa 5.0 STABLE** i **KokoKod 3.4 STABLE**. Gra pozostaje prywatną ALPHA. Publiczne wydania zawierają pełne funkcje, nie wymagają środowiska deweloperskiego i są udostępniane po akceptacji autora.
+Aktualnie: **Trasa 5.1 STABLE** i **KokoKod 3.4 STABLE**. Gra pozostaje prywatną ALPHA. Publiczne wydania zawierają pełne funkcje, nie wymagają środowiska deweloperskiego i są udostępniane po akceptacji autora.
