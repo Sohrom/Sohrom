@@ -2,7 +2,7 @@
 
 ![Kura Software Enterprise](assets/brand/banner.webp)
 
-**Od ziarna do wdrożenia.** Centralna roadmapa dokumentacyjna KSE. Aktualizacja: 14.12.2026. Nie jest to natywna tablica GitHub Projects.
+**Od ziarna do wdrożenia.** Centralna roadmapa dokumentacyjna KSE. Aktualizacja: 26.12.2026. Nie jest to natywna tablica GitHub Projects.
 
 ## Aktualny stan
 
@@ -33,6 +33,17 @@ Szczegóły dalszego rozwoju i zgłoszenia aplikacji pozostają w ich prywatnych
 | Pomysł | Status | Decyzja autora |
 | --- | --- | --- |
 | [Rejestrator czasu pracy kierowcy](https://github.com/Sohrom/Sohrom/issues/1) | Zamknięty — włączony funkcjonalnie do Trasy | 13.12.2026: obecne funkcje rejestrowania pracy w Trasie zaspokajają potrzeby autora; osobna aplikacja nie będzie rozwijana. Zachowano historię pomysłu. |
+
+### Projekty sprzętowe KSE — 2027
+
+| Projekt | Cel / stan |
+| --- | --- |
+| [ULO REBORN](https://github.com/Sohrom/ULO-Reborn) | Przywrócenie funkcjonalności i niezależnej infrastruktury. |
+| [i-SOBOT EVOLVED](https://github.com/Sohrom/i-SOBOT-Evolved) | Modernizacja, sterowanie i integracja AI. |
+| [ROBO-Q REVIVED](https://github.com/Sohrom/ROBO-Q-Revived) | Reaktywacja i nowoczesne sterowanie. |
+| [GALAXY TREND RESURRECTED](https://github.com/Sohrom/Galaxy-Trend-Resurrected) | Samsung Galaxy Trend Plus GT-S7580: reanimacja sprzętu, lekki Android, root i optymalizacja; diagnostyka w toku. [Zgłoszenie #12](https://github.com/Sohrom/Sohrom/issues/12). |
+
+Repozytoria prywatne. Projekty badawczo-rozwojowe; bez deklaracji terminu wydania.
 
 ## Organizacja pracy
 
