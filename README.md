@@ -138,6 +138,17 @@ Nie wszystko musi trafić do produkcji. Niektóre projekty powstają po prostu d
 
 14.12.2026 autor zatwierdził sześć koncepcji w backlogu do przyszłej realizacji. Zatwierdzenie pomysłu nie jest rozpoczęciem produkcji ani obietnicą daty wydania. Kura najpierw sprawdza, czy ziarno warte dziobania.
 
+### Projekty sprzętowe KSE — 2027
+
+| Projekt | Cel / stan |
+| --- | --- |
+| [ULO REBORN](https://github.com/Sohrom/ULO-Reborn) | Przywrócenie funkcjonalności i niezależnej infrastruktury. |
+| [i-SOBOT EVOLVED](https://github.com/Sohrom/i-SOBOT-Evolved) | Modernizacja, sterowanie i integracja AI. |
+| [ROBO-Q REVIVED](https://github.com/Sohrom/ROBO-Q-Revived) | Reaktywacja i nowoczesne sterowanie. |
+| [GALAXY TREND RESURRECTED](https://github.com/Sohrom/Galaxy-Trend-Resurrected) | Samsung Galaxy Trend Plus GT-S7580: reanimacja sprzętu, lekki Android, root i optymalizacja; diagnostyka w toku. [Zgłoszenie #12](https://github.com/Sohrom/Sohrom/issues/12). |
+
+Repozytoria prywatne. Projekty badawczo-rozwojowe; bez deklaracji terminu wydania.
+
 ## 06 · Zarząd KSE
 
 | Stanowisko | Obsada |
