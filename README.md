@@ -11,6 +11,9 @@
 
 *If it works, make it better. If it doesn't — dziobnij głębiej.*
 
+**[Oficjalna strona KSE](https://kurasoftwareenterprise.pages.dev/)** · [KSE Android Unlocked 2027](https://kurasoftwareenterprise.pages.dev/ksiazka/)
+
+
 </div>
 
 ---
@@ -34,12 +37,12 @@ Nie każda linijka kodu wychodzi spod mojego pazura. Za to każda funkcja musi p
 | **Don't Mess with Kicia** | Komediowa gra narracyjna point-and-click na Androida. Projekt w fazie ALPHA. | HTML · CSS · JavaScript · Kotlin · Android WebView |
 | **Automatyzacje** | Kontekstowe skróty, intencje Androida i integracje narzędzi. | MacroDroid · Android Intents · Shizuku |
 
-### Aktualny stan kurnika — 13.12.2026
+### Aktualny stan kurnika — 31.12.2026
 
 | Projekt | Oficjalne wydanie | Stan |
 | :--- | :--- | :--- |
-| **Trasa** | [5.4.4 STABLE](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/trasa-stable) | QA-183: zbiorcza akceptacja autora 3/3; publiczny APK |
-| **KokoKod** | [3.4.1 STABLE](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/kokokod-stable) | QA-114: zbiorcza akceptacja autora; publiczny, kompletny APK |
+| **Trasa** | [5.4.5 STABLE](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/trasa-stable) | QA-184: zbiorcza akceptacja autora; publiczny APK |
+| **KokoKod** | [3.4.2 STABLE](https://github.com/Sohrom/Kura-Software-Enterprise/releases/tag/kokokod-stable) | QA-115: zbiorcza akceptacja autora; publiczny, kompletny APK |
 | **Don't Mess with Kicia** | ALPHA 0.1.3 | Prywatna kompilacja #9; ostatnie pełne QA menu i dźwięku: #6 (9/9 OK); brak publicznego wydania |
 
 **[Oficjalne centrum pobierania KSE](https://github.com/Sohrom/Kura-Software-Enterprise)** — jedno stabilne wydanie na aplikację. Wersje testowe nie są częścią publicznego katalogu.
@@ -68,6 +71,14 @@ Pięć niespodzianek, zero instrukcji ich odnalezienia. Reszta należy do odkryw
 *Kod źródłowy aplikacji i gry pozostaje prywatny. To wizytówka projektów, nie publiczne repozytorium ich implementacji.*
 
 [Archiwalne raporty i stan profilu sprzed aktualizacji](https://github.com/Sohrom/Sohrom/blob/4608bab8b9b48824b19a5d9ec094a8d3b0630dcb/README.md).
+
+## KSE Android Unlocked 2027 — Od ADB do roota
+
+**Robert Kurzyński (Sohrom) · data premiery: 1 stycznia 2027 r.**
+
+Bezpłatny, praktyczny przewodnik po Androidzie: od ADB i diagnostyki, przez automatyzację i Shizuku, po świadome modyfikacje systemu i root. Książka łączy wyjaśnienia techniczne z przykładami, dobrymi praktykami i omówieniem ryzyka.
+
+[**Strona książki: opis, formaty PDF, PDF do druku i EPUB oraz informacje o audiobooku**](https://kurasoftwareenterprise.pages.dev/ksiazka/).
 
 ## 03 · Skrzynka narzędziowa
 
@@ -182,4 +193,4 @@ Repozytoria prywatne. Projekty badawczo-rozwojowe; bez deklaracji terminu wydani
 
 [**🐔 Kura Software Enterprise — pobieranie aplikacji**](https://github.com/Sohrom/Kura-Software-Enterprise)
 
-Aktualnie: **Trasa 5.4.4 STABLE** i **KokoKod 3.4.1 STABLE**. Gra pozostaje prywatną ALPHA. Publiczne wydania zawierają pełne funkcje, nie wymagają środowiska deweloperskiego i są udostępniane po akceptacji autora.
+Aktualnie: **Trasa 5.4.5 STABLE** i **KokoKod 3.4.2 STABLE**. Gra pozostaje prywatną ALPHA. Publiczne wydania zawierają pełne funkcje, nie wymagają środowiska deweloperskiego i są udostępniane po akceptacji autora.
